@@ -7,11 +7,11 @@ https://marketplace.atlassian.com/apps/1219169/bulk-linker?hosting=cloud&tab=ove
 https://marketplace.atlassian.com/apps/2974674253/assets-analytics-custom-dashboards-reporting-for-jira
 https://marketplace.atlassian.com/apps/1235944/intelligent-user-manager-ium-for-confluence-cloud?hosting=cloud&tab=overview
 https://marketplace.atlassian.com/apps/1225449/intelligent-user-manager-ium-for-jira?hosting=cloud&tab=overview
-https://acorns.com/
-https://apps.apple.com/us/app/acorns-invest-spare-change/id883324671
-https://graphql.acorns.com
-https://play.google.com/store/apps/details?id=com.acorns.android&hl=en_US&gl=US
-https://www.pixpay.fr/
+█████████████
+██████████████
+██████████████████████████
+██████████████████
+██████████████████████
 https://marketplace.atlassian.com/apps/1219205/scrumpy-planning-poker-for-jira?hosting=cloud&tab=overview
 ████████████████
 ████████████████████
