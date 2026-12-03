@@ -979,6 +979,10 @@ downloads.varonis.com
 licensemgmt.varonis.com
 my.varonis.com
 support.varonis.com
+Klarna Android App (com.myklarnamobile)
+Klarna iOS App (com.klarna.app)
+Merchant Portal
+app.klarna.com
 [Unico] Liveness Bypass
 api.humantoken.unico.app
 backend-sdk.prod.private.unico.run
@@ -2580,6 +2584,7 @@ auth0.gocardless.com
 bankaccountdata.gocardless.com
 connect-sandbox.gocardless.com
 docs.gocardless.com
+gc4x-api-sandbox.gocardless.com
 http://sso-demo.gocardless-staging.io
 https://github.com/gocardless
 https://ob-sandbox.gocardless.io
@@ -2589,6 +2594,7 @@ ob.gocardless.com
 pay-sandbox.gocardless.com
 payer-details-sandbox.gocardless.com
 www.gocardless.com
+xero-sandbox.gocardless.com
 194.90.151.192/28
 194.90.25.80/29
 194.90.89.165/32
@@ -4188,7 +4194,6 @@ console.x.ai
 console.x.com
 cursor.com
 cursor.sh
-grok-build-cli
 grok.com
 grokipedia.com
 money.x.com
