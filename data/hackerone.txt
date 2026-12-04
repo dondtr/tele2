@@ -1770,6 +1770,7 @@ https://etherscan.io/address/0xD168CFbBE260D48cd119497a9a2eE8482080C5E7
 https://etherscan.io/address/0xD76f5Faf6888e24D9F04Bf92a0c8B921FE4390e0
 https://etherscan.io/address/0xdcC340132740AD57E9Fc90C9BD08B00dBbc87986
 https://kyc.ripio.com/
+https://platform.ripio.com/
 https://worldscan.org/address/0xDe7Ec97CFDeE9F20f9d256F4a0A0d694479fa2E0
 sandbox-b2b.ripio.com
 trade.ripio.com
@@ -2285,15 +2286,6 @@ gasstation.polygon.technology/
 portal.polygon.technology
 staking-api.polygon.technology
 staking.polygon.technology
-accounts.insightly.com
-crm.na1.insightly.com
-http://api.insightly.com/v3.1/
-http://api.na1.insightly.com/v3.1/
-login.insightly.com
-marketing.na1.insightly.com
-mobileapi.insightly.com
-mobileapi.na1.insightly.com
-outlook.insightly.com
 Figma Atlassian App
 Figma Desktop App
 Figma Slack App
@@ -3855,8 +3847,6 @@ smarttrader.deriv.com
 com.tinder
 fetlife.com
 fetlifemail.com
-dashboard.algolia.com
-www.algolia.com
 1142114207
 1257641454
 1343620481
@@ -4194,6 +4184,7 @@ console.x.ai
 console.x.com
 cursor.com
 cursor.sh
+grok-build-cli
 grok.com
 grokipedia.com
 money.x.com
