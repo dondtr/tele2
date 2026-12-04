@@ -1,4 +1,3 @@
-	 https://github.com/cfengine/core
 	 speedtest-eastburwood.optusnet.com.au
  *.rivian.com
  203.13.125.32/27
@@ -1417,7 +1416,6 @@
 403684733
 406056744
 407558537
-410789057
 425194759
 434613896
 447553564
@@ -1688,7 +1686,6 @@ Burp Suite Pro/Community
 C100447517
 C103149579
 CDNJS
-CFEngine Enterprise
 COUPANG (AOS)
 COUPANG (IOS)
 COUPANG EATS (AOS)
@@ -2553,7 +2550,6 @@ admin.8x8.com
 admin.booking.com
 admin.instacart.com
 admin.meeshosupply.com
-admin.postikuori.posti.fi
 admin.shopify.com
 admin.wickr.com
 admincms.developer.monespacesante.fr
@@ -2752,8 +2748,6 @@ api.pns.hk
 api.portal.enterprise.uphold.com 
 api.portofantwerp.com
 api.portofantwerpbruges.com
-api.posti.fi
-api.postikuori.posti.fi
 api.preprod.monespacesante.fr
 api.privateinternetaccess.com
 api.privy.io
@@ -2937,7 +2931,6 @@ auth-identity-qa.nba.com
 auth-identity-uat-ping.nba.com
 auth-identity-uat.nba.com
 auth-identity.nba.com
-auth-service.posti.fi
 auth.23andme.com
 auth.digital.delen.be 
 auth.digital.delen.lu 
@@ -3173,7 +3166,6 @@ cdn.gleague.nba.com
 cdn.moderntreasury.com
 cdn.nba.com
 cdn.plaid.com
-cdn.posti.fi
 cdna.lystit.com
 centaurs-rest.coupang.com
 centaurs.coupang.com
@@ -3235,7 +3227,6 @@ cmapi.tw.coupang.com
 cmcom.atlassian.net
 cmf-cf.euce1.indriverapp.com
 cms.monespacesante.fr
-cms.postikuori.posti.fi
 co-gw-scf.sa.apse1.aws.indriverapp.com
 co-in-cf.mena.meso1.aws.indriverapp.com
 co-in-gw-scf.sa.apse1.aws.indriverapp.com
@@ -3634,13 +3625,11 @@ configure.mini.de
 confluence.hyattdev.com
 connect-sandbox.gocardless.com
 connect.8x8.com
-connect.posti.fi
 connect.secure.wellsfargo.com
 connectedapps.dev
 console.anthropic.com
 console.circle.com
 console.ort-one-pingone.com
-console.posti.com
 console.tink.com
 console.twilio.com
 console.valmo.in
@@ -3827,7 +3816,6 @@ developer.cybersource.com
 developer.gs.com
 developer.playcanvas.com
 developer.plus.authorize.net
-developer.posti.com
 developer.swapcard.com/event-admin/graphql
 developer.unico.io
 developer.valvesoftware.com
@@ -3934,7 +3922,6 @@ egaming.kinepolis.es
 egift.coupang.com
 eidhelp.marriott.com
 elm.nba.com
-elma.elma.fi
 emag.vinci.com
 emails.judge.me
 embed.securepay.onlineaccount-payments.com
@@ -3958,7 +3945,6 @@ esign.corporatetools.com
 essentials.vinci.com
 essentiel.vinci.com
 esupplier.marriott.com
-etavarasto.posti.fi
 etickets.infomaniak.com
 eu.cloud.com
 eu.remix.com
@@ -4010,7 +3996,6 @@ fhdn.fareharbor.com
 fhir.developer.monespacesante.fr
 fhir.monespacesante.fr
 fhir.redoxengine.com
-fi.itella.posti.android
 fi.reworks.redecor
 fi.spankki
 fiat-p.a.exodus.io
@@ -4080,7 +4065,6 @@ gatekeeper.prd.iat.it.xvservice.net
 gateway*.marriott.com
 gateway.geneva-staging.chat
 gateway.geneva-staging.com
-gateway.posti.fi
 gateway.reddit.com
 gateway.skyscanner.net/*
 gateway.superhuman.com
@@ -5208,8 +5192,6 @@ https://github.com/mattermost/mattermost-plugin-mscalendar
 https://github.com/mattermost/mattermost-plugin-msteams-meetings
 https://github.com/mattermost/mattermost-plugin-playbooks
 https://github.com/mattermost/mattermost-plugin-zoom
-https://github.com/mendersoftware/mender
-https://github.com/mendersoftware/mender-server
 https://github.com/moonpay
 https://github.com/nextcloud/collectives
 https://github.com/nextcloud/files_confidential
@@ -5352,7 +5334,6 @@ https://keepersecurity.com/vault
 https://kiwi.partner.viator.com
 https://klaviyo.com/*
 https://knowledge.newrelic.com/
-https://kontakti.posti.fi
 https://kucoin.com
 https://kyc.ripio.com/
 https://l.usaa.com/
@@ -6140,16 +6121,12 @@ https://move.monash.edu/
 https://movieclub-int.kinepolis.com
 https://movienow-int.kinepolis.be/admin
 https://mstatic.usaa.com
-https://my.account.posti.fi
 https://my.arlo.com
 https://my.elementor.com/
 https://my.exness.com/pa/pim/manager
 https://my.exness.com/webtrading/
 https://my.mintmobile.com
 https://my.planethoster.com
-https://my.smartposti.ee/
-https://my.smartposti.lt
-https://my.smartposti.lv
 https://my.sogexia.com
 https://my.ultramobile.com
 https://my.wyze.com
@@ -6232,7 +6209,6 @@ https://oes.optusnet.com.au/
 https://ofa.adx.opera.com
 https://ofp.adx.opera.com
 https://ogws.optusnet.com.au/
-https://oma.posti.fi/
 https://onboard.neogov.com
 https://onchain.cc/
 https://one-sit.uat.proptrack.com/
@@ -6501,11 +6477,9 @@ https://powerdms.com/
 https://powerpak.com
 https://preprod.pid-provider.bundesdruckerei.de/
 https://priceless.com/golf/
-https://printerdriver.posti.com/
 https://privacy.blismedia.com
 https://privateinternetaccess.com/api/client/v5
 https://pro.onedoc.ch
-https://pro.posti.fi
 https://prod.euid.eu
 https://prod.uidapi.com
 https://production-delivery-metrics-svc.vistarmedia.com
@@ -6519,7 +6493,6 @@ https://pt-runner.app.ridewithvia.com
 https://pyszne.pl
 https://qnrs.vintedgo.com
 https://quantum-events.onecloud.harman.com
-https://quicksight.aws.amazon.com
 https://rc.fstr.rocks
 https://rc.wmaudience.com
 https://redash-staging.getmoneytree.com/
@@ -6592,7 +6565,6 @@ https://shop.ifood.com.br
 https://shop.lululemon.com
 https://shop.monash.edu/
 https://shop.post.ch/shop
-https://shop.posti.fi
 https://sign.originzero.com.au
 https://signal.pulsepoint.com/hcp365/#/dashboard/advertiser/6603/overview
 https://signal.pulsepoint.com/hcpexplorer/#/dashboard/eventsExplorer
@@ -6721,7 +6693,6 @@ https://trello.com/power-ups/6048e897c73d032a983e2a7c/dashcards
 https://trello.com/power-ups/6052d130068a8c0de7b022b4
 https://tria.ge
 https://trm.pinelabs.ae
-https://tuleasiakkaaksi.posti.fi
 https://u.oppomobile.com/
 https://uae.voxcinemas.com/
 https://ui.com/distributors/
@@ -7068,7 +7039,6 @@ https://www.pinelabs.com
 https://www.pinelabs.my
 https://www.pinelabs.us
 https://www.planethoster.com
-https://www.posti.fi
 https://www.premogiftcards.com/
 https://www.priceline.com/pwd/v0/pcln-graphql/
 https://www.privateinternetaccess.com/download/linux-vpn
@@ -7090,9 +7060,6 @@ https://www.shffls.com
 https://www.shiseido.me/
 https://www.skidxb.com/
 https://www.skroutz.gr
-https://www.smartposti.ee
-https://www.smartposti.lt
-https://www.smartposti.lv
 https://www.socialdeal.nl/orderlist/5e834ae0bed5c/63d772e2ed277/
 https://www.sophos.com/
 https://www.sophos.com/en-us/products
@@ -7158,7 +7125,6 @@ https://www.vwfs.pl
 https://www.vwfs.pt
 https://www.vwfs.sk
 https://www.webmd.com
-https://www.webproteus.com/lpro-web/login
 https://www.whosampled.com/
 https://www.wien.gv.at
 https://www.winconnect.com.au/get-connected/
@@ -7177,7 +7143,6 @@ https://xyzbmojn.net/
 https://yeswehack.com
 https://youcouldbe.com
 https://yourdelivery.de
-https://yrityksennoutopiste.posti.fi
 https://zhongbao-ear.heytap.com/
 https://zhongbao.heytap.com/
 https://zuora-ecommerce-prod.iot.irobotapi.com/dev/v1/ecommerce/notifications/raas
@@ -7210,9 +7175,7 @@ iRobot Roomba™ 505
 iRobot Roomba™ 705
 iam.atg.se
 iam.corporatetools.com
-iam.postikuori.posti.fi
 iam.twilio.com
-iamapp.postikuori.posti.fi
 iat.it.xvservice.net
 ic3-cf.euce1.indriverapp.com
 ic3-gw-cf.euce1.indriverapp.com
@@ -7236,7 +7199,6 @@ id.nba.com
 id.northwestregisteredagent.com
 id.oppo.com
 id.portswigger.net
-id.posti.fi
 id.registeredagentsinc.com
 id.stg.inspectorio.com
 id.superhuman.com
@@ -7342,7 +7304,6 @@ itmss://apps.apple.com/us/app/id1510360750?ign-mscache=1
 itv7.itv.com
 ix2smbdyjt.infomaniak.site
 j.root-servers.net (DNS service; DNS related)
-jakelu.posti.fi
 jeux-concours.marionnaud.fr
 jimmobile.be
 jira.logitech.com
@@ -7483,7 +7444,6 @@ logistica.redelcom.cl
 logitech.zendesk.com
 logitechg.com.cn
 logitechgchallenge.com
-logout.id.posti.fi
 logs-partners.tw.coupang.com
 logs.nextcloud.com
 logstash-props.devicecloud.acceptance.forescoutcloud.net
@@ -7660,7 +7620,6 @@ metrics.int.remitly.com
 metrocompetitions.com
 meu1.badoo.com
 mexicogames.nba.com
-mfa.posti.fi
 mfa.simplisafe.com
 mgm.mobilevikings.be
 mgmt-sensors.iris.acceptance.forescoutcloud.net
@@ -7771,7 +7730,6 @@ net.supertreat.solitaire
 net.wooga.junes_journey_hidden_object_mystery_game
 net.wooga.switchcraft.googleplay
 net.wooga.tropicats_tropical_cats_puzzle_paradise
-netposti.fi
 networkguard.com
 new.reddit.com
 new.www.vaxvacationaccess.com
@@ -7844,7 +7802,6 @@ nextcloud/user_oidc
 nextcloud/user_saml
 nextcloud/viewer
 nextcloud/workflow_script
-nextshipping.posti.fi
 nf-cf.latam-mx.usea1.aws.indriverapp.com
 nf-of-cf.euce1.indriverapp.com
 nft.io
@@ -7924,7 +7881,6 @@ org.piwik.mobile2
 org.toshi
 org.toshi.distribution
 org.vom8x8.sipua
-orgadmin-ext.prd.account.posticloud.fi
 origenapp.com
 origenbanking.com
 origencard.com
@@ -7958,7 +7914,6 @@ partnerportal.skyscanner.net/*
 partners.deriv.com
 partners.shopify.com
 partners.tw.coupang.com
-partnerselfservice.posti.fi
 passport.larksuite.com
 passwordchallenge.marriott.com
 pastela.app
@@ -8003,7 +7958,6 @@ phlonline.vfsevisa.cn
 phlportal.vfsevisa.cn
 phone-validation.taxi.booking.com
 photo.kruidvat.be
-picc.posti.fi
 pigeon.swiftfinancial.com
 plaid.com
 planet.wordpress.org
@@ -8046,8 +8000,6 @@ portland-dev.wnba.com
 portland-qa.wnba.com
 portland.wnba.com
 portswigger.net
-posti.com
-postikuori.posti.fi
 pot-cf.euce1.indriverapp.com
 pp-cf.euce1.indriverapp.com
 pp-gw-cf.euce1.indriverapp.com
@@ -8155,7 +8107,6 @@ realme P3 Lite 5G
 realme P4 5G
 realme P4 Pro 5G
 reastatic.net
-rebl-ai-webchat-postikuori.azurewebsites.net
 reco.coupang.com
 reco.tw.coupang.com
 recovery.privy.io
@@ -8449,7 +8400,6 @@ stageline-api.corporatetools.com
 stageline.corporatetools.com
 staging-app.bany.dev
 staging.airtable.com
-staging.hosted.mender.io
 staging.kidswebservices.com
 staging.magisto.com
 staking-api.polygon.technology
@@ -8616,8 +8566,6 @@ tiktok.com
 tlbe.prod.tomorrowland.com
 tlbr.prod.tomorrowland.com
 tlfr.prod.tomorrowland.com
-tnt.posti.com
-todentaminen.posti.fi
 todo.notebleue.pro
 tokenizer.onlineaccount.net
 tokenizertest.corporatetools.com
@@ -9108,7 +9056,6 @@ www.pns.hk
 www.pornbox.com
 www.pornworld.com
 www.portofantwerpbruges.com
-www.posti.se
 www.pourvous.nl
 www.practicalbusinessskills.org
 www.practicalmoneyskills.com
@@ -9302,7 +9249,6 @@ xero-sandbox.gocardless.com
 xlence.iciparisxl.nl
 xtramile.grabpay.com
 yelptop100.com
-yhteystietoni.posti.fi
 you.23andme.com
 your-assigned-subdomain.files.com
 your-assigned-subdomain.hosted-by-files.com
@@ -9314,7 +9260,6 @@ yourdomain.freshdesk.com
 yourdomain.freshrelease.com
 yourdomain.freshservice.com
 yourdomain.myfreshworks.com
-yritysmuutto.posti.fi
 ywh.admin.zecible.fr
 ywh.api.zecible.fr
 ywh.comptage.zecible.fr
