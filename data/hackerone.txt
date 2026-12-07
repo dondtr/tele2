@@ -1,6 +1,7 @@
 https://github.com/omacom/omarchy
 d-you Wallet Android Test
 d-you Wallet iOS Test
+eudi-hub.gov.de
 https://pid-provider.bundesdruckerei.de/
 https://pidp-tsl.pid-provider.bundesdruckerei.de/
 https://pidp-tsl.preprod.pid-provider.bundesdruckerei.de/
@@ -958,10 +959,15 @@ https://github.com/circlefin/evm-cctp-contracts
 https://github.com/circlefin/evm-cpn-contracts
 https://github.com/circlefin/evm-gateway-contracts
 https://github.com/circlefin/evm-xreserve-contracts
+https://github.com/circlefin/fee-orchestrator-contracts
+https://github.com/circlefin/hyperevm-circle-contracts
 https://github.com/circlefin/noble-fiattokenfactory
+https://github.com/circlefin/seizure-registry-contracts
 https://github.com/circlefin/solana-cctp-contracts
 https://github.com/circlefin/solana-gateway-contracts
+https://github.com/circlefin/sponsored-cctp-extension-contracts
 https://github.com/circlefin/stablecoin-aptos
+https://github.com/circlefin/stablecoin-canton
 https://github.com/circlefin/stablecoin-evm
 https://github.com/circlefin/stablecoin-near
 https://github.com/circlefin/stablecoin-starknet
@@ -2829,10 +2835,13 @@ www.mercadolibre.com.py
 www.mercadolibre.com.sv
 www.mercadolivre.com
 www.mercadopago.com.ec
+ Other Urban Company properties and passive findings on non-production hosts
 1032480595
 982922982
+Native: Urban Company smart appliances (smart locks, RO water purifiers, smart ACs)
 com.urbanclap.provider
 com.urbanclap.urbanclap
+partner.urbancompany.com
 www.urbanclap.com
 www.urbancompany.com
 674258465
@@ -3894,22 +3903,6 @@ www.kayak.com
 www.momondo.com
 www.mundi.com.br
 www.swoodoo.com
-Basecamp.app
-HEY.app
-HEY.exe
-app.basecamp.com
-app.fizzy.do
-basecamp-setup.exe
-com.basecamp.bc3
-com.basecamp.bc3-ios
-com.basecamp.hey
-com.hey.app.ios
-hey-mail
-https://github.com/basecamp/once-campfire
-https://github.com/basecamp/trix
-https://github.com/basecamp/writebook
-launchpad.37signals.com
-world.hey.com
 Shop Minis
 Shopify Developed Apps
 Shopify Mobile Applications

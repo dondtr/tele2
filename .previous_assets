@@ -8,6 +8,7 @@
  Fortress.HongKong.IOS
  MS Office Add-In
  Mobile Apps
+ Other Urban Company properties and passive findings on non-production hosts
  Twilio CDNs (static*.twilio.com)
  UniFi OS Server
  Watsons.TaiWan.Android
@@ -2920,6 +2921,7 @@ NVRTC library
 Naasapi.optus.com.au
 Narzo 80 lite 5G
 Native K8S workers and operator
+Native: Urban Company smart appliances (smart locks, RO water purifiers, smart ACs)
 Navigation SDK for Android
 Navigation SDK for iOS
 Neon-supported extensions
@@ -5462,6 +5464,7 @@ etoropartners.com
 eu.cloud.com
 eu.remix.com
 eu1.badoo.com
+eudi-hub.gov.de
 eufyMake E1
 eufyMake Studio software
 eufyMake Studio(2D UV)
@@ -7081,11 +7084,16 @@ https://github.com/circlefin/evm-cctp-contracts
 https://github.com/circlefin/evm-cpn-contracts
 https://github.com/circlefin/evm-gateway-contracts
 https://github.com/circlefin/evm-xreserve-contracts
+https://github.com/circlefin/fee-orchestrator-contracts
+https://github.com/circlefin/hyperevm-circle-contracts
 https://github.com/circlefin/malachite
 https://github.com/circlefin/noble-fiattokenfactory
+https://github.com/circlefin/seizure-registry-contracts
 https://github.com/circlefin/solana-cctp-contracts
 https://github.com/circlefin/solana-gateway-contracts
+https://github.com/circlefin/sponsored-cctp-extension-contracts
 https://github.com/circlefin/stablecoin-aptos
+https://github.com/circlefin/stablecoin-canton
 https://github.com/circlefin/stablecoin-evm
 https://github.com/circlefin/stablecoin-near
 https://github.com/circlefin/stablecoin-starknet
@@ -11245,6 +11253,7 @@ partner.steampowered.com
 partner.swiftfinancial.com
 partner.temu.com
 partner.tiktokshop.com
+partner.urbancompany.com
 partnerportal.skyscanner.net/*
 partners.databricks.com
 partners.deriv.com
