@@ -10,7 +10,6 @@ Any associated *.atlassian.com or *.atl-paas.net domain that can be exploited DI
 Any other *.atlassian.com or *.atl-paas.net domain that cannot be exploited directly from a *.atlassian.net instance
 *.cic-bug-bounty.auth0app.com
 *.backblazeb2.com
-*.backblazeb2.com
 *.bitdefender.net
 *.bitdefender.com
 *.bitgo.com
@@ -79,6 +78,8 @@ Open redirect at *.projects.epam.com, *.lab.epam.com, *.opensource.epam.com
 *.klaviyo-dev.com/*
 *.clovesoftware.com
 *.clovesoftware-dev.com
+*.linktree-extensions.com
+*.plannthat.com
 *.linktree-extensions.com
 *.plannthat.com
 *.lululemon.com

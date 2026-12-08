@@ -6,11 +6,6 @@ app.aikido.dev
 myaccount.ad.nl
 www.ad.nl
 www.ad.nl/abonnementen
-Firmware
-Hardware
-FPGA Solution Development Tools and Utilities
-Software
-Non Altera Products
 Firmware: Mali Command Stream Frontend (CSF) Firmware
 Software: Mali GPU Kernel Driver
 newsos.com
@@ -359,27 +354,6 @@ media.marionnaud.sk
 app.marionnaud.sk
 api.marionnaud.sk
 campaign.marionnaud.sk
-mobilevikings.be
-api.unleashed.be
-uwa.mobilevikings.be
-jimmobile.be
-vpn.mobilevikings.be
-mgm.mobilevikings.be
-vikingco.be
-vikingdeals.be
-vikinglab.be
-forms.mobilevikings.be
- new CDI-based architecture
-All Other NVIDIA Container Toolkit Assets
-libNVVM API
-Nsight Systems
-NVIDIA Nsight Developer Tools
-NVRTC library
-CUDA Libraries
-NVCC
-nvJitLink APIs
-CUDA Runtime APIs
-CUDA Driver APIs
 https://platform.nexo.com/api/1/create_recurring_payment
 https://platform.nexo.com/api/1/exchange_order
 https://platform.nexo.com/api/1/exchange_request_quote
@@ -408,18 +382,6 @@ liquidfiles.nexuzhealth.com
 idp-url.nexuzhealth.be
  idp-contact.nexuzhealth.be
 media.nexuzhealth.be/patient/ 
-analytics.ninjakiwi.com
-api.ninjakiwi.com
-guts.ninjakiwi.com
-battles.tv
-data.ninjakiwi.com
-ninja.kiwi
-ninjakiwi.com
-alerts.ninjakiwi.com
-boomer2.ninjakiwi.com
-ct.ninjakiwi.com
-mynk-dash.ninjakiwi.com
-mynk.ninjakiwi.com
 https://associatie.kuleuven.be/inschrijvingen/oli_login_50000050
 https://webwsp.aps.kuleuven.be/sap/bc/ui5_ui5/sap/zc_oi_appl/
 https://auth2.pdq.com/

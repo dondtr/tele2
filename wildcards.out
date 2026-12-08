@@ -22,8 +22,6 @@
 *.8x8testa.com
 *.8x8testb.com
 *.a.exodus.io
-*.acc-pub.mobilevikings.be
-*.acc.mobilevikings.be
 *.acceptance.cloud.8x8.com
 *.accounts.realestate.com.au
 *.acronis.com
@@ -48,6 +46,9 @@
 *.akhwien.at
 *.aleenote.cn
 *.aleenote.com
+*.allegro.cz.allegrosandbox.pl
+*.allegro.pl.allegrosandbox.pl
+*.allegro.sk.allegrosandbox.pl
 *.amazon.ae
 *.amazon.ca
 *.amazon.cl
@@ -235,9 +236,7 @@
 *.deriv.cloud
 *.deriv.com
 *.derivws.com
-*.dev-pub.mobilevikings.be
 *.dev.grindr.io
-*.dev.mobilevikings.be
 *.dev.remitly.com
 *.dev2.grindr.io
 *.devicelock.com
@@ -534,7 +533,6 @@
 *.marionnaud.paris
 *.marionnaud.ro
 *.marionnaud.sk
-*.mas.mobilevikings.be
 *.mavenlab.com
 *.maxbet.ro
 *.mclead.com.au
@@ -585,7 +583,6 @@
 *.mmcdn.com
 *.mmwebc.dev
 *.mobile-messenger.intercom.com
-*.mobilevikings.be
 *.modoblack.mercadolivre.com.br
 *.mona.co
 *.moneyback.com.hk
@@ -624,9 +621,7 @@
 *.nflxso.net
 *.nflxvideo.net
 *.nic.eu
-*.ninjakiwi.me
 *.niumba.com
-*.nkstatic.com
 *.nmfn.com
 *.nml.com
 *.nnip.com
@@ -712,12 +707,10 @@
 *.pourvous.nl
 *.ppb.com
 *.ppbdev.com
-*.prd-pub.mobilevikings.be
 *.prd.aser.simplisafe.com
 *.prd.cam.simplisafe.com (App Endpoints)
 *.prd.cam.simplisafe.com (HSP Endpoints)
 *.prd.fndlsb.net
-*.prd.mobilevikings.be
 *.prd.platform.simplisafe.com (App Endpoints)
 *.prd.platform.simplisafe.com (HSP Endpoints)
 *.prd.services.simplisafe.com (App Endpoints)
@@ -848,7 +841,6 @@
 *.sonyentertainmentnetwork.com
 *.soundcloud.org
 *.soundon.global
-*.souparea.com
 *.soyoustart.com
 *.spiketrap.io
 *.sportbild.de

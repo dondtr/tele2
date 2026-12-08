@@ -1,4 +1,7 @@
 *.ad.nl
+*.allegro.cz.allegrosandbox.pl
+*.allegro.pl.allegrosandbox.pl
+*.allegro.sk.allegrosandbox.pl
 *.asadcdn.com
 *.hey.bild.de
 *.auth.bild.de
@@ -91,18 +94,7 @@ sks-*.exo.io
 *.marionnaud.cz
 *.marionnaud.ro
 *.marionnaud.sk
-*.mas.mobilevikings.be
-*.mobilevikings.be
-*.prd-pub.mobilevikings.be
-*.prd.mobilevikings.be
-*.acc-pub.mobilevikings.be
-*.acc.mobilevikings.be
-*.dev-pub.mobilevikings.be
-*.dev.mobilevikings.be
 *.nexuzhealth.*
-*.ninjakiwi.me
-*.nkstatic.com
-*.souparea.com
 *.app.personio-dev.com
 *.app.personio.com
 *.personio-internal.de
