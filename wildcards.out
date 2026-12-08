@@ -179,7 +179,6 @@
 *.cb.dev
 *.cbhq.net
 *.cceng.8x8.com
-*.central.arubanetworks.com
 *.certinia.com
 *.chalet.8x8.com
 *.chalet.8x8.com/ws/v1
@@ -407,6 +406,7 @@
 *.hellosign.com
 *.helloworks.com
 *.hey.bild.de
+*.hey.com
 *.hhc247.org
 *.hicloudcam.com
 *.highwebmedia.com
@@ -624,7 +624,9 @@
 *.nflxso.net
 *.nflxvideo.net
 *.nic.eu
+*.ninjakiwi.me
 *.niumba.com
+*.nkstatic.com
 *.nmfn.com
 *.nml.com
 *.nnip.com
@@ -659,7 +661,6 @@
 *.operationstechnology.io
 *.opr.news
 *.opsgenie.com
-*.optimuscards.com
 *.optus.com.au
 *.origindigital-pac.com.au
 *.osite99.com
@@ -847,6 +848,7 @@
 *.sonyentertainmentnetwork.com
 *.soundcloud.org
 *.soundon.global
+*.souparea.com
 *.soyoustart.com
 *.spiketrap.io
 *.sportbild.de
@@ -908,7 +910,6 @@
 *.tomorrowland.com
 *.tools.thefork.tech
 *.toolsforhumanity.com
-*.topperpay.com
 *.tospotify.com
 *.trac.wordpress.org, *.svn.wordpress.org, *.git.wordpress.org
 *.trainpal.com,*.mytrainpal.com
@@ -947,7 +948,6 @@
 *.unreal-agents.jitsi.net
 *.unrealengine.com
 *.unrealtournament.com
-*.uphold.com
 *.uscc.com
 *.uscc.net
 *.uscellular.com

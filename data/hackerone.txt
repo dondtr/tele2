@@ -1481,6 +1481,7 @@ vfo01.vodafone.om
 vfo02.vodafone.om
 vfo03.vodafone.om
 www.vodafone.om
+ https://github.com/vercel-labs/**
 Vercel sandbox
 https://github.com/better-auth/better-auth
 https://github.com/nitrojs/nitro
@@ -1739,7 +1740,6 @@ MongoDB Atlas
 MongoDB Atlas Agent Engine 
 MongoDB Atlas Agent Engine CLI and First Party Libraries
 MongoDB Connectors
-MongoDB IntelliJ Plugin
 MongoDB MCP Server
 MongoDB Owned GitHub Repositories
 MongoDB Partner Integrations
@@ -2839,6 +2839,9 @@ www.mercadopago.com.ec
 1032480595
 982922982
 Native: Urban Company smart appliances (smart locks, RO water purifiers, smart ACs)
+Tier 1
+Tier 2
+Tier 3
 com.urbanclap.provider
 com.urbanclap.urbanclap
 partner.urbancompany.com
@@ -3591,6 +3594,11 @@ www.semrush.com
 com.quora.android
 com.quora.app.mobile
 http://poe.com
+Brave Browser Desktop
+Brave websites
+com.brave.browser
+com.brave.ios.browser
+https://github.com/brave/*, https://github.com/brave-intl/*
 Burp Collaborator
 Burp Suite DAST
 Burp Suite Pro/Community
@@ -3903,6 +3911,22 @@ www.kayak.com
 www.momondo.com
 www.mundi.com.br
 www.swoodoo.com
+Basecamp.app
+HEY.app
+HEY.exe
+app.basecamp.com
+app.fizzy.do
+basecamp-setup.exe
+com.basecamp.bc3
+com.basecamp.bc3-ios
+com.basecamp.hey
+com.hey.app.ios
+hey-mail
+https://github.com/basecamp/once-campfire
+https://github.com/basecamp/trix
+https://github.com/basecamp/writebook
+launchpad.37signals.com
+world.hey.com
 Shop Minis
 Shopify Developed Apps
 Shopify Mobile Applications
@@ -3926,7 +3950,6 @@ assets.airbnb.com
 callbacks.airbnb.com
 com.airbnb.android
 com.airbnb.app
-com.luxuryretreats.ios
 m.airbnb.com
 next.airbnb.com
 one.airbnb.com

@@ -100,6 +100,9 @@ sks-*.exo.io
 *.dev-pub.mobilevikings.be
 *.dev.mobilevikings.be
 *.nexuzhealth.*
+*.ninjakiwi.me
+*.nkstatic.com
+*.souparea.com
 *.app.personio-dev.com
 *.app.personio.com
 *.personio-internal.de
@@ -123,9 +126,6 @@ sks-*.exo.io
 *.tweakblogs.net
 *.tweakers.net
 *.tweakimg.net
-*.topperpay.com
-*.optimuscards.com
-*.uphold.com
 *.vtm.be
 *.vtmgo.be
 *.watsons.com.hk
