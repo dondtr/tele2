@@ -80,8 +80,6 @@ Open redirect at *.projects.epam.com, *.lab.epam.com, *.opensource.epam.com
 *.clovesoftware-dev.com
 *.linktree-extensions.com
 *.plannthat.com
-*.linktree-extensions.com
-*.plannthat.com
 *.lululemon.com
 bugcrowd-*your-own-instance*.cloud.mattermost.com/
 *.gp.monash.edu
