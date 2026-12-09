@@ -2624,6 +2624,9 @@ Upwork - Messages
 Upwork - Mobile Application IOS
 Upwork - Mobile Application Android
 Upwork - api.upwork.com/graphql
+https://mcp.upwork.com/mcp
+https://mcp.upwork.com/register
+https://upwork.com/api/v3/oauth2/token
 https://api.usaa.com/
 https://api-a.usaa.com
 https://b2bapi-a.usaa.com

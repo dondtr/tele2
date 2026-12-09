@@ -856,6 +856,7 @@
 *.napoleoncasino.be
 *.napoleondice.be
 *.napoleongames.be
+*.napoleongames.ro
 *.napoleonsports.be
 *.ncs.co
 *.ncs.com.cn
@@ -2368,6 +2369,8 @@ CyberGhost VPN servers
 DRM (Digital Rights Management) System
 DS proxy (see https://github.com/demarches-simplifiees/ds_proxy)
 DSE, Opscenter
+Danalock Android
+Danalock IOS
 Data Loss Prevention (DLP)
 Data Protection Program
 Data.lime.bike 
@@ -5829,6 +5832,7 @@ http1mustdie.com
 http://--your-own-1password-account--.1password.com
 http://10.72.218.66/flag.txt
 http://activitylog.io/
+http://affiliate.socialdeal.nl/
 http://analytics.prosus.com
 http://api.insightly.com/v3.1/
 http://api.koho.ca/1.0
@@ -5912,6 +5916,7 @@ http://nav.naspers.com/
 http://nexus.live.ucs.on.epicgames.com/
 http://open.oppomobile.com
 http://ourhouse.underarmour.com/
+http://partner.socialdeal.de/
 http://partners.deriv.com
 http://pay.monashcollege.edu.au/
 http://payments.hostinger.com
@@ -6086,6 +6091,7 @@ https://api.classdojo.com
 https://api.clearpay.com
 https://api.cloudinary.com
 https://api.cyberghostvpn.com
+https://api.danalock.com/swagger/index.html
 https://api.datadome.co
 https://api.dbs.kape.com
 https://api.dextf.com/dcd/
@@ -6710,6 +6716,7 @@ https://d1.utv.usaa.com
 https://d2.utv.usaa.com
 https://daily.blablacar.fr
 https://dailymotion.webflow.io/
+https://danalock.com/
 https://dash.zoop.com.br/
 https://dashboard-04.moengage.com
 https://dashboard-101.moengage.com
@@ -8669,6 +8676,8 @@ https://mcp.datadoghq.eu/api/unstable/mcp-server/mcp/*
 https://mcp.opensea.io
 https://mcp.opensea.io/mcp
 https://mcp.recordedfuture.com
+https://mcp.upwork.com/mcp
+https://mcp.upwork.com/register
 https://mcs.arlo.com
 https://media.irobot.com
 https://mediaflows.cloudinary.com/
@@ -8872,6 +8881,7 @@ https://parcelhubeurope.com
 https://partner-feeds.20min.ch
 https://partner.apps.monash.edu
 https://partner.myopenpass.com
+https://partner.socialdeal.nl/
 https://partner.thetradedesk.com
 https://partnerapi.arlo.com
 https://partnerapi.imoulife.com
@@ -9405,6 +9415,7 @@ https://staging-api.bany.dev/
 https://staging-login.vistarmedia.com
 https://staging-prime.navan.com
 https://staging-trafficking.vistarmedia.com
+https://staging.airbnb.danalock.com/login
 https://staging.claytonapp.com
 https://staging.claytonapp.com/api
 https://staging.coda.io/*
@@ -9569,6 +9580,7 @@ https://unity.com/download
 https://unity3d.com/get-unity/download
 https://unity3d.com/get-unity/download/archive
 https://updates.arlo.com
+https://upwork.com/api/v3/oauth2/token
 https://us.blis.com
 https://us.eufy.com/products/e8213181
 https://us.eufy.com/products/t8410121
@@ -10080,6 +10092,7 @@ https://www.smartposti.lt
 https://www.smartposti.lv
 https://www.sncf-connect.com
 https://www.sncf-connect.com/bff
+https://www.socialdeal.nl/blog/den-bosch/beste-restaurants-c8f0769e7b/
 https://www.socialdeal.nl/orderlist/5e834ae0bed5c/63d772e2ed277/
 https://www.sophos.com/
 https://www.sophos.com/en-us/products
@@ -10770,6 +10783,7 @@ mcp.faraday.ai
 mcp.northwestregisteredagent.com
 mcp.staging.airtable.com
 mcp.stripe.com
+mcp.truelayer.com
 mds.marriott.com
 mds.voiapp.io
 media-log.coupang.com
@@ -11988,6 +12002,7 @@ stageline-api.corporatetools.com
 stageline.corporatetools.com
 staging-app.bany.dev
 staging.airtable.com
+staging.api.danalock.com
 staging.hosted.mender.io
 staging.kidswebservices.com
 staging.magisto.com
