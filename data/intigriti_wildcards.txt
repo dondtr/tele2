@@ -1,7 +1,4 @@
 *.ad.nl
-*.allegro.cz.allegrosandbox.pl
-*.allegro.pl.allegrosandbox.pl
-*.allegro.sk.allegrosandbox.pl
 *.asadcdn.com
 *.hey.bild.de
 *.auth.bild.de
@@ -111,15 +108,6 @@ sks-*.exo.io
 *.dev-pub.mobilevikings.be
 *.dev.mobilevikings.be
 *.nexuzhealth.*
-*.ninjakiwi.me
-*.nkstatic.com
-*.souparea.com
-*.app.personio-dev.com
-*.app.personio.com
-*.personio-internal.de
-*.personio.tools
-*.personio.de
-*.personiowhistleblowing.com
 *.portofantwerp.com
 *.portofantwerpbruges.com
 *.ripe.net
