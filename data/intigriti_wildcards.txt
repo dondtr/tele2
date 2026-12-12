@@ -58,6 +58,14 @@
 sos-*.exo.io
 sks-*.exo.io
 *.internal.exoscale.ch
+*.data.api.platform.here.com
+*.metrics.platform.here.com
+*.platform.here.com
+*.router.hereapi.com
+*.subp-router.hereapi.com
+*.hereapi.com
+*.scbe.api.here.com
+*.here.com
 *.hln.be
 *.parool.nl
 *.humo.be
@@ -103,6 +111,9 @@ sks-*.exo.io
 *.dev-pub.mobilevikings.be
 *.dev.mobilevikings.be
 *.nexuzhealth.*
+*.ninjakiwi.me
+*.nkstatic.com
+*.souparea.com
 *.app.personio-dev.com
 *.app.personio.com
 *.personio-internal.de
