@@ -1762,6 +1762,7 @@ trade.ripio.com
 Tier 1
 Tier 2
 com.deribit
+drb-projects.com
 insights.deribit.com
 pb.deribit.com
 test.deribit.com
@@ -2554,22 +2555,6 @@ prow.k8s.io
 com.coinspot.app
 https://www.coinspot.com.au/v2/api
 www.coinspot.com.au
-api-sandbox.gocardless.com
-auth0.gocardless.com
-bankaccountdata.gocardless.com
-connect-sandbox.gocardless.com
-docs.gocardless.com
-gc4x-api-sandbox.gocardless.com
-http://sso-demo.gocardless-staging.io
-https://github.com/gocardless
-https://ob-sandbox.gocardless.io
-manage-sandbox.gocardless.com
-oauth-sandbox.gocardless.com
-ob.gocardless.com
-pay-sandbox.gocardless.com
-payer-details-sandbox.gocardless.com
-www.gocardless.com
-xero-sandbox.gocardless.com
 194.90.151.192/28
 194.90.25.80/29
 194.90.89.165/32
@@ -3552,11 +3537,6 @@ tequila.kiwi.com
 www.kiwi.com
 https://github.com/discourse/discourse
 try.discourse.org
-Enjin Blockchain
-com.enjin.mobile.wallet
-com.enjin.mobile.wallet
-nft.io
-platform.enjin.io
 Nintendo Switch 2 Kernel / ARM® TrustZone®
 Nintendo Switch 2 Security controller known as PSC or Platform Security Controller (any component) / Security controller known as TSEC (bootROM only)
 Nintendo Switch 2 System Processes
