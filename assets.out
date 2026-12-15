@@ -497,12 +497,19 @@
 *.khealth.com
 *.kibana.wtf
 *.kiln.it
+*.kinepolis.be
+*.kinepolis.ch
+*.kinepolis.com
+*.kinepolis.fr
+*.kinepolis.lu
+*.kinepolis.nl
 *.kiwi.com
 *.klarna.com
 *.klarna.net
 *.klarnacdn.net
 *.klaviyo-dev.com/*
 *.klaviyomsv.com/*
+*.klubcinema.fr
 *.korta.is
 *.kortathjonustan.is
 *.krisp.ai
@@ -511,6 +518,7 @@
 *.kruidvatkids.nl
 *.kwsdose.be
 *.labs.8x8.com
+*.landmarkcinemas.com
 *.lemonsqueezy.com
 *.libelle.nl
 *.link.co
@@ -554,6 +562,7 @@
 *.maxbet.ro
 *.mclead.com.au
 *.mediatonic.co.uk
+*.megatix.be  
 *.melonapp.com
 *.meraki.com
 *.mercadolibre.cl
@@ -598,6 +607,7 @@
 *.miui.cn
 *.miui.com
 *.miwifi.com
+*.mjrtheatres.com
 *.mlstatic.com
 *.mmcdn.com
 *.mmwebc.dev
@@ -947,9 +957,6 @@
 *.trip.com
 *.triplinkintl.com
 *.trouw.nl
-*.truelayer.cloud
-*.truelayer.com
-*.truelayer.io
 *.tstaging.com
 *.tstaging.tools
 *.tucarro.com.ve
@@ -1441,6 +1448,7 @@
 52.67.69.35
 52.76.174.107
 52.86.17.52
+522089287
 524362642
 529996768
 54.175.255.192/27
@@ -1478,6 +1486,7 @@
 6471528064
 647268330
 6479334468
+6504192460
 654671575
 6560104638
 657777015
@@ -1680,13 +1689,14 @@ Box Drive
 Box Tools
 Braintree SDK
 Brand Sites
+Brave Browser Desktop
+Brave websites
 Broken Link
 Browser Isolation
 BuddyPress Core
 Burp Collaborator
 Burp Suite DAST
 Burp Suite Pro/Community
-C# SDK
 C100447517
 C103149579
 CDNJS
@@ -1865,7 +1875,6 @@ FindX6
 FindX6Pro
 FindX7
 FindX7Ultra
-Fing desktop
 Finicity - OBB (Open Banking Business Service) 
 Finicity Decisioning
 Finicity- Data Services
@@ -1885,11 +1894,6 @@ FortniteLauncher-Win64-Shipping_EAC.exe
 FortniteLauncher.exe
 Fortress Hong Kong Android
 Fortress Hong Kong iOS
-Freshcaller-iOS-App
-Freshchat-iOS-App
-Freshdesk-iOS-App
-Freshservice-Intune-iOS-App
-Freshservice-iOS-App
 Front for Mac
 Front for Windows
 Functions dealing with vehicle access and immobilizer
@@ -1960,7 +1964,6 @@ In Scope - Points only
 Indoor Cam
 Infrastructure & Internal Apps/Services
 Intellectual Property on Public Domains
-Java SDK
 Jetpack
 Jira
 Jira Projects
@@ -2184,7 +2187,6 @@ Other assets owned by Personio
 Other github.com/wordpress repos
 Other non-production infrastructure
 Other related e-commerce services
-PHP SDK
 PIA VPN servers
 PNS Android
 PNS iOS
@@ -2206,7 +2208,6 @@ Protocol of the Swiss Post Voting System
 Protocol of the Swiss Post Voting System 2.0 (Whitepaper)
 Public API
 Public Others Target
-React Native SDK
 Recon Data
 Recruitment services
 Relational Migrator
@@ -2229,8 +2230,9 @@ Rivian iOS Application
 Roblox Client
 Roblox Engine
 Roblox Studio
+Rocket Now (Android)
+Rocket Now (iOS)
 Rockstar Games Launcher
-Rust SDK
 SAP AI Core
 SAP Business Network for Asset Collaboration
 SAP Business Network for Logistics	
@@ -2381,7 +2383,6 @@ Trello Mobile App for Android
 Trello Mobile App for iOS
 Trello Third Party Powerups
 Tribal Wars
-TrueLayer for Magento (Magento plugin)
 TrustedServer 100,000 Bonus Award (See Program Policy for Info)
 Trustwallet Android App
 Trustwallet Chrome Extension
@@ -2458,7 +2459,6 @@ Watsons Turkey iOS
 Watsons Vietnam Android
 Watsons Vietnam iOS
 Web Playback SDK
-Web SDK
 Web3 - Smart Contracts Scope
 Website Hosting platform (customer containers, shared database, host servers)
 Whatnot: Shop, Sell, Connect
@@ -2733,7 +2733,6 @@ api.mergify.com
 api.monespacesante.fr
 api.moonpay.com
 api.moonx-dev.com
-api.mtls.truelayer[-sandbox].com
 api.naksha.here.com
 api.nba.com
 api.neon.opera.com/neon/pub
@@ -2791,7 +2790,6 @@ api.syfe.com
 api.taxjar.com
 api.theperfumeshop.com
 api.trello.com
-api.truelayer[-sandbox].com
 api.tumblr.com
 api.twilio.com
 api.unleashed.be
@@ -2833,7 +2831,6 @@ app.drogas.lv
 app.expressmailguard.com
 app.faraday.ai
 app.files.com
-app.fing.com
 app.fizzy.do
 app.frontapp.com
 app.geneva-staging.chat
@@ -2888,7 +2885,6 @@ app.ticketmaster.com.au
 app.ticketmaster.com.mx
 app.ticketmaster.eu
 app.ticketmaster.ie
-app.truelayer[-sandbox].com
 app.watsons.com.tr
 app.whoop.com
 app3.rewire.to
@@ -2945,14 +2941,12 @@ auth.digital.delen.lu
 auth.dmp.gouv.fr
 auth.monespacesante.fr
 auth.moonpay.com
-auth.mtls.truelayer[-sandbox].com
 auth.nextcloud.com
 auth.ort-one-pingone.com
 auth.preprod.monespacesante.fr
 auth.privy.io
 auth.remitly.com
 auth.skypicker.com
-auth.truelayer[-sandbox].com
 auth0.com	
 auth0.net
 authentication.clearme.com
@@ -3045,6 +3039,7 @@ booking.applevacations.com
 booking.beachbound.com
 booking.cheapcaribbean.com
 booking.com
+booking.mjrtheatres.com
 bookingholdings-coe.com
 boost.vinci.com
 booth.pm
@@ -3066,6 +3061,9 @@ building-blocks.com
 bulkexports.twilio.com
 bulten.watsons.com.tr
 business.kayak.com
+business.kinepolis.be
+business.kinepolis.lu
+business.kinepolis.nl
 business.linkedin.com
 business.reddithelp.com
 business.snapchat.com
@@ -3256,6 +3254,7 @@ code.yoti.com
 codeofconduct.visa.com
 codex.wordpress.org,codex.bbpress.org,codex.buddypress.org
 coinmarketcap.com
+coinmate.io
 collections.portswigger.net
 com.3mosquitos.MercadoLibre
 com.Hyatt
@@ -3330,6 +3329,8 @@ com.boozt
 com.boozt.app
 com.boozt.booztlet
 com.booztlet
+com.brave.browser
+com.brave.ios.browser
 com.bumble.app
 com.bumblebff.app
 com.bykea.pk
@@ -3368,11 +3369,6 @@ com.finshell.finance
 com.finshell.wallet
 com.fintech.life
 com.foxnextgames.m3
-com.freshchat.agent.android
-com.freshdesk.helpdesk
-com.freshservice.helpdesk
-com.freshservice.helpdesk.intune
-com.freshworks.freshcaller
 com.frontapp.mobile
 com.genevachat.staging
 com.goodrx
@@ -3427,6 +3423,7 @@ com.hypr.one
 com.imdbtv.livingroom
 com.immediasemi.android.blink
 com.instacart.client
+com.inthepocket.kinepolis
 com.jellybtn.boardkings
 com.jellybtn.cashkingmobile
 com.katanlabs.bubblepop
@@ -3629,13 +3626,11 @@ connect.8x8.com
 connect.posti.fi
 connect.secure.wellsfargo.com
 connectedapps.dev
-console-backend.truelayer[-sandbox].com
 console.anthropic.com
 console.circle.com
 console.ort-one-pingone.com
 console.posti.com
 console.tink.com
-console.truelayer[-sandbox].com
 console.twilio.com
 console.valmo.in
 console.x.ai
@@ -3702,6 +3697,9 @@ creatormarketplace.tiktok.com
 crm.nextcloud.com
 cruises.priceline.com
 cs.money
+csg-d.rocketnow.co.jp
+csg-m.rocketnow.co.jp
+csg.rocketnow.co.jp
 csmessenger.coupang.com
 ct-frontend.corporatetools.com
 ct-reports.corporatetools.com
@@ -3711,6 +3709,7 @@ ctr.a.exodus.io
 cursor.com
 cursor.sh
 customer-sessions.arkoselabs.com
+customer-web.rocketnow.co.jp
 customerevents.netflix.com
 customers.gitlab.com
 customerupdates.nextcloud.com
@@ -3745,7 +3744,6 @@ cweb-slot6-ott-dev.nba.com
 cweb-slot6-preview-ott-dev.nba.com
 cyberghost.app
 cyberghost.com
-cz.skodaauto.myskoda
 d-you Wallet Android Test
 d-you Wallet iOS Test
 dash.ai
@@ -3919,6 +3917,7 @@ education.github.com
 eero Devices
 effecthouse.tiktok.com
 eg.ht
+egaming.kinepolis.es
 egift.coupang.com
 eidhelp.marriott.com
 elm.nba.com
@@ -3976,6 +3975,8 @@ extranet-asa.uzleuven.be
 extranet.marionnaud.ch
 extranet.s-pankki.fi
 extranet.uzleuven.be
+extras-acc.landmarkcinemas.com
+extras.landmarkcinemas.com
 fab.com
 falcon-sandbox.com
 fareharborsites.com
@@ -4480,7 +4481,6 @@ https://apps.apple.com/ca/app/lime-supply/id1620058457
 https://apps.apple.com/ch/app/debix/id1581440132?l=en-GB
 https://apps.apple.com/ch/app/die-post/id378676700
 https://apps.apple.com/ch/app/media-markt-schweiz/id1169043480
-https://apps.apple.com/cz/app/my%C5%A1koda/id1632202810
 https://apps.apple.com/de/app/mediamarkt-deutschland/id386304604
 https://apps.apple.com/de/app/otto-shopping-m%C3%B6bel/id404844644
 https://apps.apple.com/de/app/saturn-deutschland/id557562682
@@ -4753,6 +4753,7 @@ https://cloudinary.com/console
 https://cms.adx.opera.com
 https://cms.mobile.monash/ 
 https://cockpit-eu-west-2.outscale.com/
+https://coinmate.io/api
 https://collabora.stg.inspectorio.com
 https://collections.monash.edu/
 https://com.etoro.openbook
@@ -4882,6 +4883,7 @@ https://ebctest.cybersource.com/boarding/v1/templates
 https://ebctest.cybersource.com/bos
 https://ebctest.cybersource.com/casemanagement
 https://ebctest.cybersource.com/cds/
+https://ebctest.cybersource.com/crm
 https://ebctest.cybersource.com/devicemanagement
 https://ebctest.cybersource.com/dmconfigapi
 https://ebctest.cybersource.com/epcapi
@@ -5035,6 +5037,7 @@ https://github.com/basecamp/once-campfire
 https://github.com/basecamp/trix
 https://github.com/basecamp/writebook
 https://github.com/better-auth/better-auth
+https://github.com/brave/*, https://github.com/brave-intl/*
 https://github.com/buildonspark/spark
 https://github.com/circlefin/aptos-cctp
 https://github.com/circlefin/arc-node
@@ -5227,6 +5230,7 @@ https://github.com/worldcoin/orb-relay-messages
 https://github.com/worldcoin/orb-rustzone
 https://github.com/worldcoin/orb-secure-element
 https://github.com/worldcoin/orb-software
+https://github.com/worldfnd/provekit
 https://gitlab.com/gitlab-org/gitaly
 https://gitlab.com/gitlab-org/gitlab
 https://gitlab.com/gitlab-org/gitlab-pages
@@ -6100,6 +6104,8 @@ https://monash.app.nutrip.com
 https://monashcollege.edu.au
 https://monster-customizer.classdojo.com/cf6dfa68-1a81-4c6d-bc0b-38f3666b37d6/index.html
 https://move.monash.edu/
+https://movieclub-int.kinepolis.com
+https://movienow-int.kinepolis.be/admin
 https://mstatic.usaa.com
 https://my.account.posti.fi
 https://my.arlo.com
@@ -6545,6 +6551,7 @@ https://services.chipotle.com
 https://services.unity.com
 https://sfleet.cortexpowered.com
 https://sflower.cortexpowered.com
+https://shop-acc.kinepolis.be/
 https://shop.ifood.com.br
 https://shop.lululemon.com
 https://shop.monash.edu/
@@ -7223,6 +7230,8 @@ identity-server-uat.nba.com
 identity-server.nba.com
 identity.clearme.com
 identity.yoti.com
+identityserver-acc.landmarkcinemas.com
+identityserver.landmarkcinemas.com
 idp-cf.euce1.indriverapp.com
 idp-gw-cf.latam-mx.usea1.aws.indriverapp.com
 idp-scf.euce1.indriverapp.com
@@ -7272,6 +7281,7 @@ invisionu.education
 invoices.razorpay.com
 io.coda
 io.coda.codaapp
+io.coinmate.app.android
 io.walt.app
 iowa-dev.gleague.nba.com
 iowa-qa.gleague.nba.com
@@ -7329,6 +7339,9 @@ kayak.ai
 kdrive.infomaniak.com/app/*/preview/*
 kdrive.infomaniak.com/app/office*/*
 kidswebservices.com
+kinepolis-studio.be
+kinepolis.megatix.be
+kinepolis/id368204284
 kit.snapchat.com
 kmeet.infomaniak.com
 knowage.developer.monespacesante.fr
@@ -7398,6 +7411,7 @@ livenation.me
 ljc-test.coupang.com
 ljc-test.tw.coupang.com
 ljc.coupang.com
+ljc.jp.coupang.com
 ljc.tw.coupang.com
 loadboard*.bykea.net/
 loanbuilder.com
@@ -7407,7 +7421,6 @@ logilife.logitech.com
 login-4ngbets.us.betfair.com
 login-4njbets.us.betfair.com
 login-accpt.portofantwerpbruges.com
-login-api.truelayer[-sandbox].com
 login-dev.nba.com
 login-dev.wnba.com
 login-qa.nba.com
@@ -7430,7 +7443,6 @@ login.rei.com
 login.remitly.com
 login.starbucks.co.jp
 login.swapcard.com
-login.truelayer[-sandbox].com
 login.wnba.com
 login.www.vaxvacationaccess.com
 logiq.logitech.io
@@ -7452,6 +7464,9 @@ loyalty.coupang.com
 loyalty.tw.coupang.com
 lps.dmp.gouv.fr
 lps2.dmp.gouv.fr
+luxfilmfestfilms.megatix.be
+luxfilmfestproducts.megatix.be
+luxfilmfesttickets.megatix.be
 lynx-dev.wnba.com
 lynx-qa.wnba.com
 lynx-qa2.wnba.com
@@ -7504,6 +7519,7 @@ marquee.gs.com
 marrtool.com
 matomo.cloud
 matrix.redditspace.com
+mauth.rocketnow.co.jp
 mauth.tw.coupang.com
 maximo-accpt.portofantwerp.com
 maximo-accpt.portofantwerpbruges.com
@@ -7529,7 +7545,6 @@ mcp.faraday.ai
 mcp.northwestregisteredagent.com
 mcp.staging.airtable.com
 mcp.stripe.com
-mcp.truelayer.com
 mds.marriott.com
 media-log.coupang.com
 media.drogas.lt
@@ -7578,6 +7593,7 @@ meinkonto.bild.de
 meliplay.com.ar
 meliplay.com.pe
 meliplay.com.uy
+member.rocketnow.co.jp
 member.tw.coupang.com
 member.watsons.com.tw
 memory.twilio.com
@@ -7646,6 +7662,7 @@ monitor.twilio.com
 moonpay.com
 motorcity.gleague.nba.com
 movie.indrive.com
+movieapi.kinepolis.megatix.be
 mpago.la
 mpago.li
 msg-cf.euce1.indriverapp.com
@@ -7837,6 +7854,7 @@ numbers.twilio.com
 nummus.robinhood.com
 nvJitLink APIs
 nycbasketball.nba.com
+nz.co.vista.android.movie.mjrtheatres
 oauth.deriv.com
 oauth.twilio.com
 obs-sensors.iris.acceptance.forescoutcloud.net
@@ -7854,7 +7872,6 @@ oklahomacity-qa.gleague.nba.com
 oklahomacity.gleague.nba.com
 om.vodafone.mva
 onboarding-*.cloud.com
-onboarding-api.truelayer.com
 onboarding.cloud.com
 onboarding.greenhouse.io
 one-world-radio-tomorrowland/id1485778856
@@ -7921,25 +7938,21 @@ pastela.app
 pata.wnba.com
 patientgpt.pennmedicine.k-test.connect-visit.com
 pay-admin.exodus.io
-pay-api.truelayer[-sandbox].com
 pay.8x8.com
 pay.coupang.com
 pay.exodus.io
 pay.ibex.exchange
+pay.rocketnow.co.jp
 pay.tokopediax.com
-pay.truelayer[-sandbox].com
 pay.tw.coupang.com
 pay.wallet.tg
 paybridge.booking.com
-paydirect.truelayer[-sandbox].com
 payment.backend-capital.com
 payment.coupang.com
 payment.coupangpay.com
 payment.pixiv.net
-payment.truelayer[-sandbox].com
 payment.tw.coupang.com
 paymentcomponent.booking.com
-payments-experience-api.truelayer[-sandbox].com
 payments.geneva-staging.chat
 payments.geneva-staging.com
 payments.hostinger.com
@@ -8208,6 +8221,7 @@ rise-api.stg.inspectorio.com
 rise.stg.inspectorio.com
 rivian.com
 rma.ui.com
+rnhelpcenter.rocketnow.co.jp
 ro.superbet.games
 ro.superbet.sport
 rocketpay.coupang.com
@@ -8281,7 +8295,6 @@ sems.nba.com
 sendgrid.com
 sensei.pixiv.net
 serverless.twilio.com
-service.fing.com
 service.iciparisxl.nl
 service.kruidvat.be
 service.kruidvat.nl
@@ -8297,7 +8310,6 @@ servicenl.iciparisxl.be
 session-share.playstation.com
 settings.superhuman.com
 sfc-gw-scf.sa.apse1.aws.indriverapp.com
-sftp.reports.truelayer.com
 sftp://ftp.developersites.com.au:45875
 sgnl.ai
 sgnl.cloud
@@ -8311,7 +8323,6 @@ share.portofantwerp.com
 share.portofantwerpbruges.com
 share.portswigger.net
 shop-id.tokopedia.com
-shop-pay-app-api.truelayer.com
 shop.app
 shop.com
 shop.coupang.com
@@ -8325,7 +8336,6 @@ shop.tiktok.com
 shop.tw.coupang.com
 shop.whoop.com
 shop.wyndhamvacationownership.trisept.travel
-shopify-admin.truelayer.com
 shopify.plus
 shopifyinbox.com
 shoppers.instacart.com
@@ -8408,6 +8418,7 @@ sso.mangerbouger.fr
 sso.marriott.com
 sso.oft.hyatt.com
 sso.ryadom.kz
+stage.landmarkcinemas.com
 stageline-api.corporatetools.com
 stageline.corporatetools.com
 staging-app.bany.dev
@@ -8570,6 +8581,12 @@ ticketmaster.com.br
 ticketmaster.com.mx
 ticketmaster.de
 tickets.crypto.com
+tickets.kinepolis.be
+tickets.kinepolis.ch
+tickets.kinepolis.es
+tickets.kinepolis.fr
+tickets.kinepolis.lu
+tickets.kinepolis.nl
 tiktok.com
 tlbe.prod.tomorrowland.com
 tlbr.prod.tomorrowland.com
@@ -8602,7 +8619,6 @@ trendyol.com
 trip.coupang.com
 trm.pinepaymentsolutions.com
 trs.nba.com
-truelayer-signing
 trunking.twilio.com
 trust.23andme.com
 trv-cf.euce1.indriverapp.com
@@ -8642,12 +8658,12 @@ us.cloud.com
 us.forescout.cloud
 us1.badoo.com
 usa.visa.com
-user-authentication-api.truelayer[-sandbox].com
 user-profile-staging.8x8.com
 user-profile.8x8.com
 usercontent.apps.nextcloud.com
 usercontent.koho.ca
-users-api.truelayer.com
+userprofile-acc.landmarkcinemas.com
+userprofile-ui.landmarkcinemas.com
 usersapiv2.epik.com
 uwa.mobilevikings.be
 v0.app
@@ -8772,7 +8788,6 @@ webapps.portofantwerp.com
 webapps.portofantwerpbruges.com
 webauthn.me	
 webhooks.booking.com
-webhooks.truelayer[-sandbox].com
 weblog.coupang.com
 webtask.run
 webtoolbox.notebleue.pro
@@ -8956,7 +8971,6 @@ www.fareharbor.com
 www.fi.dyson.com
 www.figma.com
 www.files.com
-www.fing.com*
 www.fluvius.be   
 www.fondation-vinci.com
 www.forescout.com
@@ -8994,12 +9008,21 @@ www.jaybirdsport.com
 www.juntasllegamos.indrive.com
 www.karwei.nl/*
 www.kayak.com
+www.kinepolis.be 
+www.kinepolis.biz
+www.kinepolis.ch 
+www.kinepolis.com 
+www.kinepolis.es 
+www.kinepolis.fr 
+www.kinepolis.lu 
+www.kinepolis.nl 
 www.kiwi.com
 www.koho.ca
 www.kruidvat.be
 www.kruidvat.nl
 www.kruidvatkids.nl
 www.lab-recherche-environnement.org
+www.landmarkcinemas.com
 www.libelle.nl
 www.lineup.com.mx
 www.linkedin.com
@@ -9037,6 +9060,7 @@ www.mercadolibre.com.sv
 www.mercadolivre.com
 www.mercadopago.com.ec
 www.mini.de
+www.mjrtheatres.com
 www.momondo.com
 www.monespacesante.fr
 www.moneyback.com.hk
@@ -9073,6 +9097,7 @@ www.prijsmepper.nl
 www.quip.com
 www.redoxengine.com
 www.registeredagentsinc.com
+www.rocketnow.co.jp
 www.rockstargames.com
 www.royalarena.dk
 www.s-pankki.fi
@@ -9260,12 +9285,6 @@ your-assigned-subdomain.files.com
 your-assigned-subdomain.hosted-by-files.com
 your-store.myshopify.com
 yourcompany.udemy.com
-yourdomain.freshcaller.com
-yourdomain.freshchat.com
-yourdomain.freshdesk.com
-yourdomain.freshrelease.com
-yourdomain.freshservice.com
-yourdomain.myfreshworks.com
 yritysmuutto.posti.fi
 ywh.admin.zecible.fr
 ywh.api.zecible.fr

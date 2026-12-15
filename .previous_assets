@@ -1921,6 +1921,7 @@
 6471528064
 647268330
 6479334468
+6504192460
 654671575
 6560104638
 657777015
@@ -3090,6 +3091,8 @@ Rivian iOS Application
 Roblox Client
 Roblox Engine
 Roblox Studio
+Rocket Now (Android)
+Rocket Now (iOS)
 Rockstar Games Launcher
 Ruby Driver
 Rust Driver
@@ -4563,6 +4566,7 @@ codeofconduct.visa.com
 codex.wordpress.org,codex.bbpress.org,codex.buddypress.org
 coinbase.com
 coinmarketcap.com
+coinmate.io
 collections.portswigger.net
 collector.zivver.com
 com.3mosquitos.MercadoLibre
@@ -5118,6 +5122,9 @@ crm.nextcloud.com
 cruises.booking.com
 cruises.priceline.com
 cs.money
+csg-d.rocketnow.co.jp
+csg-m.rocketnow.co.jp
+csg.rocketnow.co.jp
 csmessenger.coupang.com
 csp-pci.prod.codebig2.net
 css-tricks.com
@@ -5132,6 +5139,7 @@ cursor.sh
 custody.coinbase.com
 customer-academy.databricks.com
 customer-sessions.arkoselabs.com
+customer-web.rocketnow.co.jp
 customerevents.netflix.com
 customers.gitlab.com
 customerupdates.nextcloud.com
@@ -6659,6 +6667,7 @@ https://cmsnationaltrainingprogram.cms.gov/
 https://cockpit-eu-west-2.outscale.com/
 https://coda.io/*
 https://coda.io/signup/email
+https://coinmate.io/api
 https://collabora.stg.inspectorio.com
 https://collect.easyship.com/
 https://collections.monash.edu/
@@ -6839,6 +6848,7 @@ https://ebctest.cybersource.com/boarding/v1/templates
 https://ebctest.cybersource.com/bos
 https://ebctest.cybersource.com/casemanagement
 https://ebctest.cybersource.com/cds/
+https://ebctest.cybersource.com/crm
 https://ebctest.cybersource.com/devicemanagement
 https://ebctest.cybersource.com/dmconfigapi
 https://ebctest.cybersource.com/epcapi
@@ -7472,6 +7482,7 @@ https://github.com/worldcoin/orb-relay-messages
 https://github.com/worldcoin/orb-rustzone
 https://github.com/worldcoin/orb-secure-element
 https://github.com/worldcoin/orb-software
+https://github.com/worldfnd/provekit
 https://gitlab.com/gitlab-org/gitaly
 https://gitlab.com/gitlab-org/gitlab
 https://gitlab.com/gitlab-org/gitlab-pages
@@ -10441,6 +10452,7 @@ invitation.infomaniak.com
 invoices.razorpay.com
 io.coda
 io.coda.codaapp
+io.coinmate.app.android
 io.getdelta.android
 io.getdelta.ios
 io.metamask
@@ -10619,6 +10631,7 @@ livenation.me
 ljc-test.coupang.com
 ljc-test.tw.coupang.com
 ljc.coupang.com
+ljc.jp.coupang.com
 ljc.tw.coupang.com
 lms-stg-develop.eks-stg-use1.getaws.arubanetworks.com
 loadboard*.bykea.net/
@@ -10769,6 +10782,7 @@ marrtool.com
 matomo.cloud
 matrix.agent.*.tchap.gouv.fr
 matrix.redditspace.com
+mauth.rocketnow.co.jp
 mauth.tw.coupang.com
 maximo-accpt.portofantwerp.com
 maximo-accpt.portofantwerpbruges.com
@@ -10850,6 +10864,7 @@ meinkonto.bild.de
 meliplay.com.ar
 meliplay.com.pe
 meliplay.com.uy
+member.rocketnow.co.jp
 member.tw.coupang.com
 member.watsons.com.tw
 memory.twilio.com
@@ -11309,6 +11324,7 @@ pay.8x8.com
 pay.coupang.com
 pay.exodus.io
 pay.ibex.exchange
+pay.rocketnow.co.jp
 pay.tokopediax.com
 pay.truelayer[-sandbox].com
 pay.tw.coupang.com
@@ -11736,6 +11752,7 @@ rise-api.stg.inspectorio.com
 rise.stg.inspectorio.com
 rivian.com
 rma.ui.com
+rnhelpcenter.rocketnow.co.jp
 ro.superbet.games
 ro.superbet.sport
 rocketpay.coupang.com
@@ -12900,6 +12917,7 @@ www.recordedfuture.com
 www.redoxengine.com
 www.registeredagentsinc.com
 www.ritzcarlton.com/
+www.rocketnow.co.jp
 www.rockstargames.com
 www.royalarena.dk
 www.s-kaupat.fi
