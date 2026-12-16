@@ -673,6 +673,7 @@
 *.operationstechnology.io
 *.opr.news
 *.opsgenie.com
+*.optimuscards.com
 *.optus.com.au
 *.origindigital-pac.com.au
 *.osite99.com
@@ -872,6 +873,8 @@
 *.spotify.net
 *.spring-media.de
 *.springtools.de
+*.sqills.com
+*.sqills.team
 *.srvcs.tumblr.com
 *.stadtwien.onmicrosoft.com
 *.stag.tomorrowland.com
@@ -924,8 +927,8 @@
 *.tinderwebstaging.com
 *.tktnew.com
 *.tomorrowland.com
-*.tools.thefork.tech
 *.toolsforhumanity.com
+*.topperpay.com
 *.tospotify.com
 *.trac.wordpress.org, *.svn.wordpress.org, *.git.wordpress.org
 *.trainpal.com,*.mytrainpal.com
@@ -939,6 +942,9 @@
 *.trip.com
 *.triplinkintl.com
 *.trouw.nl
+*.truelayer.cloud
+*.truelayer.com
+*.truelayer.io
 *.tstaging.com
 *.tstaging.tools
 *.tucarro.com.ve
@@ -964,6 +970,7 @@
 *.unreal-agents.jitsi.net
 *.unrealengine.com
 *.unrealtournament.com
+*.uphold.com
 *.uscc.com
 *.uscc.net
 *.uscellular.com
@@ -998,7 +1005,6 @@
 *.vliegwinkel.nl
 *.vod2.infomaniak.com
 *.volkskrant.nl
-*.volkswagen.de
 *.vpn.hackerone.net
 *.vtm.be
 *.vtmgo.be
@@ -1091,7 +1097,6 @@ api*.netflix.com
 api-*.soundcloud.com
 app*.hubspot.com
 app-*.easy4ipcloud.com
-bugcrowd-*your-own-instance*.cloud.mattermost.com/
 casino.*.betmgm.com/en/games (read "Find a Game to test on our targets")
 dcfgateway*.marriott.com
 developer*.earlywarning.com
