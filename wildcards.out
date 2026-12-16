@@ -209,7 +209,6 @@
 *.coinbase.com
 *.computerbild.de
 *.consumer.worldcoin.org
-*.contactallerg(y|ie).uzleuven.be
 *.corporatetools.com
 *.cp.dyson.com
 *.creditkarma.ca
@@ -441,7 +440,6 @@
 *.iciparisxl.lu
 *.iciparisxl.nl
 *.id.realestate.com.au
-*.ikarem.io
 *.immedia-semi.com/*
 *.in2tel.ie
 *.indeed.net
@@ -502,7 +500,6 @@
 *.kruidvat.be
 *.kruidvat.nl
 *.kruidvatkids.nl
-*.kwsdose.be
 *.labs.8x8.com
 *.landmarkcinemas.com
 *.lemonsqueezy.com
@@ -550,7 +547,6 @@
 *.mediatonic.co.uk
 *.megatix.be  
 *.melonapp.com
-*.meraki.com
 *.mercadolibre.cl
 *.mercadolibre.com
 *.mercadolibre.com.ar
@@ -587,7 +583,6 @@
 *.miot-spec.org
 *.mipay.com
 *.mipay.net
-*.mir.uzleuven.be
 *.mitt.vimla.se
 *.mittforetag.telenor.se
 *.miui.cn
@@ -628,7 +623,6 @@
 *.napoleongames.be
 *.napoleongames.ro
 *.napoleonsports.be
-*.network-auth.com
 *.newegg.ca
 *.newegg.com
 *.nextcapital.com
@@ -717,7 +711,6 @@
 *.playstation.net
 *.playticorp.com
 *.playtika.com
-*.playuzleuven.be
 *.playwsop.com
 *.pns.hk
 *.points.com
@@ -942,9 +935,6 @@
 *.trip.com
 *.triplinkintl.com
 *.trouw.nl
-*.truelayer.cloud
-*.truelayer.com
-*.truelayer.io
 *.tstaging.com
 *.tstaging.tools
 *.tucarro.com.ve
@@ -975,7 +965,6 @@
 *.uscc.net
 *.uscellular.com
 *.uvahealthpcod.org
-*.uzleuven.*
 *.vacationhomerentals.com
 *.varonis.com
 *.varonis.io
@@ -1080,9 +1069,7 @@
 *.zomans.com
 *.zomato.com
 *dev*.arlo.com
-*idp*.uzleuven.be
 *qa*.arlo.com
-*stag*.uzleuven.be
 *test*.bykea.net
 3rd party services hosted at *.sophos.com
 Any associated *.atlassian.com or *.atl-paas.net domain that can be exploited DIRECTLY from the *.atlassian.net instance

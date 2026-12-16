@@ -588,15 +588,18 @@ https://catering.chipotle.com
 https://services.chipotle.com
 https://apps.apple.com/us/app/chipotle-fresh-food/id327228455
 https://play.google.com/store/search?q=chipotle+mexican+grill&c=apps
-Cisco Meraki Systems Manager
-Cisco Meraki Dashboard Mobile Application (iOS and Android)
-Cisco Campus Gateways
-Cisco Catalyst 9200L Series Switches (Cloud-Managed)
-Cisco Meraki MX & Z Series Security Appliances (Including vMX)
-Cisco Meraki MS Switches
-Cisco Meraki MR Access Points
-Cisco Meraki MV Smart Cameras
-Cisco Meraki MG Fixed Wireless Access Devices
+████████████
+███████████
+████████████████████████████
+██████████████████
+███████████████████████████████████████████████████████████
+█████████████████████
+████████████████████████████████████████████████████
+██████████████████████████████████████████████████████████████
+████████████████████████
+█████████████████████████████
+█████████████████████████████
+█████████████████████████████████████████████
 https://www.wien.gv.at
 https://www.gesundheitsverbund.at
 https://www.akhwien.at
