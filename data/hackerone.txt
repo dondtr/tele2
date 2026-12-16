@@ -2895,17 +2895,6 @@ www.s-pankki.fi
 com.yahoo.mobile.client.android.flickr
 modefestival.com
 www.whatismode.com
-737216887
-https://github.com/innocraft/
-https://github.com/matomo-org
-https://github.com/matomo-org/developer-documentation
-https://github.com/matomo-org/docker
-https://github.com/matomo-org/matomo
-https://github.com/matomo-org/tracker-proxy
-https://plugins.matomo.org/developer/innocraft
-https://plugins.matomo.org/developer/matomo-org
-matomo.cloud
-org.piwik.mobile2
 *vc.logitech.com
 1018340690
 1294578643
@@ -3189,6 +3178,7 @@ web.crypto.com
 com.goodrx
 com.goodrx.iphone
 www.goodrx.com
+www.scriptdrop.co
 https://github.com/nodejs/node
 api.ort-one-pingone.com
 apps.ort-one-pingone.com
