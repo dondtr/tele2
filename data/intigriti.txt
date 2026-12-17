@@ -214,47 +214,6 @@ gammacademy.be
 karwei-promotiepunt.nl
 gammalokaal.nl
 nl.gamma.verf
-booking.mjrtheatres.com
-extras.landmarkcinemas.com
-identityserver.landmarkcinemas.com
-kinepolis.megatix.be
-luxfilmfestfilms.megatix.be
-luxfilmfestproducts.megatix.be
-luxfilmfesttickets.megatix.be
-movieapi.kinepolis.megatix.be
-tickets.kinepolis.be
-tickets.kinepolis.ch
-tickets.kinepolis.es
-tickets.kinepolis.fr
-tickets.kinepolis.lu
-tickets.kinepolis.nl
-userprofile-ui.landmarkcinemas.com
-www.kinepolis.be 
-www.kinepolis.ch 
-www.kinepolis.com 
-www.kinepolis.es 
-www.kinepolis.fr 
-www.kinepolis.lu 
-www.kinepolis.nl 
-www.landmarkcinemas.com
-www.mjrtheatres.com
-business.kinepolis.be
-business.kinepolis.lu
-business.kinepolis.nl
-com.inthepocket.kinepolis
-extras-acc.landmarkcinemas.com
-https://movieclub-int.kinepolis.com
-https://movienow-int.kinepolis.be/admin
-https://shop-acc.kinepolis.be/
-identityserver-acc.landmarkcinemas.com
-kinepolis-studio.be
-kinepolis/id368204284
-nz.co.vista.android.movie.mjrtheatres
-stage.landmarkcinemas.com
-userprofile-acc.landmarkcinemas.com
-www.kinepolis.biz
-522089287
-egaming.kinepolis.es
 www.kruidvat.nl
 www.kruidvat.be
 Kruidvat BE iOS
@@ -435,9 +394,6 @@ kws-companion/id1342124012
 mynexuz.be
 mynexuzhealth/id1459856321
 liquidfiles.nexuzhealth.com
-idp-url.nexuzhealth.be
- idp-contact.nexuzhealth.be
-media.nexuzhealth.be/patient/ 
 analytics.ninjakiwi.com
 api.ninjakiwi.com
 guts.ninjakiwi.com
@@ -589,12 +545,6 @@ www.transsicura.ch
 *transsicura.ch
 All other Web and mobile APPs owned by SBB 
 All other SBB owned IT assets
-staging.api.danalock.com
-Danalock Android
-Danalock IOS
-https://danalock.com/
-https://staging.airbnb.danalock.com/login
-https://api.danalock.com/swagger/index.html
 SimScale API
 SimScale Platform
 SimScale Forum
@@ -711,16 +661,6 @@ Brand Sites
 myaccount.vtm.be
 vtm.be/vtmgo
 vtmgo.be
-https://app.getflywheel.com
-https://getflywheel.com
-https://my.wpengine.com
-https://payments.wpengine.com
-https://wpengine.com
-WP Engine-developed WordPress Plugins and Themes
-https://makeshift.film
-https://studiopress.blog
-https://torquemag.io
-https://velocitize.com
 www.watsons.com.hk
 www10.watsons.com.hk
 Watsons Hong Kong Android
