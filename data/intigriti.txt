@@ -218,47 +218,6 @@ gammacademy.be
 karwei-promotiepunt.nl
 gammalokaal.nl
 nl.gamma.verf
-booking.mjrtheatres.com
-extras.landmarkcinemas.com
-identityserver.landmarkcinemas.com
-kinepolis.megatix.be
-luxfilmfestfilms.megatix.be
-luxfilmfestproducts.megatix.be
-luxfilmfesttickets.megatix.be
-movieapi.kinepolis.megatix.be
-tickets.kinepolis.be
-tickets.kinepolis.ch
-tickets.kinepolis.es
-tickets.kinepolis.fr
-tickets.kinepolis.lu
-tickets.kinepolis.nl
-userprofile-ui.landmarkcinemas.com
-www.kinepolis.be 
-www.kinepolis.ch 
-www.kinepolis.com 
-www.kinepolis.es 
-www.kinepolis.fr 
-www.kinepolis.lu 
-www.kinepolis.nl 
-www.landmarkcinemas.com
-www.mjrtheatres.com
-business.kinepolis.be
-business.kinepolis.lu
-business.kinepolis.nl
-com.inthepocket.kinepolis
-extras-acc.landmarkcinemas.com
-https://movieclub-int.kinepolis.com
-https://movienow-int.kinepolis.be/admin
-https://shop-acc.kinepolis.be/
-identityserver-acc.landmarkcinemas.com
-kinepolis-studio.be
-kinepolis/id368204284
-nz.co.vista.android.movie.mjrtheatres
-stage.landmarkcinemas.com
-userprofile-acc.landmarkcinemas.com
-www.kinepolis.biz
-522089287
-egaming.kinepolis.es
 www.kruidvat.nl
 www.kruidvat.be
 Kruidvat BE iOS
@@ -565,12 +524,6 @@ www.transsicura.ch
 *transsicura.ch
 All other Web and mobile APPs owned by SBB 
 All other SBB owned IT assets
-staging.api.danalock.com
-Danalock Android
-Danalock IOS
-https://danalock.com/
-https://staging.airbnb.danalock.com/login
-https://api.danalock.com/swagger/index.html
 SimScale API
 SimScale Platform
 SimScale Forum
@@ -650,33 +603,6 @@ Any related Torfs domain
 myaccount.trouw.nl
 www.trouw.nl
 www.trouw.nl/abonnementen
-autodiscover.uzleuven.be
-ecrf.uzleuven.be
-extranet-asa.uzleuven.be
-extranet.uzleuven.be
-liquidfiles.uzleuven.be
-mx1.uzleuven.be
-mx2.uzleuven.be
-pcrstudioruzb.uzleuven.be
-prddsplunkhf.uzleuven.be
-sts.uzleuven.be
-www.uzleuven.be
-193.58.149.121,193.58.149.98,193.58.149.82,193.58.149.101,193.58.149.107,193.58.149.108,193.58.149.111
-wp5-truststroke.uzleuven.be
-cardsonline.azdiest.be
-liquidfilestest.uzleuven.be
-random.uzleuven.be/random/
-teststs.uzleuven.be
-w1.uzleuven.be
-cardsonlinetst.azdiest.be
-*dev.uzleuven.be
-files.uzleuven.be
-kumulus.uzleuven.be
-mijnacc.uzleuven.be
-mirc.uzleuven.be
-prddnighting01.uzleuven.be
-w1.uzleuven.be/random
-ziekenhuisschool.be
 API's
 Sockets
 Mobile Applications
