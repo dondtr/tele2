@@ -11,7 +11,6 @@
  idp-contact.nexuzhealth.be
  login-test.portofantwerpbruges.com/
  mix.monash.edu 
- new CDI-based architecture
 (*.post.ch:80|*.post.ch:443) AND 194.41.128.0/17
 (se|fi|uk).bingo.com
 *-api-*.acronis.com
@@ -117,8 +116,6 @@
 *.arloxcld.com
 *.artifactory.marriott.com
 *.artstation.com
-*.as-nmt.de
-*.asadcdn.com
 *.asana.biz
 *.assurancewireless.com
 *.atairbnb.com
@@ -128,8 +125,6 @@
 *.atspotify.com
 *.audible.(TLD)
 *.audicagame.com
-*.auth.bild.de
-*.autobild.de
 *.avecspotify.com
 *.ayco.com
 *.backblazeb2.com
@@ -146,9 +141,6 @@
 *.betfair.se
 *.betsharedservices.io
 *.betviewapi.com
-*.bild.de
-*.bild.design
-*.bild.tv
 *.bingoblitz.com
 *.bionic.ai
 *.bitdefender.com
@@ -180,7 +172,6 @@
 *.bybit.tr
 *.bykea.net
 *.byspotify.com
-*.bz-berlin.de
 *.caesarsgames.com
 *.call-control.ie
 *.canva-apps.cn
@@ -222,7 +213,6 @@
 *.cognitiveperformer.com
 *.coinbase-corp.com
 *.coinbase.com
-*.computerbild.de
 *.consumer.worldcoin.org
 *.corporatetools.com
 *.cp.dyson.com
@@ -286,7 +276,6 @@
 *.easy.ac
 *.edition.in
 *.eero.com
-*.ein-herz-fuer-kinder.de
 *.ela.st
 *.elastic.co
 *.elastic.dev
@@ -345,7 +334,6 @@
 *.fareharbor.engineering
 *.feednews.com
 *.fetlife.com
-*.fitbook.de
 *.flickr.com
 *.flipkey.com
 *.floqast.app
@@ -367,7 +355,6 @@
 *.gamma.be/*
 *.gamma.nl/*
 *.gateway.marriott.com
-*.germany.politico.eu
 *.gesundheitsverbund.at
 *.getdbt.com
 *.gethypr.com
@@ -418,7 +405,6 @@
 *.helloworks.com
 *.here.com
 *.hereapi.com
-*.hey.bild.de
 *.hey.com
 *.hhc247.org
 *.hicloudcam.com
@@ -616,7 +602,6 @@
 *.mworld.com
 *.myfitnesspal.com
 *.myharmony.com
-*.myhomebook.de
 *.myklpages.com/*
 *.myseek.xyz
 *.mysqueezebox.com
@@ -701,8 +686,6 @@
 *.personio.de
 *.personio.tools
 *.personiowhistleblowing.com
-*.petbook-magazine.com/
-*.petbook.de
 *.piaservers.com
 *.piaservers.net
 *.pinterest.com Web Apps
@@ -857,12 +840,9 @@
 *.soundcloud.org
 *.soundon.global
 *.soyoustart.com
-*.sportbild.de
 *.sportinglife.com
 *.spotify.com
 *.spotify.net
-*.spring-media.de
-*.springtools.de
 *.sqills.com
 *.sqills.team
 *.srvcs.tumblr.com
@@ -879,7 +859,6 @@
 *.streamlabscharity.com
 *.stripchat.com
 *.stripe.com
-*.stylebook.de
 *.subp-router.hereapi.com
 *.super.xyz
 *.superbet.com
@@ -893,7 +872,6 @@
 *.swaps.xyz
 *.swisspass.ch
 *.teams.cloudflare.com
-*.techbook.de
 *.telenor.se
 *.telenorinpli.se
 *.tesla.cn
@@ -923,7 +901,6 @@
 *.trac.wordpress.org, *.svn.wordpress.org, *.git.wordpress.org
 *.trainpal.com,*.mytrainpal.com
 *.transferwise.com
-*.travelbook.de
 *.travix.com
 *.travix.io
 *.trekpleister.nl
@@ -1009,7 +986,6 @@
 *.weareone.world
 *.wellsfargo.com
 *.wellsfargoadvisors.com
-*.welt.de
 *.werkenbijgamma.be
 *.werkenbijgamma.nl
 *.werkenbijkarwei.nl
@@ -1020,7 +996,6 @@
 *.wien.gv.at
 *.wienkav.at
 *.wise.com
-*.wissen-sie-mehr.de
 *.withairbnb.com
 *.withbuddies.com
 *.withspotify.com
@@ -1193,7 +1168,6 @@
 172.26.2.133
 172.26.39.9
 174.44.253.152/29
-18.184.198.198, 18.185.214.59, 18.194.109.179, 3.121.117.72, 3.121.138.10, 3.121.138.128, 3.121.138.134, 3.121.138.170, 3.121.138.33, 3.121.138.43, 3.124.248.208, 35.156.137.39
 185.210.32.0/22
 185.26.180.0/22
 188.118.8.0/25
@@ -1563,7 +1537,6 @@ All Chime Assets
 All In Scope Targets
 All Motorola Devices running Android 13 and above. 
 All Other BitMEX Assets
-All Other NVIDIA Container Toolkit Assets
 All internet facing Sky DACH assets
 All internet facing Sky Italy assets 
 All internet facing Sky UK/ROI assets
@@ -1675,9 +1648,6 @@ COUPANG LIVE CREATOR (AOS)
 COUPANG LIVE CREATOR (IOS)
 COUPANG PLAY (AOS)
 COUPANG PLAY (IOS)
-CUDA Driver APIs
-CUDA Libraries
-CUDA Runtime APIs
 Canva (Android)
 Canva (Chrome Extension)
 Canva (iOS)
@@ -1899,7 +1869,6 @@ HelloFax.com
 HelloSign.com
 Hilton Franchised Properties
 Hilton Third Party Applications - *.hilton.com
-Host GPU visibility or state from containers granted GPU access
 HubSpot Android Mobile App
 HubSpot Sales Office 365 add-in
 HubSpot iOS Mobile App
@@ -2066,9 +2035,6 @@ Munkisrv Open Source Project
 NARZO 80 Lite 4G
 NARZO 80 Pro 5G
 NARZO 80x 5G
-NVCC
-NVIDIA Nsight Developer Tools
-NVRTC library
 Naasapi.optus.com.au
 Narzo 80 lite 5G
 Native: Urban Company smart appliances (smart locks, RO water purifiers, smart ACs)
@@ -2096,7 +2062,6 @@ Notion Desktop App
 Notion Frontend
 Notion Integrations
 Notion MCP
-Nsight Systems
 OKX Android APK
 OKX Wallet Chrome Extension
 OKX Wallet Edge Add-ons
@@ -2315,6 +2280,7 @@ Tesla vehicle hardware that you own
 The Perfume Shop Android
 The Perfume Shop iOS
 Third Party Application
+Third Party Marketplace Apps
 Third Party Targets
 Third-party dependency versions
 ThousandEyes Endpoint Agent 
@@ -2513,7 +2479,6 @@ ads-partners.tw.coupang.com
 ads.snapchat.com
 ads.temu.com
 ads.tiktok.com
-adtechnology.axelspringer.com
 advisories.gitlab.com
 aebddc74953f248bc8455665b0f7d47b-78af959a11e5d0c1.elb.us-east-1.amazonaws.com
 aff.capital.com
@@ -2948,7 +2913,6 @@ bf-gw-cf.latam-pe.saea1.aws.indriverapp.com
 bid-cf.africa.afso1.aws.indriverapp.com
 bid-gw-cf.africa.afso1.aws.indriverapp.com
 bid-gw-scf.sa.apse1.aws.indriverapp.com
-bild.de
 billingsupport.chaturbate.com
 bilt.marriott.com
 biolibre.ar
@@ -3045,7 +3009,6 @@ campaign.theperfumeshop.com
 campaign.trekpleister.nl
 campaign.watsons.com.tr
 campaigns.theperfumeshop.com
-cancellation.prod.ps.welt.de
 canton-dev.gleague.nba.com
 canton-qa.gleague.nba.com
 canton.gleague.nba.com
@@ -3714,7 +3677,6 @@ dco.coupang.com
 dco.tw.coupang.com
 de.bmw.connected.mobile20.row
 de.forescout.cloud
-dealer.prod.ps.axelspringer.de/purchases/*
 debug.8x8.com
 debug.clairvoyance.indrive.tech
 decision.swiftfinancial.com
@@ -3776,7 +3738,6 @@ dif.tech.plata
 digili.s-cloud.fi
 digital.kruidvat.be
 digital.kruidvat.nl
-digital.welt.de
 digitalspecs.portofantwerpbruges.com
 digitalwallets.corporatetools.com
 dipswitch.corporatetools.com
@@ -3847,7 +3808,6 @@ editeurs.developer.monespacesante.fr
 editeurs.monespacesante.fr
 edition.iciparisxl.nl
 editionhotels.com
-editorial.one
 education.github.com
 eero Devices
 effecthouse.tiktok.com
@@ -3865,7 +3825,6 @@ en.casinohuone.com
 en.kolikkopelit.com
 en.ottokasino.com
 enroll.clearme.com
-epaper.welt.de
 epik.com
 epptool-ctld.verisign-grs.com (EPP service; DNS related)
 epsilon.kc.epik.com
@@ -4045,7 +4004,6 @@ go-cms.tw.coupang.com
 go.capital.com
 go.geneva-staging.com
 go.stripchat.com
-go.welt.de
 goldmansachsindices.com
 googleplace*.bykea.net
 grab.careers
@@ -5336,6 +5294,7 @@ https://marketplace.atlassian.com/apps/1210818/scroll-versions-for-confluence?ho
 https://marketplace.atlassian.com/apps/1210820/dynamic-forms-for-jira?hosting=cloud&tab=overview
 https://marketplace.atlassian.com/apps/1210934/awesome-graphs-for-bitbucket?hosting=cloud
 https://marketplace.atlassian.com/apps/1210934/awesome-graphs-for-bitbucket?hosting=datacenter
+https://marketplace.atlassian.com/apps/1210992/atlassian-plugin-sdk-deb?hosting=cloud
 https://marketplace.atlassian.com/apps/1211022/?hosting=cloud
 https://marketplace.atlassian.com/apps/1211022/?hosting=datacenter&tab=overview
 https://marketplace.atlassian.com/apps/1211022/links-hierarchy-jira-agile?hosting=server&tab=overview
@@ -5353,7 +5312,9 @@ https://marketplace.atlassian.com/apps/1211159/advanced-codeblocks-for-confluenc
 https://marketplace.atlassian.com/apps/1211159/advanced-codeblocks-for-confluence?hosting=cloud
 https://marketplace.atlassian.com/apps/1211159/advanced-codeblocks-for-confluence?hosting=datacenter&tab=overview
 https://marketplace.atlassian.com/apps/1211199/pocketquery-sql-rest-for-confluence?hosting=cloud&tab=overview
+https://marketplace.atlassian.com/apps/1211203/bitbucket-server-protect-unmerged-hook?hosting=datacenter
 https://marketplace.atlassian.com/apps/1211243/timetracker-time-tracking-timesheet-reporting-for-jira?hosting=cloud&tab=overview
+https://marketplace.atlassian.com/apps/1211246/autolink-plugin-for-jira?hosting=datacenter
 https://marketplace.atlassian.com/apps/1211303/workzone-pullrequest-workflow?hosting=cloud
 https://marketplace.atlassian.com/apps/1211303/workzone-pullrequest-workflow?hosting=datacenter
 https://marketplace.atlassian.com/apps/1211303/workzone-pullrequest-workflow?hosting=server
@@ -5361,10 +5322,12 @@ https://marketplace.atlassian.com/apps/1211314/three-dimensional-date-gadgets?ho
 https://marketplace.atlassian.com/apps/1211376/jenkins-integration-for-jira?hosting=cloud&tab=overview
 https://marketplace.atlassian.com/apps/1211376/jenkins-integration-for-jira?hosting=datacenter&tab=overview
 https://marketplace.atlassian.com/apps/1211376/jenkins-integration-for-jira?hosting=server&tab=overview
+https://marketplace.atlassian.com/apps/1211449/auto-unapprove-for-bitbucket-server?hosting=datacenter
 https://marketplace.atlassian.com/apps/1211459/mobility-for-jira-mobile-for-enterprise-teams?hosting=datacenter&tab=overview
 https://marketplace.atlassian.com/apps/1211459/mobility-for-jira-mobile-for-enterprise-teams?hosting=server&tab=overview
 https://marketplace.atlassian.com/apps/1211459/mobility-for-jira-mobile-jira-team?hosting=cloud&tab=overview
 https://marketplace.atlassian.com/apps/1211562/checklists-for-jira-enterprise-by-herocoders?tab=overview&hosting=cloud
+https://marketplace.atlassian.com/apps/1211596/whos-looking-for-jira-cloud?hosting=cloud
 https://marketplace.atlassian.com/apps/1211616/scroll-translations-for-confluence?hosting=datacenter
 https://marketplace.atlassian.com/apps/1211625/sumup-for-jira?hosting=cloud&tab=overview
 https://marketplace.atlassian.com/apps/1211636/scroll-viewport-for-confluence?hosting=cloud
@@ -5372,6 +5335,8 @@ https://marketplace.atlassian.com/apps/1211636/scroll-viewport-for-confluence?ho
 https://marketplace.atlassian.com/apps/1211639/comment-history-for-jira?hosting=cloud&tab=overview
 https://marketplace.atlassian.com/apps/1211642/subversion-alm-for-the-enterprise?hosting=datacenter&tab=overview
 https://marketplace.atlassian.com/apps/1211642/subversion-alm-for-the-enterprise?hosting=server&tab=overview
+https://marketplace.atlassian.com/apps/1211644/questions-for-confluence?hosting=cloud
+https://marketplace.atlassian.com/apps/1211644/questions-for-confluence?hosting=datacenter
 https://marketplace.atlassian.com/apps/1211675/git-for-confluence?hosting=cloud&tab=overview
 https://marketplace.atlassian.com/apps/1211800/glossary?hosting=cloud
 https://marketplace.atlassian.com/apps/1211855/faq-for-confluence?hosting=cloud&tab=overview
@@ -5389,10 +5354,14 @@ https://marketplace.atlassian.com/apps/1212124/spectrum-formatting-macros?hostin
 https://marketplace.atlassian.com/apps/1212126/k-sso-saml-sso-oauth-kerberos-user-management-for-confluence?hosting=datacenter&tab=overview
 https://marketplace.atlassian.com/apps/1212129/saml-single-sign-on-sso-confluence?hosting=datacenter&tab=overview
 https://marketplace.atlassian.com/apps/1212130/saml-single-sign-on-sso-jira-saml-sso?hosting=datacenter&tab=overview
+https://marketplace.atlassian.com/apps/1212136/advanced-roadmaps-formerly-portfolio?hosting=datacenter
+https://marketplace.atlassian.com/apps/1212137/insight-asset-management?hosting=datacenter
 https://marketplace.atlassian.com/apps/1212161/extension-for-jira-service-desk?hosting=cloud&tab=overview
 https://marketplace.atlassian.com/apps/1212486/elements-spreadsheet-for-confluence?hosting=cloud
 https://marketplace.atlassian.com/apps/1212507/smart-attachments-for-jira?hosting=cloud
 https://marketplace.atlassian.com/apps/1212523/requirements-yogi?hosting=cloud
+https://marketplace.atlassian.com/apps/1212632/look-and-feel-for-bitbucket-server?hosting=datacenter
+https://marketplace.atlassian.com/apps/1212778/my-reminders-for-jira?hosting=cloud
 https://marketplace.atlassian.com/apps/1212796/balsamiq-wireframes-for-jira-cloud?hosting=cloud&tab=overview
 https://marketplace.atlassian.com/apps/1212840/reminders-for-bitbucket?hosting=datacenter
 https://marketplace.atlassian.com/apps/1212840/reminders-for-bitbucket?hosting=server&tab=overview
@@ -5415,9 +5384,17 @@ https://marketplace.atlassian.com/apps/1214056/sub-task-manager-for-jira?hosting
 https://marketplace.atlassian.com/apps/1214094/requirement-yogi-for-jira?hosting=cloud
 https://marketplace.atlassian.com/apps/1214110/courses-and-quizzes-lms-for-confluence?hosting=cloud
 https://marketplace.atlassian.com/apps/1214272/task-reminder-for-confluence?hosting=cloud&tab=overview
+https://marketplace.atlassian.com/apps/1214351/disable-referer-for-bitbucket-server?hosting=datacenter
 https://marketplace.atlassian.com/apps/1214373/subcomponents-for-jira-cloud?hosting=cloud&tab=overview
 https://marketplace.atlassian.com/apps/1214394/menu-gadget?hosting=cloud&tab=overview
+https://marketplace.atlassian.com/apps/1214509/entity-property-tool-for-jira?hosting=cloud
+https://marketplace.atlassian.com/apps/1214527/javascript-charts-for-jira-cloud?hosting=cloud
 https://marketplace.atlassian.com/apps/1214613/multiple-filters-chart-gadget?hosting=cloud
+https://marketplace.atlassian.com/apps/1214632/rich-text-gadget-for-jira?hosting=cloud
+https://marketplace.atlassian.com/apps/1214668/insight-discovery?hosting=cloud
+https://marketplace.atlassian.com/apps/1214668/insight-discovery?hosting=datacenter
+https://marketplace.atlassian.com/apps/1214757/hackathon-for-jira?hosting=cloud
+https://marketplace.atlassian.com/apps/1214912/better-code-macro-for-confluence?hosting=cloud
 https://marketplace.atlassian.com/apps/1214971/handy-macros-for-confluence-status-dropdown-formatting?hosting=datacenter
 https://marketplace.atlassian.com/apps/1214971/handy-macros-for-confluence?hosting=cloud
 https://marketplace.atlassian.com/apps/1215055/slack-for-confluence?hosting=cloud
@@ -5430,9 +5407,13 @@ https://marketplace.atlassian.com/apps/1215414/pivot-report?hosting=cloud&tab=ov
 https://marketplace.atlassian.com/apps/1215414/pivot-report?hosting=datacenter&tab=overview
 https://marketplace.atlassian.com/apps/1215414/pivot-report?hosting=server&tab=overview
 https://marketplace.atlassian.com/apps/1215431/ai-powered-automated-release-notes-for-jira?hosting=cloud&tab=overview
+https://marketplace.atlassian.com/apps/1215460/automation-for-jira-data-center-and-server?hosting=datacenter
+https://marketplace.atlassian.com/apps/1215460/automation-for-jira-server?hosting=cloud
 https://marketplace.atlassian.com/apps/1215695/easy-agile-roadmaps-for-jira?hosting=cloud&tab=overview
 https://marketplace.atlassian.com/apps/1215764/calendar-heatmap-gadget?hosting=cloud&tab=overview
 https://marketplace.atlassian.com/apps/1215768/agile-velocity-chart-gadget?hosting=cloud
+https://marketplace.atlassian.com/apps/1215795/analytics-for-confluence?hosting=cloud
+https://marketplace.atlassian.com/apps/1215833/proforma-forms-checklist-for-jira?hosting=datacenter
 https://marketplace.atlassian.com/apps/1215843/global-pull-request-organizr?hosting=datacenter
 https://marketplace.atlassian.com/apps/1215843/global-pull-request-organizr?hosting=server
 https://marketplace.atlassian.com/apps/1215875/scrum-poker-estimates-for-confluence?hosting=cloud&tab=overview
@@ -5440,6 +5421,10 @@ https://marketplace.atlassian.com/apps/1216054/agile-retrospectives-for-confluen
 https://marketplace.atlassian.com/apps/1216054/agile-retrospectives-for-confluence?tab=overview&hosting=cloud
 https://marketplace.atlassian.com/apps/1216056/refined-toolkit-for-confluence-cloud?hosting=cloud&tab=overview
 https://marketplace.atlassian.com/apps/1216060/atlas-crm-customers-in-confluence?hosting=cloud
+https://marketplace.atlassian.com/apps/1216074/insight-macro-for-confluence?hosting=datacenter
+https://marketplace.atlassian.com/apps/1216079/statuspage-for-jira-service-management?hosting=cloud
+https://marketplace.atlassian.com/apps/1216079/statuspage-for-jira-service-management?hosting=datacenter
+https://marketplace.atlassian.com/apps/1216096/sso-for-atlassian-server-and-data-center?hosting=datacenter
 https://marketplace.atlassian.com/apps/1216106/github-links-for-confluence?hosting=cloud&tab=overview
 https://marketplace.atlassian.com/apps/1216286/gitlab-for-confluence?hosting=cloud&tab=overview
 https://marketplace.atlassian.com/apps/1216313/google-sheets-integration?hosting=cloud&tab=overview
@@ -5461,6 +5446,7 @@ https://marketplace.atlassian.com/apps/1216661/actionableagile-for-jira-agile-me
 https://marketplace.atlassian.com/apps/1216661/actionableagile-for-jira-agile-metrics?hosting=datacenter&tab=overview
 https://marketplace.atlassian.com/apps/1216661/actionableagile-for-jira-agile-metrics?hosting=server
 https://marketplace.atlassian.com/apps/1216661/actionableagile-for-jira-agile-metrics?hosting=server&tab=overview
+https://marketplace.atlassian.com/apps/1216863/jira-cloud-for-slack-official?hosting=cloud&tab=overview
 https://marketplace.atlassian.com/apps/1216979/smart-courses-for-confluence-lms?hosting=cloud&tab=overview
 https://marketplace.atlassian.com/apps/1216988/timesheet-tracking-for-jira?hosting=cloud&tab=overview
 https://marketplace.atlassian.com/apps/1217037/scroll-exporter-extensions?hosting=cloud
@@ -5477,16 +5463,25 @@ https://marketplace.atlassian.com/apps/1217608/scroll-documents-for-confluence?h
 https://marketplace.atlassian.com/apps/1217608/scroll-documents-for-confluence?hosting=datacenter&tab=overview
 https://marketplace.atlassian.com/apps/1217652/content-status-for-confluence?hosting=cloud&tab=overview
 https://marketplace.atlassian.com/apps/1217672/saml-single-sign-on-saml-sso-bamboo?hosting=datacenter&tab=overview
+https://marketplace.atlassian.com/apps/1217696/troubleshooting-and-support-jira?hosting=datacenter
+https://marketplace.atlassian.com/apps/1217697/troubleshooting-and-support-confluence?hosting=datacenter
+https://marketplace.atlassian.com/apps/1217745/troubleshooting-and-support-bamboo?hosting=datacenter
+https://marketplace.atlassian.com/apps/1217750/insight-jira-bitbucket-integration?hosting=datacenter
+https://marketplace.atlassian.com/apps/1217751/insight-tempo-integration?hosting=datacenter
 https://marketplace.atlassian.com/apps/1217825/standbot-slack-stand-up-bot-for-jira?tab=overview&hosting=cloud
+https://marketplace.atlassian.com/apps/1217836/microsoft-teams-for-jira?hosting=datacenter
 https://marketplace.atlassian.com/apps/1217938/company-calendar-for-jira?hosting=cloud&tab=overview
 https://marketplace.atlassian.com/apps/1217938/company-calendar-planner-for-jira?hosting=datacenter&tab=overview
+https://marketplace.atlassian.com/apps/1217941/permission-lockdown-for-bitbucket-server?hosting=datacenter
 https://marketplace.atlassian.com/apps/1218036/agile-project-forecast-metrics-roadmap-portfolio?hosting=cloud&tab=overview
 https://marketplace.atlassian.com/apps/1218080/smart-tables-for-confluence?hosting=cloud&tab=overview
+https://marketplace.atlassian.com/apps/1218117/ipython-notebook-viewer?hosting=cloud
 https://marketplace.atlassian.com/apps/1218151/capacity-tracker?hosting=cloud&tab=overview
 https://marketplace.atlassian.com/apps/1218164/redirects-and-vanity-urls-for-confluence?hosting=datacenter&tab=overview
 https://marketplace.atlassian.com/apps/1218211/secure-google-calendar-for-confluence?hosting=cloud
 https://marketplace.atlassian.com/apps/1218221/feature-bundle-for-jira-service-management?hosting=cloud&tab=overview
 https://marketplace.atlassian.com/apps/1218225?tab=overview&hosting=cloud
+https://marketplace.atlassian.com/apps/1218250/mobile-plugin-for-confluence-data-center-and-server?hosting=datacenter
 https://marketplace.atlassian.com/apps/1218251/s-notify-email-encryption-for-jira?hosting=datacenter
 https://marketplace.atlassian.com/apps/1218305/out-of-office-assistant-for-jira-cloud?hosting=cloud
 https://marketplace.atlassian.com/apps/1218391/dependency-map-for-jira-link-viewer?hosting=cloud
@@ -5497,21 +5492,27 @@ https://marketplace.atlassian.com/apps/1218555/easy-pdf-html-word-export-to-cust
 https://marketplace.atlassian.com/apps/1218652/deep-clone-for-jira?hosting=cloud
 https://marketplace.atlassian.com/apps/1218655/performance-charts-and-reports-for-jira-dashboards?hosting=cloud&tab=overview
 https://marketplace.atlassian.com/apps/1218655/performance-charts-and-reports-for-jira-dashboards?hosting=datacenter&tab=overview
+https://marketplace.atlassian.com/apps/1218757/insight-aws-integration?hosting=datacenter
+https://marketplace.atlassian.com/apps/1218781/bitbucket-cloud-for-slack-official?hosting=cloud
 https://marketplace.atlassian.com/apps/1218801/upraise-for-employee-garrison?hosting=cloud&tab=overview
 https://marketplace.atlassian.com/apps/1218860/agile-retrospectives-for-jira?hosting=cloud&tab=overview
 https://marketplace.atlassian.com/apps/1218860/agile-retrospectives-for-jira?hosting=datacenter&tab=overview
 https://marketplace.atlassian.com/apps/1218865/advanced-children-display-for-confluence?hosting=cloud&tab=overview
 https://marketplace.atlassian.com/apps/1218888/simple-custom-reports-charts-time-in-status-for-jira?hosting=cloud&tab=overview
 https://marketplace.atlassian.com/apps/1218960/scrum-poker-estimates-for-jira?hosting=cloud&tab=overview
+https://marketplace.atlassian.com/apps/1218974/insight-azure-integration?hosting=datacenter
 https://marketplace.atlassian.com/apps/1219004/worklogs-time-tracking-and-reports?hosting=cloud&tab=overview
+https://marketplace.atlassian.com/apps/1219094/insight-sccm-integration?hosting=datacenter
 https://marketplace.atlassian.com/apps/1219099/stagil-tables-todo-checklists-reports-statistics?hosting=cloud&tab=overview
 https://marketplace.atlassian.com/apps/1219112/easy-templates-for-jira-issues?hosting=cloud&tab=overview
 https://marketplace.atlassian.com/apps/1219169/bulk-linker?hosting=cloud&tab=overview
 https://marketplace.atlassian.com/apps/1219196/team-performance-reports-and-insights?hosting=cloud&tab=overview
 https://marketplace.atlassian.com/apps/1219205/scrumpy-planning-poker-for-jira?hosting=cloud&tab=overview
+https://marketplace.atlassian.com/apps/1219212/insight-google-cloud-integration?hosting=datacenter
 https://marketplace.atlassian.com/apps/1219213/clockwork-pro-for-jira-time-tracking-and-timesheets?hosting=cloud
 https://marketplace.atlassian.com/apps/1219230/advanced-portal-reports-for-service-desk?hosting=cloud&tab=overview
 https://marketplace.atlassian.com/apps/1219288/comment-history-log-for-jira?hosting=cloud
+https://marketplace.atlassian.com/apps/1219298/insight-snow-integration?hosting=datacenter
 https://marketplace.atlassian.com/apps/1219399/users-sync-groups-sync-jira?hosting=datacenter&tab=overview
 https://marketplace.atlassian.com/apps/1219400/users-sync-groups-sync-confluence?hosting=datacenter&tab=overview
 https://marketplace.atlassian.com/apps/1219401/users-sync-groups-sync-bitbucket?hosting=datacenter&tab=overview
@@ -5522,8 +5523,13 @@ https://marketplace.atlassian.com/apps/1219491/easy-agile-programs-pi-planning-p
 https://marketplace.atlassian.com/apps/1219504/eazybi-reports-and-charts-for-confluence?hosting=cloud
 https://marketplace.atlassian.com/apps/1219504/eazybi-reports-and-charts-for-confluence?hosting=datacenter
 https://marketplace.atlassian.com/apps/1219514/merge-agent-for-jira?hosting=cloud
+https://marketplace.atlassian.com/apps/1219518/confluence-cloud-for-slack-official?hosting=cloud
+https://marketplace.atlassian.com/apps/1219561/insight-servicenow-integration?hosting=datacenter
+https://marketplace.atlassian.com/apps/1219592/github-for-jira?hosting=cloud
 https://marketplace.atlassian.com/apps/1219628/glass-project-documentation-for-jira?hosting=cloud&tab=overview
+https://marketplace.atlassian.com/apps/1219632/insight-device42-integration?hosting=datacenter
 https://marketplace.atlassian.com/apps/1219647/my-requests-extension-for-jira-service-management?hosting=cloud&tab=overview
+https://marketplace.atlassian.com/apps/1219672/confluence-cloud-migration-assistant?hosting=datacenter
 https://marketplace.atlassian.com/apps/1219677/smart-terms-for-confluence-glossary?hosting=cloud&tab=overview
 https://marketplace.atlassian.com/apps/1219703/time-tracking-estimation-report-dashboard-gadget-for-jira?hosting=cloud&tab=overview
 https://marketplace.atlassian.com/apps/1219732/time-in-status-for-jira-cloud?hosting=cloud
@@ -5531,13 +5537,17 @@ https://marketplace.atlassian.com/apps/1219732/time-in-status?hosting=datacenter
 https://marketplace.atlassian.com/apps/1219761/individual-velocity-report-chart-dashboard-gadget-for-jira?hosting=cloud&tab=overview
 https://marketplace.atlassian.com/apps/1219807/version-sync-for-jira?hosting=cloud
 https://marketplace.atlassian.com/apps/1219872/advanced-burndown-chart-dashboard-gadget-for-jira?hosting=cloud&tab=overview
+https://marketplace.atlassian.com/apps/1219908/insight-jamf-integration?hosting=datacenter
 https://marketplace.atlassian.com/apps/1219932/language-translation-jira-service-desk?hosting=cloud
 https://marketplace.atlassian.com/apps/1219994/external-data-for-jira-fields?hosting=cloud
 https://marketplace.atlassian.com/apps/1220001/visualize-openapi-swagger-documentation?hosting=cloud
 https://marketplace.atlassian.com/apps/1220026/multiple-checklists-for-jira?hosting=cloud&tab=overview
+https://marketplace.atlassian.com/apps/1220099/jira-server-for-slack-official?hosting=datacenter
 https://marketplace.atlassian.com/apps/1220136/quick-filters-for-jira-dashboards?hosting=cloud
 https://marketplace.atlassian.com/apps/1220137/portfolio-by-herocoders-structure-ppm-for-jira-capacity?tab=overview&hosting=cloud
+https://marketplace.atlassian.com/apps/1220151/mobile-plugin-for-jira-data-center-and-server?hosting=datacenter
 https://marketplace.atlassian.com/apps/1220160/issue-analyzer-for-jira?hosting=cloud&tab=overview
+https://marketplace.atlassian.com/apps/1220186/confluence-server-for-slack-official?hosting=datacenter
 https://marketplace.atlassian.com/apps/1220209/checklists-for-jira-free-by-herocoders?hosting=cloud
 https://marketplace.atlassian.com/apps/1220294/requirements-test-management-for-jira?hosting=cloud&tab=overview
 https://marketplace.atlassian.com/apps/1220300/theme-extension-for-jira-service-management?hosting=cloud&tab=overview
@@ -5545,16 +5555,26 @@ https://marketplace.atlassian.com/apps/1220302/data-tables-for-confluence?tab=ov
 https://marketplace.atlassian.com/apps/1220350/excel-online-integration?hosting=cloud&tab=overview
 https://marketplace.atlassian.com/apps/1220350/excel-online-integration?hosting=datacenter&tab=overview
 https://marketplace.atlassian.com/apps/1220350/excel-online-integration?hosting=server&tab=overview
+https://marketplace.atlassian.com/apps/1220353/insight-nvd-integration?hosting=datacenter
+https://marketplace.atlassian.com/apps/1220382/jira-cloud-for-google-sheets-official?hosting=cloud
 https://marketplace.atlassian.com/apps/1220385/issue-history-for-jira?hosting=datacenter&tab=overview
 https://marketplace.atlassian.com/apps/1220385/issue-history?hosting=cloud
 https://marketplace.atlassian.com/apps/1220406/upraise-people-for-jira?hosting=cloud&tab=overview
 https://marketplace.atlassian.com/apps/1220477/entra-id-azure-ad-attributes-sync-for-jira?hosting=cloud&tab=overview
+https://marketplace.atlassian.com/apps/1220666/jira-cloud-for-outlook-official?hosting=cloud
+https://marketplace.atlassian.com/apps/1220729/bitbucket-server-for-slack-official?hosting=datacenter
 https://marketplace.atlassian.com/apps/1220741/sla-time-and-report-for-jira?hosting=cloud&tab=overview
+https://marketplace.atlassian.com/apps/1220745/centralized-license-visibility?hosting=datacenter
 https://marketplace.atlassian.com/apps/1220750/clockwork-lite-time-tracker-time-tracking-and-timesheets?hosting=cloud
+https://marketplace.atlassian.com/apps/1220820/bitbucket-pipelines-for-jira?hosting=cloud
 https://marketplace.atlassian.com/apps/1220964/snipe-it-for-jira?hosting=cloud
 https://marketplace.atlassian.com/apps/1221161/uml-for-confluence-cloud?hosting=cloud&tab=overview
+https://marketplace.atlassian.com/apps/1221237/advanced-roadmaps-for-jira-in-confluence?hosting=datacenter
+https://marketplace.atlassian.com/apps/1221251/opsgenie-incident-timeline?hosting=cloud
 https://marketplace.atlassian.com/apps/1221271/easy-heading-macro-floating-table-of-contents?hosting=cloud&tab=overview
 https://marketplace.atlassian.com/apps/1221271/easy-heading-macro-floating-table-of-contents?hosting=datacenter
+https://marketplace.atlassian.com/apps/1221301/jira-cloud-for-excel-official?hosting=cloud
+https://marketplace.atlassian.com/apps/1221312/opsgenie-incident-timeline-eu?hosting=cloud
 https://marketplace.atlassian.com/apps/1221322/refined-for-confluence-cloud?hosting=cloud&tab=overview
 https://marketplace.atlassian.com/apps/1221399/security-for-bitbucket-enhanced-secret-scanner-by-soteri?hosting=datacenter&tab=overview
 https://marketplace.atlassian.com/apps/1221462/time-between-statuses?hosting=cloud&tab=overview
@@ -5577,6 +5597,7 @@ https://marketplace.atlassian.com/apps/1221832/jsfiddle-for-confluence?tab=overv
 https://marketplace.atlassian.com/apps/1221853/enterprise-social-networking-polls-votes-for-confluence?tab=overview&hosting=cloud
 https://marketplace.atlassian.com/apps/1221946/release-management-roadmap-jira-cloud?hosting=cloud&tab=overview
 https://marketplace.atlassian.com/apps/1221973/content-tools-for-confluence?hosting=cloud&tab=overview
+https://marketplace.atlassian.com/apps/1222010/jira-cloud-migration-assistant?hosting=datacenter
 https://marketplace.atlassian.com/apps/1222051/status-time-free?hosting=datacenter&tab=overview
 https://marketplace.atlassian.com/apps/1222051/status-time-reports-free-time-in-status?hosting=cloud&tab=overview
 https://marketplace.atlassian.com/apps/1222079/microsoftteams-confluence-connector-lite?hosting=cloud&tab=overview
@@ -5584,6 +5605,7 @@ https://marketplace.atlassian.com/apps/1222083/qality-test-management-for-jira?h
 https://marketplace.atlassian.com/apps/1222084/spreadsheet-issue-field-editor?hosting=cloud
 https://marketplace.atlassian.com/apps/1222102/webhook-manager-for-confluence-cloud?hosting=cloud
 https://marketplace.atlassian.com/apps/1222136/topdesk-jira-integration?hosting=cloud
+https://marketplace.atlassian.com/apps/1222147/opsgenie?hosting=cloud
 https://marketplace.atlassian.com/apps/1222150/gantt-suite-for-jira?tab=overview&hosting=cloud
 https://marketplace.atlassian.com/apps/1222150/gantt-suite-for-jira?tab=overview&hosting=datacenter
 https://marketplace.atlassian.com/apps/1222276/workflows-for-confluence?hosting=cloud
@@ -5614,6 +5636,7 @@ https://marketplace.atlassian.com/apps/1223249/mailto-wiki-send-emails-to-conflu
 https://marketplace.atlassian.com/apps/1223249/mailto-wiki-send-emails-to-confluence?tab=overview&hosting=server
 https://marketplace.atlassian.com/apps/1223298/agile-risk-management-for-jira-cloud?hosting=cloud&tab=overview
 https://marketplace.atlassian.com/apps/1223344/qality-plus-test-management-for-jira?hosting=cloud
+https://marketplace.atlassian.com/apps/1223382/previous-next-navigation?hosting=cloud
 https://marketplace.atlassian.com/apps/1223423/teamboard-resource-management-for-jira?hosting=cloud&tab=overview
 https://marketplace.atlassian.com/apps/1223455/advanced-bulk-edit-for-jira?hosting=cloud
 https://marketplace.atlassian.com/apps/1223471/trophies-for-confluence-gamification?hosting=cloud&tab=overview
@@ -5674,8 +5697,10 @@ https://marketplace.atlassian.com/apps/1225465/pdf-for-confluence-import-embed-d
 https://marketplace.atlassian.com/apps/1225496/?hosting=cloud
 https://marketplace.atlassian.com/apps/1225519/elements-publish-to-confluence-create-pages-from-jira?hosting=cloud
 https://marketplace.atlassian.com/apps/1225654/ui-wireframes-mockup-prototype-diagrams-for-confluence?hosting=cloud&tab=overview
+https://marketplace.atlassian.com/apps/1225664/form-macro-builder-for-confluence?hosting=cloud
 https://marketplace.atlassian.com/apps/1225798/screenjar-screen-recorder-for-jira?tab=overview&hosting=cloud
 https://marketplace.atlassian.com/apps/1226102/elements-publish-to-confluence-jira-helper-app?hosting=cloud
+https://marketplace.atlassian.com/apps/1226127/confluence-cloud-for-microsoft-teams?hosting=cloud
 https://marketplace.atlassian.com/apps/1226140/issue-translator-free?hosting=cloud&tab=overview
 https://marketplace.atlassian.com/apps/1226187/time-in-status-reports?hosting=cloud&tab=overview
 https://marketplace.atlassian.com/apps/1226195/align-okr-with-roadmap?hosting=cloud&tab=overview
@@ -5684,8 +5709,11 @@ https://marketplace.atlassian.com/apps/1226236/easy-reports-custom-charts-for-ji
 https://marketplace.atlassian.com/apps/1226280/ui-wireframes-mockup-prototype-diagrams-for-jira?hosting=cloud&tab=overview
 https://marketplace.atlassian.com/apps/1226295/variants-for-scroll-documents?hosting=cloud
 https://marketplace.atlassian.com/apps/1226295/variants-for-scroll-documents?hosting=datacenter
+https://marketplace.atlassian.com/apps/1226380/decisions-helper-for-confluence?hosting=cloud
 https://marketplace.atlassian.com/apps/1226453/secureflag-knowledge-base?tab=overview&hosting=cloud
+https://marketplace.atlassian.com/apps/1226478/jira-cloud-for-microsoft-teams?hosting=cloud
 https://marketplace.atlassian.com/apps/1226592/great-gadgets-for-confluence-cloud?hosting=cloud&tab=overview
+https://marketplace.atlassian.com/apps/1226610/bitbucket-cloud-migration-assistant?hosting=datacenter
 https://marketplace.atlassian.com/apps/1226627/prime-custom-fields-for-jira?hosting=cloud
 https://marketplace.atlassian.com/apps/1226668/dynamic-status-labels-for-confluence?hosting=cloud&tab=overview
 https://marketplace.atlassian.com/apps/1226720/s-notify-email-encryption-for-bitbucket?hosting=datacenter
@@ -5724,7 +5752,11 @@ https://marketplace.atlassian.com/apps/1227559/ai-checklists-for-confluence?tab=
 https://marketplace.atlassian.com/apps/1227560/ai-buttons-for-confluence?tab=overview
 https://marketplace.atlassian.com/apps/1227561/ai-images-for-confluence?tab=overview
 https://marketplace.atlassian.com/apps/1227773/klar-issue-refinement-for-jira?hosting=cloud&tab=overview
+https://marketplace.atlassian.com/apps/1227791/jenkins-for-jira-official?hosting=cloud
 https://marketplace.atlassian.com/apps/1227873/teampulse-health-checks-for-jira?tab=overview&hosting=cloud
+https://marketplace.atlassian.com/apps/1227901/application-tunnels?hosting=datacenter
+https://marketplace.atlassian.com/apps/1227949/hackathon-workflow-alan?hosting=cloud
+https://marketplace.atlassian.com/apps/1227949/hackathon-workflow-alan?hosting=datacenter
 https://marketplace.atlassian.com/apps/1228019/issue-hierarchy-structure?hosting=cloud&tab=overview
 https://marketplace.atlassian.com/apps/1228080/agile-roadmaps-timeline-product-discovery-for-jira?hosting=cloud&tab=overview
 https://marketplace.atlassian.com/apps/1228109/recurring-checklists-and-report?hosting=cloud&tab=overview
@@ -5736,15 +5768,18 @@ https://marketplace.atlassian.com/apps/1228719/gitprotect-io-for-jira-backup-res
 https://marketplace.atlassian.com/apps/1228815?tab=overview&hosting=cloud
 https://marketplace.atlassian.com/apps/1228867/assetit-it-asset-management-for-jira?hosting=cloud&tab=overview
 https://marketplace.atlassian.com/apps/1228868/esign-document-management?hosting=cloud&tab=overview
+https://marketplace.atlassian.com/apps/1228937/atlas-for-jira-cloud?hosting=cloud&tab=overview
 https://marketplace.atlassian.com/apps/1229003/glean-activity-plugin-for-jira-cloud?hosting=cloud&tab=overview
 https://marketplace.atlassian.com/apps/1229018/ai-photos-for-confluence?tab=overview
 https://marketplace.atlassian.com/apps/1229162/issue-templates-agent-for-jira?hosting=cloud&tab=overview
 https://marketplace.atlassian.com/apps/1229317/?tab=overview&hosting=cloud
+https://marketplace.atlassian.com/apps/1229343/developer-assistant-for-jira?hosting=cloud
 https://marketplace.atlassian.com/apps/1229346/marketplace-integration-for-jira?tab=overview&hosting=cloud
 https://marketplace.atlassian.com/apps/1229376/security-for-jira-enhanced-secret-scanner-by-soteri?hosting=cloud&tab=overview
 https://marketplace.atlassian.com/apps/1229376/security-for-jira-enhanced-secret-scanner-by-soteri?hosting=datacenter&tab=overview
 https://marketplace.atlassian.com/apps/1229405/cost-tracker-for-jira-cloud?hosting=cloud&tab=overview
 https://marketplace.atlassian.com/apps/1229442/team-planner-resource-planning-for-jira?hosting=cloud&tab=overview
+https://marketplace.atlassian.com/apps/1229446/developer-assistant-for-confluence?hosting=cloud
 https://marketplace.atlassian.com/apps/1229447/site-statistics-for-confluence-cloud?tab=overview&hosting=cloud
 https://marketplace.atlassian.com/apps/1229459/elements-overview-custom-display-for-related-issues?hosting=cloud
 https://marketplace.atlassian.com/apps/1229489/easy-calendar-integration-for-jira-sync-issues-ics-export?hosting=cloud&tab=overview
@@ -5753,12 +5788,15 @@ https://marketplace.atlassian.com/apps/1229840/visualizer-for-confluence-markdow
 https://marketplace.atlassian.com/apps/1229958/issue-sync-lite?hosting=cloud&tab=overview
 https://marketplace.atlassian.com/apps/1229966/scrum-master-assistant-for-jira?hosting=cloud&tab=overview
 https://marketplace.atlassian.com/apps/1230009/issue-ai-analytics-for-jira-cloud-private-ai?hosting=datacenter
+https://marketplace.atlassian.com/apps/1230032/databricks-visualization?hosting=cloud
 https://marketplace.atlassian.com/apps/1230085/agile-test-management-ad-hoc-test-qa-checklist-for-jira?hosting=cloud&tab=overview
 https://marketplace.atlassian.com/apps/1230161/linksy-advanced-issue-linking?hosting=cloud&tab=overview
 https://marketplace.atlassian.com/apps/1230243/worklogs-time-tracking-timesheets?hosting=cloud&tab=overview
 https://marketplace.atlassian.com/apps/1230303/project-templates-for-jira?hosting=cloud&tab=overview
 https://marketplace.atlassian.com/apps/1230344/issue-templates-for-jira-cloud?hosting=cloud
 https://marketplace.atlassian.com/apps/1230540/cosmos-intranet-for-confluence?hosting=cloud&tab=overview
+https://marketplace.atlassian.com/apps/1230671/extension-point-finder-for-confluence?hosting=cloud
+https://marketplace.atlassian.com/apps/1230672/extension-point-finder-for-jira?hosting=cloud
 https://marketplace.atlassian.com/apps/1230689/easy-confluence-gadget-for-jira-dashboards?hosting=cloud
 https://marketplace.atlassian.com/apps/1230699/browserstack-integration-for-jira?hosting=cloud
 https://marketplace.atlassian.com/apps/1230699/browserstack-integration-for-jira?hosting=datacenter
@@ -5774,34 +5812,52 @@ https://marketplace.atlassian.com/apps/1231321/sum-up-reports-for-jira?hosting=c
 https://marketplace.atlassian.com/apps/1231321/sum-up-reports-for-jira?hosting=datacenter&tab=overview
 https://marketplace.atlassian.com/apps/1231591/shoppie-assets-integrated-shop-for-jsm?hosting=cloud&tab=overview
 https://marketplace.atlassian.com/apps/1231655/onlink-hr-systems-integration-for-jira?hosting=cloud&tab=overview
+https://marketplace.atlassian.com/apps/1231916/issue-status-helper?hosting=cloud
 https://marketplace.atlassian.com/apps/1231935/revyz-configuration-manager-for-jira?hosting=cloud&tab=overview
 https://marketplace.atlassian.com/apps/1231965/structure-your-jira-scrum-nasa-not-another-standup-app?hosting=cloud&tab=overview
+https://marketplace.atlassian.com/apps/1231985/localised-date-macro-for-confluence?hosting=cloud
 https://marketplace.atlassian.com/apps/1232053/onramp-employee-onboarding-and-offboarding?hosting=cloud&tab=overview
 https://marketplace.atlassian.com/apps/1232142/elements-connect-helper-app?hosting=cloud
+https://marketplace.atlassian.com/apps/1232254/bump-build-number?hosting=datacenter
 https://marketplace.atlassian.com/apps/1232262/ai-support-for-jira?hosting=cloud
+https://marketplace.atlassian.com/apps/1232285/jira-confluence-smart-chips-for-google-docs-slides-sheets?tab=overview&hosting=cloud
 https://marketplace.atlassian.com/apps/1232398/roadmaps-timeline-gantt-chart-structure-for-confluence?tab=overview&hosting=cloud
 https://marketplace.atlassian.com/apps/1232491?tab=overview&hosting=cloud
+https://marketplace.atlassian.com/apps/1232506/jsm-assets-microsoft-entra-id-azure-ad-beta-integration?hosting=cloud
 https://marketplace.atlassian.com/apps/1232630/external-data-for-jira-fields-extension?hosting=cloud
 https://marketplace.atlassian.com/apps/1232736/revyz-assets-data-manager-for-jira?hosting=cloud&tab=overview
+https://marketplace.atlassian.com/apps/1232793/azure-devops-for-jira-official?tab=overview&hosting=cloud
+https://marketplace.atlassian.com/apps/1232887/mermaid-diagrams-viewer?hosting=cloud
 https://marketplace.atlassian.com/apps/1233038/agility-poker-planning?tab=overview&hosting=cloud
 https://marketplace.atlassian.com/apps/1233056/revyz-data-manager-for-confluence?hosting=cloud&tab=overview
 https://marketplace.atlassian.com/apps/1233310/databricks-for-jira?hosting=cloud
+https://marketplace.atlassian.com/apps/1233346/audio-recorder-for-confluence?hosting=cloud
 https://marketplace.atlassian.com/apps/1233398/easy-clone-for-jira-cloud-free?hosting=cloud&tab=overview
 https://marketplace.atlassian.com/apps/1233491/google-chat-for-jira?tab=overview&hosting=cloud
 https://marketplace.atlassian.com/apps/1233642/workflow-building-blocks-for-jira?hosting=cloud&tab=overview
 https://marketplace.atlassian.com/apps/1233681/smart-ai-release-notes-for-jira?tab=overview&hosting=cloud
 https://marketplace.atlassian.com/apps/1233769/content-retention-manager-for-confluence?hosting=cloud
+https://marketplace.atlassian.com/apps/1233931/snyk-for-compass?tab=overview&hosting=cloud
+https://marketplace.atlassian.com/apps/1233942/pagerduty-for-compass?tab=overview&hosting=cloud
+https://marketplace.atlassian.com/apps/1233977/sentry-for-compass?tab=overview&hosting=cloud
+https://marketplace.atlassian.com/apps/1233986/slack-for-compass?tab=overview&hosting=cloud
+https://marketplace.atlassian.com/apps/1233993/gitlab-for-compass?tab=overview&hosting=cloud
+https://marketplace.atlassian.com/apps/1234004/bitbucket-for-compass?tab=overview&hosting=cloud
+https://marketplace.atlassian.com/apps/1234027/github-for-compass?tab=overview&hosting=cloud
 https://marketplace.atlassian.com/apps/1234057/content-retention-manager-for-jira?hosting=cloud
 https://marketplace.atlassian.com/apps/1234104/smart-guess-free-planning-poker-for-jira?tab=overview&hosting=cloud
 https://marketplace.atlassian.com/apps/1234289/elements-pulse-customer-experience-insights-for-jsm?hosting=cloud
 https://marketplace.atlassian.com/apps/1234296/azure-sync-for-jira-assets?hosting=cloud
 https://marketplace.atlassian.com/apps/1234376?hosting=cloud&tab=overview
 https://marketplace.atlassian.com/apps/1234378/modify-my-request?hosting=cloud&tab=overview
+https://marketplace.atlassian.com/apps/1234673/jsm-incident-timeline?hosting=cloud
 https://marketplace.atlassian.com/apps/1234678/smart-terms-for-jira-glossary?hosting=cloud&tab=overview
+https://marketplace.atlassian.com/apps/1234690/data-manager-clients-for-jsm-assets?hosting=cloud
 https://marketplace.atlassian.com/apps/1234756/jenkins-for-compass?tab=overview&hosting=cloud
 https://marketplace.atlassian.com/apps/1234761?hosting=cloud&tab=overview
 https://marketplace.atlassian.com/apps/1234873/user-activity-timeline-history-for-jira?hosting=cloud&tab=overview
 https://marketplace.atlassian.com/apps/1235010/onlink-ai-integration-toolkit-to-automate-your-workflows?hosting=cloud&tab=overview
+https://marketplace.atlassian.com/apps/1235122/event-sign-up-for-confluence?hosting=cloud
 https://marketplace.atlassian.com/apps/1235238/morph-ai-powered-content-formatting-for-confluence?tab=overview&hosting=cloud
 https://marketplace.atlassian.com/apps/1235338/cycle-time-gadgets-time-in-status-trend-reports-for-jira?tab=overview&hosting=cloud
 https://marketplace.atlassian.com/apps/1235430/space-templates-for-confluence?tab=overview&hosting=cloud
@@ -5812,6 +5868,8 @@ https://marketplace.atlassian.com/apps/1235441?hosting=cloud&tab=overview
 https://marketplace.atlassian.com/apps/1235463/?tab=overview&hosting=cloud
 https://marketplace.atlassian.com/apps/1235478/time-assistant-time-tracking-and-workload-dashboard?hosting=cloud
 https://marketplace.atlassian.com/apps/1235478/time-assistant-time-tracking-and-workload-dashboard?hosting=cloud&tab=overview
+https://marketplace.atlassian.com/apps/1235488/confluence-widget-for-figma-beta?hosting=cloud
+https://marketplace.atlassian.com/apps/1235496/jira-board-buddy?hosting=cloud
 https://marketplace.atlassian.com/apps/1235502/chart-factory-for-jira?hosting=cloud&tab=overview
 https://marketplace.atlassian.com/apps/1235579/comment-toolkit-for-jira?hosting=cloud&tab=overview
 https://marketplace.atlassian.com/apps/1235690?hosting=cloud&tab=overview
@@ -5859,6 +5917,7 @@ https://marketplace.atlassian.com/apps/2194903109/cycle-time-lead-time-time-in-s
 https://marketplace.atlassian.com/apps/22817756/procuro-complete-procurement-management-in-jsm?hosting=cloud&tab=overview
 https://marketplace.atlassian.com/apps/2333382001/spotlight-ai-charts-reports-for-jira?hosting=cloud
 https://marketplace.atlassian.com/apps/23337/elements-connect-external-data-fields?hosting=cloud
+https://marketplace.atlassian.com/apps/23915/atlassian-universal-plugin-manager?hosting=datacenter
 https://marketplace.atlassian.com/apps/2394034939/email-attach-automation-exporter-pdf-word-claude-mcp?hosting=cloud&tab=overview
 https://marketplace.atlassian.com/apps/2446184211/pulse-content-health-for-confluence?hosting=cloud
 https://marketplace.atlassian.com/apps/24982/scroll-word-exporter-for-confluence?hosting=cloud
@@ -5900,11 +5959,14 @@ https://marketplace.atlassian.com/apps/4832/enterprise-mail-handler-for-jira-clo
 https://marketplace.atlassian.com/apps/4832/enterprise-mail-handler-for-jira-jemh?hosting=cloud&tab=overview
 https://marketplace.atlassian.com/apps/4909/content-exporter-word-pdf-html?tab=overview&hosting=cloud
 https://marketplace.atlassian.com/apps/4977/email-this-issue?hosting=cloud&tab=overview
+https://marketplace.atlassian.com/apps/5142/toolkit-plugin-for-jira?hosting=datacenter
 https://marketplace.atlassian.com/apps/5161/balsamiq-wireframes-for-jira?hosting=datacenter&tab=overview
 https://marketplace.atlassian.com/apps/607387265/velocity-throughput-charts-for-agile-scrum-kanban?hosting=cloud&tab=overview
 https://marketplace.atlassian.com/apps/628301060/tik-for-jira?hosting=cloud&tab=overview
 https://marketplace.atlassian.com/apps/7019/scroll-pdf-exporter-for-confluence?hosting=cloud
 https://marketplace.atlassian.com/apps/7019/scroll-pdf-exporter-for-confluence?hosting=datacenter
+https://marketplace.atlassian.com/apps/72307/team-calendars-for-confluence?hosting=cloud
+https://marketplace.atlassian.com/apps/72307/team-calendars-for-confluence?hosting=datacenter
 https://marketplace.atlassian.com/apps/738419736/microsoft-fabric-for-jira?hosting=cloud
 https://marketplace.atlassian.com/apps/792203801/frank-not-your-regular-hr-solution?hosting=cloud&tab=overview
 https://marketplace.atlassian.com/apps/856555290/salesforge-crm-leads-deals-customers-management-for-jira?hosting=cloud&tab=overview
@@ -6509,10 +6571,24 @@ https://transparentadvertising.com
 https://transparentadvertising.eu
 https://trato-feito-api.quintoandar.com.br/*
 https://travelagents.viator.com
+https://trello.com/power-ups/55a5d915446f517774210001/box
+https://trello.com/power-ups/55a5d915446f517774210003/evernote
+https://trello.com/power-ups/55a5d916446f517774210004/github
+https://trello.com/power-ups/55a5d916446f517774210006/google-drive
+https://trello.com/power-ups/55a5d917446f517774210009/salesforce
+https://trello.com/power-ups/55a5d917446f51777421000a/slack
+https://trello.com/power-ups/55a5d917446f51777421000c/mailchimp
+https://trello.com/power-ups/55a5d917446f51777421000d/package-tracker
 https://trello.com/power-ups/55a5d917446f517774210011/calendar-power-up
 https://trello.com/power-ups/55a5d917446f517774210012/card-aging
 https://trello.com/power-ups/55a5d917446f517774210013/voting
+https://trello.com/power-ups/56940ede94fd60cf95f7ce6a/zendesk
+https://trello.com/power-ups/57b47fb862d25a30298459b1/card-repeater
+https://trello.com/power-ups/58dd18bdccfca7af8311792e/card-snooze
+https://trello.com/power-ups/5940440775fbe327abd3329f/onedrive
+https://trello.com/power-ups/5a2de0c41ae4a1537bb0055d/read-me
 https://trello.com/power-ups/5c2462c384ab8949b1724a20/list-limits
+https://trello.com/power-ups/6048e897c73d032a983e2a7c/dashcards
 https://trello.com/power-ups/6052d130068a8c0de7b022b4
 https://tria.ge
 https://trm.pinelabs.ae
@@ -7214,7 +7290,6 @@ legal-api.corporatetools.com
 legal-portal.corporatetools.com
 lego.me
 leonard.vinci.com
-libNVVM API
 liberty-dev.wnba.com
 liberty-qa.wnba.com
 liberty-qa2.wnba.com
@@ -7302,7 +7377,6 @@ lynx-qa2.wnba.com
 lynx.wnba.com
 m.airbnb.com
 m.badoo.com
-m.bild.de
 m.box.com
 m.chaturbate.com
 m.coupang.com
@@ -7415,7 +7489,6 @@ meet2.corporatetools.com
 meetings.hyatt.com
 meetings.nba.com
 meetmarriottbonvoy.marriott.com
-meinkonto.bild.de
 meliplay.com.ar
 meliplay.com.pe
 meliplay.com.uy
@@ -7571,7 +7644,6 @@ news.remitly.com
 newsletter-feedback.iciparisxl.nl
 newsletter.iciparisxl.nl
 newsletter.nextcloud.com
-newsos.com
 newsroom.images.hyatt.com
 nexotrack-p.exodus.io
 nexotrack.exodus.io
@@ -7670,7 +7742,6 @@ ns1.optusnet.com.au
 ns2.optusnet.com.au
 numbers.twilio.com
 nummus.robinhood.com
-nvJitLink APIs
 nycbasketball.nba.com
 oauth.deriv.com
 oauth.twilio.com
@@ -7826,7 +7897,6 @@ playwonderbox.com
 playwonderbox.com.br
 pm-gw-scf.sa.apse1.aws.indriverapp.com
 pmtcards.newegg.com
-politico.eu
 portal-api.coinmarketcap.com
 portal.23andme.com
 portal.arkoselabs.com
@@ -8160,7 +8230,6 @@ shopify.plus
 shopifyinbox.com
 shoppers.instacart.com
 sign.dropbox.com
-signin.auth.welt.de
 signup.sendgrid.com
 simperium.com
 simplenote.com
@@ -8367,8 +8436,6 @@ teammate.indriver.io
 teamofficelist.nba.com
 teamportal.nba.com
 teamvideo.nba.com
-technik.autobild.de
-technik.beta.autobild.de
 telemetry.stytch.com
 telenor.se
 teleport.fareharbor.engineering
@@ -8599,7 +8666,6 @@ webtask.run
 webtoolbox.notebleue.pro
 wechat.api.marriott.com
 welcome.infomaniak.com
-welt.de
 westchester-dev.gleague.nba.com
 westchester-qa.gleague.nba.com
 westchester.gleague.nba.com
