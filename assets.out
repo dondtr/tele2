@@ -1509,12 +1509,6 @@ Additional Loyalty scope included under resources tab
 Affiliates or entities such as recently acquired companies
 Agent SDKs
 Agentic Tools
-Aiven for Apache Kafka
-Aiven for Grafana
-Aiven for MySQL
-Aiven for OpenSearch
-Aiven for PostgreSQL
-Aiven for Valkey
 All Assets (other than Blinkit)
 All Chime Assets
 All In Scope Targets
@@ -1701,8 +1695,6 @@ Customer Connected Domain
 Customer Portal
 CyberGhost VPN servers
 DRM (Digital Rights Management) System
-Danalock Android
-Danalock IOS
 Data Loss Prevention (DLP)
 Data Protection Program
 Data.lime.bike 
@@ -2266,7 +2258,6 @@ The Perfume Shop iOS
 Third Party Application
 Third Party Marketplace Apps
 Third Party Targets
-Third-party dependency versions
 ThousandEyes Endpoint Agent 
 ThousandEyes Enterprise Agent
 Tier 1
@@ -4084,7 +4075,6 @@ http://datapod-1-druid-query.production.forescoutcloud.net/v2/services
 http://datapod-1-druid-query.production.forescoutcloud.net/v3/matrixoverview
 http://datapod-1-druid-query.production.forescoutcloud.net/v3/query/overlappingzones
 http://datapod-1-druid-query.production.forescoutcloud.net/v3/query/zonetozone
-http://falcon-bug-bounty-flag-pgsql-dev-sandbox.e.aivencloud.com/
 http://github.com/circlefin/noble-cctp
 http://github.com/cloudflare
 http://greenchannel.payoneer.com.cn/gcportal
@@ -4176,9 +4166,6 @@ https://aemdam.usaa360.com/
 https://agent-contact.realestate.com.au/lead-capture-page/campaign-id/8e50c3d0-0d2b-44d1-9df6-f4e02b9a690e
 https://agent.apps.monash.edu/
 https://aim-marketplace.vinted.com
-https://aiven.io/
-https://aiven.io/clickhouse
-https://aiven.io/docs/products/metrics/concepts/metrics-overview
 https://album.link
 https://alsop.aspree.org
 https://alumni-friends.monash.edu
@@ -4200,7 +4187,6 @@ https://api-next.flatmates.com.au
 https://api-portal.originzero.com.au
 https://api-prod.retailsso.com
 https://api.20min.ch/
-https://api.aiven.io/login
 https://api.bitpanda.com
 https://api.blts.kape.com
 https://api.bookbeat.com
@@ -4210,7 +4196,6 @@ https://api.canva.com
 https://api.classdojo.com
 https://api.cloudinary.com
 https://api.cyberghostvpn.com
-https://api.danalock.com/swagger/index.html
 https://api.datadome.co
 https://api.dbs.kape.com
 https://api.dts.kape.com
@@ -4634,7 +4619,6 @@ https://connect.paymaya.com/
 https://connect.soundcloud.com
 https://consensus2026.sandbox.events.coindesk.com/
 https://console-stage.neon.build/
-https://console.aiven.io/login
 https://console.delltechnologies.com/nav/administration
 https://console.delltechnologies.com/nav/billing
 https://console.delltechnologies.com/nav/invoice
@@ -4669,7 +4653,6 @@ https://customerportal.winconnect.com.au/login
 https://customers.us1.fga.dev/
 https://d1.utv.usaa.com
 https://d2.utv.usaa.com
-https://danalock.com/
 https://dash.zoop.com.br/
 https://dashboard-101.moengage.com
 https://dashboard.fga.dev/
@@ -4862,8 +4845,6 @@ https://gemstash-integrations.vintedgo.com
 https://geocode-beta.bykea.net
 https://gestordepedidos.ifood.com.br
 https://get.geo.opera.com
-https://github.com/Aiven
-https://github.com/Aiven-Open
 https://github.com/Chia-Network/chia-blockchain
 https://github.com/Chia-Network/chia-blockchain-gui
 https://github.com/Chia-Network/chia_rs
@@ -6361,7 +6342,6 @@ https://rc.wmaudience.com
 https://redash-staging.getmoneytree.com/
 https://redcap.erc.monash.edu/
 https://refinedsites.refinedwiki.com
-https://regatta.aiven.io/
 https://rentals.tripadvisor.com
 https://res.cloudinary.com
 https://research.monash.edu/
@@ -6466,7 +6446,6 @@ https://staff.monash
 https://staging-api.bany.dev/
 https://staging-login.vistarmedia.com
 https://staging-trafficking.vistarmedia.com
-https://staging.airbnb.danalock.com/login
 https://staging.claytonapp.com
 https://staging.claytonapp.com/api
 https://staging.gearset.com/
@@ -8277,7 +8256,6 @@ stageline-api.corporatetools.com
 stageline.corporatetools.com
 staging-app.bany.dev
 staging.airtable.com
-staging.api.danalock.com
 staging.kidswebservices.com
 staging.magisto.com
 staking-api.polygon.technology

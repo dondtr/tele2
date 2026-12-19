@@ -48,22 +48,6 @@ https://marketplace.atlassian.com/apps/1230997/time-in-status-report-dashboard-g
 https://marketplace.atlassian.com/apps/3747688267/simple-gantt-roadmap-timeline-dashboard-gadget-for-jira?hosting=cloud&tab=overview
 app.simple-reports.com/demo
 *app.simple-reports.com/demo
-https://aiven.io/clickhouse
-https://aiven.io/docs/products/metrics/concepts/metrics-overview
-Aiven for Valkey
-Aiven for Apache Kafka
-Aiven for OpenSearch
-Aiven for Grafana
-Aiven for PostgreSQL
-Aiven for MySQL
-https://regatta.aiven.io/
-https://aiven.io/
-https://console.aiven.io/login
-https://api.aiven.io/login
-https://github.com/Aiven-Open
-https://github.com/Aiven
-http://falcon-bug-bounty-flag-pgsql-dev-sandbox.e.aivencloud.com/
-Third-party dependency versions
 https://marketplace.atlassian.com/apps/1214613/multiple-filters-chart-gadget?hosting=cloud
 https://marketplace.atlassian.com/apps/1211976/gauge-gadget?hosting=cloud
 https://marketplace.atlassian.com/apps/1211314/three-dimensional-date-gadgets?hosting=cloud&tab=overview
@@ -894,6 +878,16 @@ https://www.myvitamins.com/
 https://www.arrowfilms.com
 https://www.mankind.co.uk/
 https://www.matalan.co.uk
+Hypixel Public APIs
+Hytale Game Client
+Hytale Game Server
+Hytale Launcher
+https://accounts.hytale.com/login
+https://store.hytale.com/
+https://hytale.com/
+3rd Party Integrations (Hytale-side issues only)
+https://hytale.dev/
+http://hytale.dev
 Hypixel Public APIs
 Hytale Game Client
 Hytale Game Server
