@@ -496,6 +496,10 @@ https://marketplace.atlassian.com/apps/1230699/browserstack-integration-for-jira
 https://marketplace.atlassian.com/apps/1230699/browserstack-integration-for-jira?hosting=cloud
 https://marketplace.atlassian.com/apps/1230699/browserstack-test-management-webapp-integration-for-jira?hosting=cloud&tab=overview
 https://marketplace.atlassian.com/apps/1741353933/browserstack-test-management-for-jira?hosting=cloud&tab=overview
+https://marketplace.atlassian.com/apps/1230699/browserstack-integration-for-jira?hosting=datacenter
+https://marketplace.atlassian.com/apps/1230699/browserstack-integration-for-jira?hosting=cloud
+https://marketplace.atlassian.com/apps/1230699/browserstack-test-management-webapp-integration-for-jira?hosting=cloud&tab=overview
+https://marketplace.atlassian.com/apps/1741353933/browserstack-test-management-for-jira?hosting=cloud&tab=overview
 https://docs.bugcrowd.com/
 https://bugcrowd.com/programs
 https://tracker.bugcrowd.com
@@ -1016,8 +1020,6 @@ https://marketplace.atlassian.com/apps/1212840/reminders-for-bitbucket?hosting=s
 https://marketplace.atlassian.com/apps/1212840/reminders-for-bitbucket?hosting=datacenter
 https://marketplace.atlassian.com/apps/1236742/advanced-content-status-labels-for-confluence?hosting=cloud
 https://marketplace.atlassian.com/apps/31399/jql-tricks-plugin?hosting=cloud&tab=overview
-https://apps.apple.com/au/app/jora-jobs-job-search-work/id917565665
-https://play.google.com/store/apps/details?id=com.jora.android&hl=en_US	
 https://www.thuisbezorgd.nl/
 https://takeaway.com
 https://skipthedishes.com
