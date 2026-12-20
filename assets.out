@@ -1509,6 +1509,12 @@ Additional Loyalty scope included under resources tab
 Affiliates or entities such as recently acquired companies
 Agent SDKs
 Agentic Tools
+Aiven for Apache Kafka
+Aiven for Grafana
+Aiven for MySQL
+Aiven for OpenSearch
+Aiven for PostgreSQL
+Aiven for Valkey
 All Assets (other than Blinkit)
 All Chime Assets
 All In Scope Targets
@@ -2258,6 +2264,7 @@ The Perfume Shop iOS
 Third Party Application
 Third Party Marketplace Apps
 Third Party Targets
+Third-party dependency versions
 ThousandEyes Endpoint Agent 
 ThousandEyes Enterprise Agent
 Tier 1
@@ -4075,6 +4082,7 @@ http://datapod-1-druid-query.production.forescoutcloud.net/v2/services
 http://datapod-1-druid-query.production.forescoutcloud.net/v3/matrixoverview
 http://datapod-1-druid-query.production.forescoutcloud.net/v3/query/overlappingzones
 http://datapod-1-druid-query.production.forescoutcloud.net/v3/query/zonetozone
+http://falcon-bug-bounty-flag-pgsql-dev-sandbox.e.aivencloud.com/
 http://github.com/circlefin/noble-cctp
 http://github.com/cloudflare
 http://greenchannel.payoneer.com.cn/gcportal
@@ -4166,6 +4174,9 @@ https://aemdam.usaa360.com/
 https://agent-contact.realestate.com.au/lead-capture-page/campaign-id/8e50c3d0-0d2b-44d1-9df6-f4e02b9a690e
 https://agent.apps.monash.edu/
 https://aim-marketplace.vinted.com
+https://aiven.io/
+https://aiven.io/clickhouse
+https://aiven.io/docs/products/metrics/concepts/metrics-overview
 https://album.link
 https://alsop.aspree.org
 https://alumni-friends.monash.edu
@@ -4187,6 +4198,7 @@ https://api-next.flatmates.com.au
 https://api-portal.originzero.com.au
 https://api-prod.retailsso.com
 https://api.20min.ch/
+https://api.aiven.io/login
 https://api.bitpanda.com
 https://api.blts.kape.com
 https://api.bookbeat.com
@@ -4619,6 +4631,7 @@ https://connect.paymaya.com/
 https://connect.soundcloud.com
 https://consensus2026.sandbox.events.coindesk.com/
 https://console-stage.neon.build/
+https://console.aiven.io/login
 https://console.delltechnologies.com/nav/administration
 https://console.delltechnologies.com/nav/billing
 https://console.delltechnologies.com/nav/invoice
@@ -4845,6 +4858,8 @@ https://gemstash-integrations.vintedgo.com
 https://geocode-beta.bykea.net
 https://gestordepedidos.ifood.com.br
 https://get.geo.opera.com
+https://github.com/Aiven
+https://github.com/Aiven-Open
 https://github.com/Chia-Network/chia-blockchain
 https://github.com/Chia-Network/chia-blockchain-gui
 https://github.com/Chia-Network/chia_rs
@@ -5169,7 +5184,6 @@ https://kucoin.com
 https://kyc.ripio.com/
 https://l.usaa.com/
 https://lab.epam.com
-https://lapi.yellowblocks.me
 https://lastpass.com
 https://lastpass.com/misc_download2.php
 https://launchdarkly.com/docs
@@ -6342,6 +6356,7 @@ https://rc.wmaudience.com
 https://redash-staging.getmoneytree.com/
 https://redcap.erc.monash.edu/
 https://refinedsites.refinedwiki.com
+https://regatta.aiven.io/
 https://rentals.tripadvisor.com
 https://res.cloudinary.com
 https://research.monash.edu/
@@ -6633,7 +6648,6 @@ https://www.agoda.com/account/cashback
 https://www.agoda.com/book/
 https://www.akg.com
 https://www.akhwien.at
-https://www.allsaints.me/
 https://www.amazonpay.in/*
 https://www.arlo.com
 https://www.arrowfilms.com
@@ -6673,7 +6687,6 @@ https://www.canva.com/en_au/help/chatgpt-templates/
 https://www.canva.com/integrations/slack/
 https://www.carrefouruae.com/
 https://www.carsdirect.com
-https://www.cb2.ae/en
 https://www.chime.com
 https://www.chipotle.co.uk
 https://www.chipotle.com
@@ -6691,7 +6704,6 @@ https://www.coinspot.com.au/v2/api
 https://www.coloros.com/
 https://www.coral.co.uk
 https://www.coral.co.uk/en/games
-https://www.crateandbarrel.me
 https://www.creditkarma.com/reviews/
 https://www.creditkarma.com/savings
 https://www.cultbeauty.co.uk/
@@ -6812,7 +6824,6 @@ https://www.lululemon.com.hk/
 https://www.lululemon.de/
 https://www.lululemon.es/ 
 https://www.lululemon.fr/
-https://www.lululemon.me
 https://www.magicplanetmena.com/
 https://www.majidalfuttaimproperties.com/en
 https://www.mallofegypt.com/en
@@ -6888,7 +6899,6 @@ https://www.otto.de
 https://www.otto.de/jobs
 https://www.outsourcing.optus.net.au/eFRAMS3/
 https://www.outsourcing2.optus.net.au/eFRAMS3/
-https://www.pacsun.me/
 https://www.paddle.com
 https://www.partycasino.com
 https://www.partypoker.com
@@ -6918,7 +6928,6 @@ https://www.saturn.de
 https://www.sdx.com/
 https://www.sharerewards.com/
 https://www.shffls.com
-https://www.shiseido.me/
 https://www.skidxb.com/
 https://www.skroutz.gr
 https://www.smartposti.ee
@@ -7235,7 +7244,6 @@ launchpad.37signals.com
 lawmanager.marriott.com
 legal-api.corporatetools.com
 legal-portal.corporatetools.com
-lego.me
 leonard.vinci.com
 liberty-dev.wnba.com
 liberty-qa.wnba.com
@@ -7916,7 +7924,6 @@ ps-cf.euce1.indriverapp.com
 ps-gw-cf.euce1.indriverapp.com
 ps5.np.playstation.net
 pscp.tv
-psychobunny.me
 ptiw.nba.com
 public.hyatt.com
 publicsafety.ring.com
