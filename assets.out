@@ -62,9 +62,6 @@
 *.akhwien.at
 *.aleenote.cn
 *.aleenote.com
-*.allegro.cz.allegrosandbox.pl
-*.allegro.pl.allegrosandbox.pl
-*.allegro.sk.allegrosandbox.pl
 *.amazon.ae
 *.amazon.ca
 *.amazon.cl
@@ -116,6 +113,8 @@
 *.arloxcld.com
 *.artifactory.marriott.com
 *.artstation.com
+*.as-nmt.de
+*.asadcdn.com
 *.asana.biz
 *.assurancewireless.com
 *.atairbnb.com
@@ -124,6 +123,8 @@
 *.atspotify.com
 *.audible.(TLD)
 *.audicagame.com
+*.auth.bild.de
+*.autobild.de
 *.avecspotify.com
 *.ayco.com
 *.backblazeb2.com
@@ -140,6 +141,9 @@
 *.betfair.se
 *.betsharedservices.io
 *.betviewapi.com
+*.bild.de
+*.bild.design
+*.bild.tv
 *.bingoblitz.com
 *.bionic.ai
 *.bitdefender.com
@@ -172,6 +176,7 @@
 *.bybit.tr
 *.bykea.net
 *.byspotify.com
+*.bz-berlin.de
 *.caesarsgames.com
 *.call-control.ie
 *.canva-apps.cn
@@ -214,6 +219,7 @@
 *.cognitiveperformer.com
 *.coinbase-corp.com
 *.coinbase.com
+*.computerbild.de
 *.consumer.worldcoin.org
 *.corporatetools.com
 *.cp.dyson.com
@@ -276,6 +282,7 @@
 *.easy.ac
 *.edition.in
 *.eero.com
+*.ein-herz-fuer-kinder.de
 *.ela.st
 *.elastic.co
 *.elastic.dev
@@ -329,11 +336,11 @@
 *.ezvizru.com
 *.fallguys.com
 *.fanbox.cc
-*.fanduel.com
 *.fareharbor.com
 *.fareharbor.engineering
 *.feednews.com
 *.fetlife.com
+*.fitbook.de
 *.flickr.com
 *.flipkey.com
 *.floqast.app
@@ -355,6 +362,7 @@
 *.gamma.be/*
 *.gamma.nl/*
 *.gateway.marriott.com
+*.germany.politico.eu
 *.gesundheitsverbund.at
 *.getdbt.com
 *.gethypr.com
@@ -405,6 +413,7 @@
 *.helloworks.com
 *.here.com
 *.hereapi.com
+*.hey.bild.de
 *.hey.com
 *.hicloudcam.com
 *.highwebmedia.com
@@ -479,9 +488,16 @@
 *.khealth.com
 *.kibana.wtf
 *.kiln.it
+*.kinepolis.be
+*.kinepolis.ch
+*.kinepolis.com
+*.kinepolis.fr
+*.kinepolis.lu
+*.kinepolis.nl
 *.kiwi.com
 *.klaviyo-dev.com/*
 *.klaviyomsv.com/*
+*.klubcinema.fr
 *.korta.is
 *.kortathjonustan.is
 *.krisp.ai
@@ -489,6 +505,7 @@
 *.kruidvat.nl
 *.kruidvatkids.nl
 *.labs.8x8.com
+*.landmarkcinemas.com
 *.lemonsqueezy.com
 *.libelle.nl
 *.link.com
@@ -533,6 +550,7 @@
 *.mclead.com.au
 *.mediatonic.co.uk
 *.medicaid.gov
+*.megatix.be  
 *.melonapp.com
 *.mercadolibre.cl
 *.mercadolibre.com
@@ -554,7 +572,6 @@
 *.metrics.platform.here.com
 *.metronome.com
 *.mevo.com
-*.mgmt.fndlsb.net
 *.mgs.marriott.com
 *.mi.cn
 *.mi.com
@@ -574,6 +591,7 @@
 *.miui.cn
 *.miui.com
 *.miwifi.com
+*.mjrtheatres.com
 *.mlstatic.com
 *.mmcdn.com
 *.mmwebc.dev
@@ -597,6 +615,7 @@
 *.mworld.com
 *.myfitnesspal.com
 *.myharmony.com
+*.myhomebook.de
 *.myklpages.com/*
 *.myseek.xyz
 *.mysqueezebox.com
@@ -649,7 +668,6 @@
 *.operationstechnology.io
 *.opr.news
 *.opsgenie.com
-*.optimuscards.com
 *.optus.com.au
 *.origindigital-pac.com.au
 *.osite99.com
@@ -678,6 +696,8 @@
 *.personio.de
 *.personio.tools
 *.personiowhistleblowing.com
+*.petbook-magazine.com/
+*.petbook.de
 *.piaservers.com
 *.piaservers.net
 *.pinterest.com Web Apps
@@ -703,7 +723,6 @@
 *.prd.aser.simplisafe.com
 *.prd.cam.simplisafe.com (App Endpoints)
 *.prd.cam.simplisafe.com (HSP Endpoints)
-*.prd.fndlsb.net
 *.prd.mobilevikings.be
 *.prd.platform.simplisafe.com (App Endpoints)
 *.prd.platform.simplisafe.com (HSP Endpoints)
@@ -830,9 +849,12 @@
 *.soundcloud.org
 *.soundon.global
 *.soyoustart.com
+*.sportbild.de
 *.sportinglife.com
 *.spotify.com
 *.spotify.net
+*.spring-media.de
+*.springtools.de
 *.srvcs.tumblr.com
 *.stadtwien.onmicrosoft.com
 *.stag.tomorrowland.com
@@ -847,6 +869,7 @@
 *.streamlabscharity.com
 *.stripchat.com
 *.stripe.com
+*.stylebook.de
 *.subp-router.hereapi.com
 *.super.xyz
 *.superbet.com
@@ -860,6 +883,7 @@
 *.swaps.xyz
 *.swisspass.ch
 *.teams.cloudflare.com
+*.techbook.de
 *.telenor.se
 *.telenorinpli.se
 *.tesla.cn
@@ -884,11 +908,11 @@
 *.tktnew.com
 *.tomorrowland.com
 *.toolsforhumanity.com
-*.topperpay.com
 *.tospotify.com
 *.trac.wordpress.org, *.svn.wordpress.org, *.git.wordpress.org
 *.trainpal.com,*.mytrainpal.com
 *.transferwise.com
+*.travelbook.de
 *.travix.com
 *.travix.io
 *.trekpleister.nl
@@ -901,7 +925,6 @@
 *.tstaging.tools
 *.tucarro.com.ve
 *.tumblr.com
-*.tvg.com
 *.tweakblogs.net
 *.tweakers.net
 *.tweakimg.net
@@ -909,7 +932,6 @@
 *.twinmotion.com
 *.twitter.com
 *.tyo-masters.co.jp
-*.uberinternal.com
 *.ubnt.com
 *.ucverse.com
 *.uesmartradio.com
@@ -922,7 +944,6 @@
 *.unreal-agents.jitsi.net
 *.unrealengine.com
 *.unrealtournament.com
-*.uphold.com
 *.uscc.com
 *.uscc.net
 *.uscellular.com
@@ -973,6 +994,7 @@
 *.weareone.world
 *.wellsfargo.com
 *.wellsfargoadvisors.com
+*.welt.de
 *.werkenbijgamma.be
 *.werkenbijgamma.nl
 *.werkenbijkarwei.nl
@@ -983,6 +1005,7 @@
 *.wien.gv.at
 *.wienkav.at
 *.wise.com
+*.wissen-sie-mehr.de
 *.withairbnb.com
 *.withbuddies.com
 *.withspotify.com
@@ -1032,7 +1055,6 @@
 *developer.cloud.com
 *elvetino.ch
 *gateway-apc.marriott.com
-*inf.fndlsb.net
 *nsa-idr.cms.gov
 *nubank.world
 *qa*.arlo.com
@@ -1042,7 +1064,6 @@
 *test*.bykea.net
 *transsicura.ch
 *uat.marriott.com
-*ubereats.com
 *vc.logitech.com
 *werkenbij.intergamma.nl
 /blog/ (or translated equivalent) endpoints on our sites
@@ -1084,7 +1105,6 @@
 140.95.0.0/16
 141.0.8.0/21
 1413287364
-1413721906
 1438744533
 1448884851
 1452166623
@@ -1117,11 +1137,9 @@
 1477299281
 1478350915
 1481198245
-1485539253
 1491791513
 1494755014
 1498197033
-1506229470
 1508620125
 1510325826
 1519034860
@@ -1156,6 +1174,7 @@
 172.26.2.133
 172.26.39.9
 174.44.253.152/29
+18.184.198.198, 18.185.214.59, 18.194.109.179, 3.121.117.72, 3.121.138.10, 3.121.138.128, 3.121.138.134, 3.121.138.170, 3.121.138.33, 3.121.138.43, 3.124.248.208, 35.156.137.39
 185.210.32.0/22
 185.26.180.0/22
 188.118.8.0/25
@@ -1372,14 +1391,13 @@
 480523695
 486781045
 493086499
-4njbets.com
-4njbets.us.betfair.com
 510855668
 52.220.158.49
 52.44.176.187
 52.67.69.35
 52.76.174.107
 52.86.17.52
+522089287
 524362642
 529996768
 54.175.255.192/27
@@ -1391,7 +1409,6 @@
 586634331
 594802437
 597940518
-599664106
 5k8vrbdyje.infomaniak.site
 603097018
 61.88.222.56
@@ -1423,7 +1440,6 @@
 657777015
 6670203019
 6670536058
-6740879082
 674258465
 719525810
 740514933
@@ -1616,6 +1632,8 @@ Box Drive
 Box Tools
 Braintree SDK
 Brand Sites
+Brave Browser Desktop
+Brave websites
 Broken Link
 Browser Isolation
 BuddyPress Core
@@ -1705,8 +1723,6 @@ Customer Connected Domain
 Customer Portal
 CyberGhost VPN servers
 DRM (Digital Rights Management) System
-Danalock Android
-Danalock IOS
 Data Loss Prevention (DLP)
 Data Protection Program
 Data.lime.bike 
@@ -1768,7 +1784,6 @@ ExpressVPN VPN servers
 External service data leakage 
 F 21 Pro
 FIles.com REST API
-FanDuel Customer Support Sites
 Faucets
 Figma Atlassian App
 Figma Desktop App
@@ -2110,7 +2125,6 @@ Protocol of the Swiss Post Voting System
 Protocol of the Swiss Post Voting System 2.0 (Whitepaper)
 Public API
 Public Others Target
-Recon Data
 Recruitment services
 Relational Migrator
 Remaining functions
@@ -2306,8 +2320,6 @@ UniFi Wireless Access Points
 UniFi-Play
 University Platform
 UnrealEditorFortnite-Win64-Shipping.exe
-Uphold: Buy BTC, ETH and 300+
-Uphold: Buy BTC, ETH and 360+
 Upwork - Android Application
 Upwork - Marketplace Portal
 Upwork - Messages
@@ -2459,6 +2471,7 @@ ads-partners.tw.coupang.com
 ads.snapchat.com
 ads.temu.com
 ads.tiktok.com
+adtechnology.axelspringer.com
 advisories.gitlab.com
 aebddc74953f248bc8455665b0f7d47b-78af959a11e5d0c1.elb.us-east-1.amazonaws.com
 aff.capital.com
@@ -2522,8 +2535,6 @@ api-gw-scf.sa.apse1.aws.indriverapp.com
 api-js.datadome.co
 api-partner.spotify.com
 api-polygon-tokens.polygon.technology/
-api-sandbox.uphold.com
-api-sandbox.uphold.com/graphql
 api-staging.airtable.com
 api-uat-bugbounty.nonprod.syfe.com
 api.23andme.com
@@ -2638,7 +2649,6 @@ api.paybox.sh
 api.personio-dev.com
 api.personio.com
 api.pns.hk
-api.portal.enterprise.uphold.com 
 api.portofantwerp.com
 api.portofantwerpbruges.com
 api.posti.fi
@@ -2657,7 +2667,6 @@ api.remitly.io
 api.robinhood.com
 api.row.pro
 api.ryadom.kz
-api.sandbox.topperpay.com
 api.savers.co.uk
 api.segment.io
 api.segmentapis.com
@@ -2757,7 +2766,6 @@ app.paybox.sh
 app.pharmacy.superdrug.com
 app.pullrequest.com
 app.rewire.to
-app.sandbox.topperpay.com
 app.savers.co.uk
 app.segment.com
 app.sendgrid.com
@@ -2894,6 +2902,7 @@ bf-gw-cf.latam-pe.saea1.aws.indriverapp.com
 bid-cf.africa.afso1.aws.indriverapp.com
 bid-gw-cf.africa.afso1.aws.indriverapp.com
 bid-gw-scf.sa.apse1.aws.indriverapp.com
+bild.de
 billingsupport.chaturbate.com
 bilt.marriott.com
 biolibre.ar
@@ -2930,6 +2939,7 @@ booking.applevacations.com
 booking.beachbound.com
 booking.cheapcaribbean.com
 booking.com
+booking.mjrtheatres.com
 bookingholdings-coe.com
 boost.vinci.com
 booth.pm
@@ -2950,6 +2960,9 @@ building-blocks.com
 bulkexports.twilio.com
 bulten.watsons.com.tr
 business.kayak.com
+business.kinepolis.be
+business.kinepolis.lu
+business.kinepolis.nl
 business.linkedin.com
 business.snapchat.com
 business.tiktok.com
@@ -2990,6 +3003,7 @@ campaign.theperfumeshop.com
 campaign.trekpleister.nl
 campaign.watsons.com.tr
 campaigns.theperfumeshop.com
+cancellation.prod.ps.welt.de
 canton-dev.gleague.nba.com
 canton-qa.gleague.nba.com
 canton.gleague.nba.com
@@ -3211,6 +3225,8 @@ com.boozt
 com.boozt.app
 com.boozt.booztlet
 com.booztlet
+com.brave.browser
+com.brave.ios.browser
 com.bumble.app
 com.bumblebff.app
 com.bykea.pk
@@ -3241,10 +3257,6 @@ com.eero.android
 com.einnovation.temu
 com.evernote
 com.exness.android.pa
-com.fanduel.android.self
-com.fanduel.casino
-com.fanduel.racing
-com.fanduel.sportsbook
 com.finshell.finance
 com.finshell.wallet
 com.fintech.life
@@ -3303,6 +3315,7 @@ com.hypr.one
 com.imdbtv.livingroom
 com.immediasemi.android.blink
 com.instacart.client
+com.inthepocket.kinepolis
 com.jellybtn.boardkings
 com.jellybtn.cashkingmobile
 com.katanlabs.bubblepop
@@ -3657,6 +3670,7 @@ dco.coupang.com
 dco.tw.coupang.com
 de.bmw.connected.mobile20.row
 de.forescout.cloud
+dealer.prod.ps.axelspringer.de/purchases/*
 debug.8x8.com
 debug.clairvoyance.indrive.tech
 decision.swiftfinancial.com
@@ -3718,6 +3732,7 @@ dif.tech.plata
 digili.s-cloud.fi
 digital.kruidvat.be
 digital.kruidvat.nl
+digital.welt.de
 digitalspecs.portofantwerpbruges.com
 digitalwallets.corporatetools.com
 dipswitch.corporatetools.com
@@ -3735,11 +3750,8 @@ docs.anthropic.com
 docs.gitlab.com
 docs.launchdarkly.com
 docs.nextcloud.com
-docs.optimuscards.com
 docs.redoxengine.com
 docs.superhuman.com
-docs.topperpay.com
-docs.uphold.com
 docsend.com
 docuflow.stg.inspectorio.com
 doordash.DoorDashConsumer
@@ -3788,10 +3800,12 @@ editeurs.developer.monespacesante.fr
 editeurs.monespacesante.fr
 edition.iciparisxl.nl
 editionhotels.com
+editorial.one
 education.github.com
 eero Devices
 effecthouse.tiktok.com
 eg.ht
+egaming.kinepolis.es
 egift.coupang.com
 eidhelp.marriott.com
 elm.nba.com
@@ -3805,6 +3819,7 @@ en.casinohuone.com
 en.kolikkopelit.com
 en.ottokasino.com
 enroll.clearme.com
+epaper.welt.de
 epik.com
 epptool-ctld.verisign-grs.com (EPP service; DNS related)
 epsilon.kc.epik.com
@@ -3850,6 +3865,8 @@ external.indrive.dev
 external.logitech.com
 extranet.marionnaud.ch
 extranet.s-pankki.fi
+extras-acc.landmarkcinemas.com
+extras.landmarkcinemas.com
 fab.com
 falcon-sandbox.com
 fareharborsites.com
@@ -3966,7 +3983,6 @@ github.com/binary-com
 github.com/deriv-com
 github.com/kubernetes-csi
 github.com/kubernetes-retired
-github.com/uphold/*
 gitlab.com
 gldatacenter.nba.com
 gleague-dev.nba.com
@@ -3985,6 +4001,7 @@ go-cms.tw.coupang.com
 go.capital.com
 go.geneva-staging.com
 go.stripchat.com
+go.welt.de
 goldmansachsindices.com
 googleplace*.bykea.net
 grab.careers
@@ -3992,7 +4009,6 @@ grae.nba.com
 grandrapids-dev.gleague.nba.com
 grandrapids-qa.gleague.nba.com
 grandrapids.gleague.nba.com
-graphql.sandbox.topperpay.com/graphql
 gravatar.com
 green.nba.com
 greensboro-dev.gleague.nba.com
@@ -4217,17 +4233,10 @@ https://api.canva.com
 https://api.classdojo.com
 https://api.cloudinary.com
 https://api.cyberghostvpn.com
-https://api.danalock.com/swagger/index.html
 https://api.datadome.co
 https://api.dbs.kape.com
 https://api.dts.kape.com
 https://api.enc.kape.com
-https://api.enterprise.sandbox.uphold.com/core
-https://api.enterprise.sandbox.uphold.com/kyc-connector
-https://api.enterprise.sandbox.uphold.com/market-pulse
-https://api.enterprise.sandbox.uphold.com/topper
-https://api.enterprise.sandbox.uphold.com/trading
-https://api.enterprise.sandbox.uphold.com/widgets
 https://api.expressvpn.com
 https://api.fishbowlapp.com/*
 https://api.fstr.rocks
@@ -4309,7 +4318,6 @@ https://app.magicestimations.com
 https://app.navan.com
 https://app.opsgenie.com
 https://app.optimizely.com/
-https://app.pdq.com/
 https://app.recordedfuture.com
 https://app.requirementyogi.com
 https://app.ring.com/*
@@ -4516,7 +4524,6 @@ https://auth.riskrecon.eu
 https://auth.seek.com
 https://auth.thetradedesk.com
 https://auth.wyze.com
-https://auth2.pdq.com/
 https://authn.usaa.com/
 https://autoupdate.geo.opera.com
 https://b2bapi-a.usaa.com
@@ -4684,7 +4691,6 @@ https://customerportal.winconnect.com.au/login
 https://customers.us1.fga.dev/
 https://d1.utv.usaa.com
 https://d2.utv.usaa.com
-https://danalock.com/
 https://dash.zoop.com.br/
 https://dashboard-101.moengage.com
 https://dashboard.fga.dev/
@@ -4919,6 +4925,7 @@ https://github.com/basecamp/once-campfire
 https://github.com/basecamp/trix
 https://github.com/basecamp/writebook
 https://github.com/better-auth/better-auth
+https://github.com/brave/*, https://github.com/brave-intl/*
 https://github.com/circlefin/aptos-cctp
 https://github.com/circlefin/arc-node
 https://github.com/circlefin/arc-remote-signer
@@ -5233,7 +5240,6 @@ https://learn.newrelic.com/
 https://legacy-blockexplorer.electroneum.com
 https://lensstudio.snapchat.com/api/
 https://library.elementor.com/
-https://library.pdq.com/
 https://lieferando.de
 https://life.pulsepoint.com/Buyer/#/campaign
 https://life.pulsepoint.com/EngagementAudience/#/dashboard
@@ -5996,6 +6002,8 @@ https://monash.app.nutrip.com
 https://monashcollege.edu.au
 https://monster-customizer.classdojo.com/cf6dfa68-1a81-4c6d-bc0b-38f3666b37d6/index.html
 https://move.monash.edu/
+https://movieclub-int.kinepolis.com
+https://movienow-int.kinepolis.be/admin
 https://mrdr.org.au/
 https://mrdrapac.registry.org.au/
 https://mstatic.usaa.com
@@ -6342,7 +6350,6 @@ https://portal.anz.kinergysolutions.com
 https://portal.exoscale.com/
 https://portal.iFoodpago.com.br
 https://portal.originzero.com.au
-https://portal.pdq.com/
 https://portal.riskrecon.com
 https://portal.riskrecon.eu
 https://portal.unifiedid.com
@@ -6439,6 +6446,7 @@ https://services.unity.com
 https://sfleet.cortexpowered.com
 https://sflower.cortexpowered.com
 https://sftp.helix.monash.edu/
+https://shop-acc.kinepolis.be/
 https://shop.ifood.com.br
 https://shop.lululemon.com
 https://shop.monash.edu/
@@ -6481,7 +6489,6 @@ https://staff.monash
 https://staging-api.bany.dev/
 https://staging-login.vistarmedia.com
 https://staging-trafficking.vistarmedia.com
-https://staging.airbnb.danalock.com/login
 https://staging.claytonapp.com
 https://staging.claytonapp.com/api
 https://staging.gearset.com/
@@ -7128,6 +7135,8 @@ identity-server-uat.nba.com
 identity-server.nba.com
 identity.clearme.com
 identity.yoti.com
+identityserver-acc.landmarkcinemas.com
+identityserver.landmarkcinemas.com
 idp-cf.euce1.indriverapp.com
 idp-gw-cf.latam-mx.usea1.aws.indriverapp.com
 idp-scf.euce1.indriverapp.com
@@ -7236,6 +7245,9 @@ kayak.ai
 kdrive.infomaniak.com/app/*/preview/*
 kdrive.infomaniak.com/app/office*/*
 kidswebservices.com
+kinepolis-studio.be
+kinepolis.megatix.be
+kinepolis/id368204284
 kit.snapchat.com
 kmeet.infomaniak.com
 knowage.developer.monespacesante.fr
@@ -7309,8 +7321,6 @@ loanbuilder.com
 lockervision.nba.com
 lockervisionteam.nba.com
 logilife.logitech.com
-login-4ngbets.us.betfair.com
-login-4njbets.us.betfair.com
 login-accpt.portofantwerpbruges.com
 login.cm.com
 login.coupang.com
@@ -7347,12 +7357,16 @@ loyalty.coupang.com
 loyalty.tw.coupang.com
 lps.dmp.gouv.fr
 lps2.dmp.gouv.fr
+luxfilmfestfilms.megatix.be
+luxfilmfestproducts.megatix.be
+luxfilmfesttickets.megatix.be
 lynx-dev.wnba.com
 lynx-qa.wnba.com
 lynx-qa2.wnba.com
 lynx.wnba.com
 m.airbnb.com
 m.badoo.com
+m.bild.de
 m.box.com
 m.chaturbate.com
 m.coupang.com
@@ -7465,6 +7479,7 @@ meet2.corporatetools.com
 meetings.hyatt.com
 meetings.nba.com
 meetmarriottbonvoy.marriott.com
+meinkonto.bild.de
 meliplay.com.ar
 meliplay.com.pe
 meliplay.com.uy
@@ -7533,6 +7548,7 @@ monitor.twilio.com
 moonpay.com
 motorcity.gleague.nba.com
 movie.indrive.com
+movieapi.kinepolis.megatix.be
 mpago.la
 mpago.li
 msg-cf.euce1.indriverapp.com
@@ -7620,6 +7636,7 @@ news.remitly.com
 newsletter-feedback.iciparisxl.nl
 newsletter.iciparisxl.nl
 newsletter.nextcloud.com
+newsos.com
 newsroom.images.hyatt.com
 nexotrack-p.exodus.io
 nexotrack.exodus.io
@@ -7719,6 +7736,7 @@ ns2.optusnet.com.au
 numbers.twilio.com
 nummus.robinhood.com
 nycbasketball.nba.com
+nz.co.vista.android.movie.mjrtheatres
 oauth.deriv.com
 oauth.twilio.com
 obs-sensors.iris.acceptance.forescoutcloud.net
@@ -7870,10 +7888,10 @@ playwonderbox.com
 playwonderbox.com.br
 pm-gw-scf.sa.apse1.aws.indriverapp.com
 pmtcards.newegg.com
+politico.eu
 portal-api.coinmarketcap.com
 portal.23andme.com
 portal.arkoselabs.com
-portal.enterprise.uphold.com
 portal.myconnect.com.au
 portal.myconnect.com.au/new-connection
 portal.nextcloud.com
@@ -8203,6 +8221,7 @@ shopify.plus
 shopifyinbox.com
 shoppers.instacart.com
 sign.dropbox.com
+signin.auth.welt.de
 signup.sendgrid.com
 simperium.com
 simplenote.com
@@ -8280,11 +8299,11 @@ sso.mangerbouger.fr
 sso.marriott.com
 sso.oft.hyatt.com
 sso.ryadom.kz
+stage.landmarkcinemas.com
 stageline-api.corporatetools.com
 stageline.corporatetools.com
 staging-app.bany.dev
 staging.airtable.com
-staging.api.danalock.com
 staging.kidswebservices.com
 staging.magisto.com
 staking-api.polygon.technology
@@ -8410,6 +8429,8 @@ teammate.indriver.io
 teamofficelist.nba.com
 teamportal.nba.com
 teamvideo.nba.com
+technik.autobild.de
+technik.beta.autobild.de
 telemetry.stytch.com
 telenor.se
 teleport.fareharbor.engineering
@@ -8438,6 +8459,12 @@ ticketmaster.com.br
 ticketmaster.com.mx
 ticketmaster.de
 tickets.crypto.com
+tickets.kinepolis.be
+tickets.kinepolis.ch
+tickets.kinepolis.es
+tickets.kinepolis.fr
+tickets.kinepolis.lu
+tickets.kinepolis.nl
 tiktok.com
 tlbe.prod.tomorrowland.com
 tlbr.prod.tomorrowland.com
@@ -8490,8 +8517,6 @@ txf-cf.cis.euce1.aws.indriverapp.com
 txm-gw-cf.cis.euce1.aws.indriverapp.com
 uat-bugbounty.nonprod.syfe.com
 uat.marriott.com
-uatcms.optimuscards.com
-uber.com
 uber.marriott.com
 uc.8x8pilot.com
 ui-assets.cloud.databricks.com
@@ -8513,6 +8538,8 @@ user-profile-staging.8x8.com
 user-profile.8x8.com
 usercontent.apps.nextcloud.com
 usercontent.koho.ca
+userprofile-acc.landmarkcinemas.com
+userprofile-ui.landmarkcinemas.com
 usersapiv2.epik.com
 uwa.mobilevikings.be
 v0.app
@@ -8598,7 +8625,6 @@ vtmgo.be
 vttp.nba.com
 vwcm.visa.com
 vœux.vinci.com
-wallet-sandbox.uphold.com
 wallet.tg
 walletbot.me
 wallets.api.playstation.com
@@ -8640,6 +8666,7 @@ webtask.run
 webtoolbox.notebleue.pro
 wechat.api.marriott.com
 welcome.infomaniak.com
+welt.de
 westchester-dev.gleague.nba.com
 westchester-qa.gleague.nba.com
 westchester.gleague.nba.com
@@ -8709,7 +8736,6 @@ www-qa.wnba.com
 www-uat.nba.com
 www.1000-premiers-jours.fr
 www.23andme.org
-www.4njbets.com
 www.ad.nl
 www.ad.nl/abonnementen
 www.agentprocessing.com
@@ -8855,6 +8881,14 @@ www.jaybirdsport.com
 www.juntasllegamos.indrive.com
 www.karwei.nl/*
 www.kayak.com
+www.kinepolis.be 
+www.kinepolis.biz
+www.kinepolis.ch 
+www.kinepolis.com 
+www.kinepolis.es 
+www.kinepolis.fr 
+www.kinepolis.lu 
+www.kinepolis.nl 
 www.kiwi.com
 www.koho.ca
 www.kolikkopelit.com
@@ -8862,6 +8896,7 @@ www.kruidvat.be
 www.kruidvat.nl
 www.kruidvatkids.nl
 www.lab-recherche-environnement.org
+www.landmarkcinemas.com
 www.libelle.nl
 www.lineup.com.mx
 www.linkedin.com
@@ -8900,6 +8935,7 @@ www.mercadolibre.com.sv
 www.mercadolivre.com
 www.mercadopago.com.ec
 www.mini.de
+www.mjrtheatres.com
 www.momondo.com
 www.monespacesante.fr
 www.moneyback.com.hk
@@ -8911,7 +8947,6 @@ www.onlineaccount.net
 www.onsexprime.fr
 www.onthewaterfrontfestival.com
 www.opn.ooo
-www.optimuscards.com
 www.ottocasino.se
 www.ottokasino.com
 www.ovh.com
@@ -8977,7 +9012,6 @@ www.tgoyemek.com
 www.theperfumeshop.com
 www.tink.com
 www.tomorrowland.com
-www.topperpay.com
 www.torfs.be
 www.torfs.nl
 www.tradepmr.com
@@ -8999,7 +9033,6 @@ www.udemy.com
 www.ultimateears.com
 www.unibet.(com­|it|se|co.uk|be|nl|dk|ro|ee|ie|com.au|mt)
 www.universalorlandovacations.com
-www.uphold.com
 www.upwork.com/api 
 www.urbanclap.com
 www.urbancompany.com
