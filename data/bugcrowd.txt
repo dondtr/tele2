@@ -402,6 +402,10 @@ Bitdefender Total Security
 Bitdefender Antimalware Engines
 https://www.bitdefender.com/business/smb-products/business-security.html?cid=ppc|b|google|smb&s_kwcid=AL!6076!3!514235572261!p!!g!!bitdefender%20business&utm_term=bitdefender%20business&utm_campaign=USA+SMB+Branded+30&utm_source=adwords&utm_medium=ppc&hsa_acc=8155205354&hsa_cam=7848657822&hsa_grp=124745713150&hsa_ad=514235572261&hsa_src=g&hsa_tgt=kwd-308396066873&hsa_kw=bitdefender%20business&hsa_mt=p&hsa_net=adwords&hsa_ver=3&gclid=CjwKCAjwqIiFBhAHEiwANg9szk-Rr3iSn4mrwsvAUOn-pzrO12ufWDmyCLopWigaLQW0t_xtlBE65RoCr6kQAvD_BwE
 Bitdefender BOX v2
+https://app.bitgo.com
+https://app.bitgo-test.com
+https://bitgo.ae/
+https://usdstandard.com/
 https://play.google.com/store/apps/details?id=com.bitgo.verify&hl=en_US
 https://apps.apple.com/us/app/bitgo-verify/id1608937235
 https://play.google.com/store/apps/details?id=com.bitgo.mobileapp
@@ -1406,21 +1410,6 @@ https://apps.apple.com/mo/app/%E7%BE%8E%E9%AB%98%E6%A2%85%E6%9C%83%E5%93%A1%E6%9
 https://play.google.com/store/apps/details?id=mo.mgm.app
 http://mobileapp-gaming.mgm.mo
 http://mobileapp-non-gaming.mgm.mo/
-https://marketplace.atlassian.com/apps/1216313/google-sheets-integration?hosting=cloud&tab=overview
-https://marketplace.atlassian.com/apps/1220350/excel-online-integration?hosting=cloud&tab=overview
-https://marketplace.atlassian.com/apps/1216313/google-sheets-integration?hosting=server&tab=overview
-https://marketplace.atlassian.com/apps/1216313/google-sheets-integration?hosting=datacenter&tab=overview
-https://marketplace.atlassian.com/apps/1211459/mobility-for-jira-mobile-jira-team?hosting=cloud&tab=overview
-https://marketplace.atlassian.com/apps/1220350/excel-online-integration?hosting=server&tab=overview
-https://marketplace.atlassian.com/apps/1220350/excel-online-integration?hosting=datacenter&tab=overview
-https://marketplace.atlassian.com/apps/1211459/mobility-for-jira-mobile-jira-team?hosting=cloud&tab=overview
-https://marketplace.atlassian.com/apps/1220350/excel-online-integration?hosting=datacenter&tab=overview
-https://marketplace.atlassian.com/apps/1211459/mobility-for-jira-mobile-for-enterprise-teams?hosting=datacenter&tab=overview
-https://marketplace.atlassian.com/apps/1211459/mobility-for-jira-mobile-for-enterprise-teams?hosting=server&tab=overview
-https://marketplace.atlassian.com/apps/1227353/snowflake-for-jira?hosting=cloud&tab=overview
-https://marketplace.atlassian.com/apps/1233310/databricks-for-jira?hosting=cloud
-https://marketplace.atlassian.com/apps/738419736/microsoft-fabric-for-jira?hosting=cloud
-https://marketplace.atlassian.com/apps/1442498121/asset-manager-for-jira?hosting=cloud&tab=overview
 https://marketplace.atlassian.com/apps/1216313/google-sheets-integration?hosting=cloud&tab=overview
 https://marketplace.atlassian.com/apps/1220350/excel-online-integration?hosting=cloud&tab=overview
 https://marketplace.atlassian.com/apps/1216313/google-sheets-integration?hosting=server&tab=overview
