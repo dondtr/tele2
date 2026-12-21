@@ -12,7 +12,6 @@ Any other *.atlassian.com or *.atl-paas.net domain that cannot be exploited dire
 *.backblazeb2.com
 *.bitdefender.net
 *.bitdefender.com
-*.bitgo.com
 *.blofin.com
 *.boltable.eu
 *.gov.bugcrowd.net
@@ -67,6 +66,8 @@ Open redirect at *.projects.epam.com, *.lab.epam.com, *.opensource.epam.com
 *.indeed.net
 *.intercomassets.com / *.intercomcdn.com
 *.mobile-messenger.intercom.com
+*.jora.com
+*.jora.xyz
 *.myklpages.com/*
 *.services.klaviyo.com
 *.klaviyomsv.com/*
