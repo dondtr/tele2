@@ -95,13 +95,26 @@ https://portal.exoscale.com/
  https://api-*exoscale.com/v2
 https://www.exoscale.com/
 https://community.exoscale.com/
-service.fing.com
-app.fing.com
-Fing desktop
-www.fing.com*
 https://over.fluvius.be
 www.fluvius.be   
 www-a.fluvius.be  
+HERE WeGo iOS
+HERE WeGo Android
+registry.service.api.platform.here.com
+search.hereapi.com
+transit.hereapi.com
+vector.hereapi.com
+mobilitygraph.hereapi.com
+account.api.here.com
+account.here.com
+listing.here.com
+mapcreator.here.com
+xyz.api.here.com
+api.naksha.here.com
+interactive.data.api.platform.here.com
+Leaked/Compromised Employee Credentials
+Leaked Service Credentials
+All other related services owned by HERE
 hln.be/inloggen
 hln.be/login
 hln.be/registreren
@@ -350,6 +363,10 @@ idp-url.nexuzhealth.be
 media.nexuzhealth.be/patient/ 
 https://associatie.kuleuven.be/inschrijvingen/oli_login_50000050
 https://webwsp.aps.kuleuven.be/sap/bc/ui5_ui5/sap/zc_oi_appl/
+https://auth2.pdq.com/
+https://library.pdq.com/
+https://portal.pdq.com/
+https://app.pdq.com/
 api.personio-dev.com
 api.personio.com
 https://hug.personio.com
@@ -483,11 +500,12 @@ www.transsicura.ch
 *transsicura.ch
 All other Web and mobile APPs owned by SBB 
 All other SBB owned IT assets
-SimScale API
-SimScale Platform
-SimScale MCP and OAuth
-SimScale Forum
-SimScale Website
+staging.api.danalock.com
+Danalock Android
+Danalock IOS
+https://danalock.com/
+https://staging.airbnb.danalock.com/login
+https://api.danalock.com/swagger/index.html
 www.socialdeal.nl
 Social Deal IOS APP
 https://partner.socialdeal.nl/
@@ -563,6 +581,30 @@ Any related Torfs domain
 myaccount.trouw.nl
 www.trouw.nl
 www.trouw.nl/abonnementen
+portal.enterprise.uphold.com
+api.portal.enterprise.uphold.com 
+Uphold: Buy BTC, ETH and 360+
+Uphold: Buy BTC, ETH and 300+
+wallet-sandbox.uphold.com
+api-sandbox.uphold.com
+docs.uphold.com
+api-sandbox.uphold.com/graphql
+app.sandbox.topperpay.com
+api.sandbox.topperpay.com
+graphql.sandbox.topperpay.com/graphql
+docs.topperpay.com
+www.topperpay.com
+https://api.enterprise.sandbox.uphold.com/widgets
+https://api.enterprise.sandbox.uphold.com/trading
+https://api.enterprise.sandbox.uphold.com/market-pulse
+https://api.enterprise.sandbox.uphold.com/kyc-connector
+https://api.enterprise.sandbox.uphold.com/core
+https://api.enterprise.sandbox.uphold.com/topper
+uatcms.optimuscards.com
+docs.optimuscards.com
+www.optimuscards.com
+github.com/uphold/*
+www.uphold.com
 API's
 Sockets
 Mobile Applications
