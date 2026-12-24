@@ -3429,13 +3429,6 @@ web.geneva-staging.com
 www.bumble.com
 www.geneva-staging.chat
 www.geneva-staging.com
-api.omise.co
-dashboard.omise.co
-github.com
-offsite.omise.co
-vault.omise.co
-www.omise.co
-www.opn.ooo
 Anchor
 Android SDK
 Core Assets
@@ -3580,11 +3573,6 @@ www.semrush.com
 com.quora.android
 com.quora.app.mobile
 http://poe.com
-Brave Browser Desktop
-Brave websites
-com.brave.browser
-com.brave.ios.browser
-https://github.com/brave/*, https://github.com/brave-intl/*
 Burp Collaborator
 Burp Suite DAST
 Burp Suite Pro/Community
