@@ -1,3 +1,4 @@
+ *.rivian.com
 (*.post.ch:80|*.post.ch:443) AND 194.41.128.0/17
 *-api-*.acronis.com
 *. vfsevisa.id
@@ -89,6 +90,8 @@
 *.apigatewayc.marriott.com
 *.apigwc.marriott.com
 *.app.asana.com
+*.app.personio-dev.com
+*.app.personio.com
 *.appmiral.com
 *.arc.io
 *.arlo.com (subdomains impacting production customer-facing services)
@@ -132,7 +135,6 @@
 *.bitdefender.com
 *.bitdefender.net
 *.bitgo.com
-*.bitmex.com
 *.blinkforhome.com/*
 *.blofin.com
 *.boardkingsgame.com
@@ -246,6 +248,8 @@
 *.doj.io
 *.dojo.me
 *.download.originenergy.com.au
+*.dpgmedia.be
+*.dpgmedia.nl
 *.drogas.lt
 *.drogas.lv
 *.dropbox.com
@@ -317,7 +321,6 @@
 *.fareharbor.com
 *.fareharbor.engineering
 *.feednews.com
-*.fetlife.com
 *.fitbook.de
 *.flickr.com
 *.flipkey.com
@@ -468,13 +471,11 @@
 *.klaviyomsv.com/*
 *.korta.is
 *.kortathjonustan.is
-*.krisp.ai
 *.kruidvat.be
 *.kruidvat.nl
 *.kruidvatkids.nl
 *.labs.8x8.com
 *.lemonsqueezy.com
-*.libelle.nl
 *.link.com
 *.linktree-extensions.com
 *.logi.com
@@ -565,7 +566,6 @@
 *.moneyback.com.hk
 *.mongodb.com/*
 *.monopoly-poker.com
-*.monzo.com
 *.moobicast.com
 *.moobidesk.com
 *.moonpay.com
@@ -654,6 +654,10 @@
 *.paypal.com
 *.paypalcorp.com
 *.pci.shopifyinc.com
+*.personio-internal.de
+*.personio.de
+*.personio.tools
+*.personiowhistleblowing.com
 *.petbook-magazine.com/
 *.petbook.de
 *.piaservers.com
@@ -692,7 +696,6 @@
 *.preview.8x8.vc
 *.prijsmepper.nl
 *.privateinternetaccess.com
-*.prod-ffs.io
 *.prod.cloud.8x8.com
 *.prod.cloud.netflix.com
 *.prod.dradis.netflix.com
@@ -814,6 +817,8 @@
 *.springtools.de
 *.srvcs.tumblr.com
 *.stadtwien.onmicrosoft.com
+*.stag.tomorrowland.com
+*.stag.weareone.world
 *.staging-airtableblocks.com
 *.staging.airtable.com
 *.staging.cloud.8x8.com
@@ -860,6 +865,7 @@
 *.tinderops.net
 *.tinderwebstaging.com
 *.tktnew.com
+*.tomorrowland.com
 *.toolsforhumanity.com
 *.tospotify.com
 *.trac.wordpress.org, *.svn.wordpress.org, *.git.wordpress.org
@@ -931,8 +937,6 @@
 *.vod2.infomaniak.com
 *.volkskrant.nl
 *.vpn.hackerone.net
-*.vtm.be
-*.vtmgo.be
 *.wali.com
 *.watsons.co.id
 *.watsons.co.th
@@ -945,6 +949,7 @@
 *.watsons.vn
 *.wavecell.com
 *.wealthsimple.com
+*.weareone.world
 *.wellsfargo.com
 *.wellsfargoadvisors.com
 *.welt.de

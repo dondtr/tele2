@@ -6,6 +6,11 @@ app.aikido.dev
 myaccount.ad.nl
 www.ad.nl
 www.ad.nl/abonnementen
+Firmware
+Hardware
+FPGA Solution Development Tools and Utilities
+Software
+Non Altera Products
 newsos.com
 politico.eu
 adtechnology.axelspringer.com
@@ -59,6 +64,7 @@ aff.capital.com
 go.capital.com
 register.capital.com
 careers.capital.com
+Any related DPG media domain
 myaccount.demorgen.be
 www.demorgen.be
 www.demorgen.be/abonnementen
@@ -116,13 +122,6 @@ myaccount.parool.nl
 shop.parool.nl
 www.parool.nl
 www.parool.nl/abonnementen
-hpanel.hostinger.com
-builder.hostinger.com
-ecommerce.hostinger.com
-payments.hostinger.com
-reach.hostinger.com
-ai-builder.hostinger.com
-mail.hostinger.com
 https://www.kuleuven.be/sapredir/huisvesting
 humo.be/registreren
 myaccount.humo.be
@@ -233,7 +232,6 @@ ecom-data.trekpleister.nl
 service.trekpleister.nl
 folder.trekpleister.nl
 www.prijsmepper.nl
-www.libelle.nl
 https://app.uma.money
 https://link.uma.me
 https://api.lightspark.com
@@ -331,10 +329,6 @@ vikingco.be
 vikingdeals.be
 vikinglab.be
 forms.mobilevikings.be
-1052238659
-co.uk.getmondo
-www.monzo.com
-monzo.com
 https://platform.nexo.com/api/1/create_recurring_payment
 https://platform.nexo.com/api/1/exchange_order
 https://platform.nexo.com/api/1/exchange_request_quote
@@ -358,6 +352,14 @@ idp-url.nexuzhealth.be
 media.nexuzhealth.be/patient/ 
 https://associatie.kuleuven.be/inschrijvingen/oli_login_50000050
 https://webwsp.aps.kuleuven.be/sap/bc/ui5_ui5/sap/zc_oi_appl/
+api.personio-dev.com
+api.personio.com
+https://hug.personio.com
+https://sec-test-<intigriti handle>-<nn>.personio.de
+https://www.personio.com/free-trial/
+https://www.personio.de/kostenlos-testen/
+https://community.personio.com
+Other assets owned by Personio
 188.118.8.0/25
 94.107.237.192/26
  login-test.portofantwerpbruges.com/
@@ -464,6 +466,14 @@ https://github.com/RIPE-NCC/rpki-monitoring
 https://github.com/RIPE-NCC/rpki-ta-0
 Assets owned by RIPE NCC
 https://github.com/RIPE-NCC/rpki-commons
+https://business.rivian.com/api
+https://rivian.com/api/gql/content/graphql
+https://rivian.com/api/gql/gateway/graphql
+https://rivian.com/api/gql/orders/graphql
+Rivian iOS Application
+basecamp.rivian.com
+Rivian Android Application
+rivian.com
  Mobile Apps
 www.sbb.ch
 Mobile Apps
@@ -522,6 +532,24 @@ The Perfume Shop iOS
 campaign.theperfumeshop.com
 campaigns.theperfumeshop.com
 ecom-data.theperfumeshop.com
+cas.tomorrowland.com
+belgium.tomorrowland.com
+brasil.tomorrowland.com
+com.tomorrowland.oneworldradio
+globaljourney.tomorrowland.com
+my.tomorrowland.com
+one-world-radio-tomorrowland/id1485778856
+sp1y1tpaf1.execute-api.eu-west-1.amazonaws.com
+tlbe.prod.tomorrowland.com
+tlbr.prod.tomorrowland.com
+tlfr.prod.tomorrowland.com
+winter.tomorrowland.com
+winterpackages.tomorrowland.com
+www.tomorrowland.com
+store.tomorrowland.com
+brasil-store.tomorrowland.com
+components.stag.tomorrowland.com
+components.tomorrowland.com
 winkels.torfs.be
 www.schoenentorfs.be
 www.schoenentorfs.nl 
@@ -532,9 +560,6 @@ Any related Torfs domain
 myaccount.trouw.nl
 www.trouw.nl
 www.trouw.nl/abonnementen
-myaccount.vtm.be
-vtm.be/vtmgo
-vtmgo.be
 www.watsons.com.hk
 www10.watsons.com.hk
 Watsons Hong Kong Android
