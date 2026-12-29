@@ -28,6 +28,7 @@
 *.accounts.realestate.com.au
 *.acronis.com
 *.acronis.work
+*.ad.nl
 *.adaptive-shield.com
 *.adminml.com
 *.adsrvr.org
@@ -47,6 +48,9 @@
 *.akhwien.at
 *.aleenote.cn
 *.aleenote.com
+*.allegro.cz.allegrosandbox.pl
+*.allegro.pl.allegrosandbox.pl
+*.allegro.sk.allegrosandbox.pl
 *.amazon.ae
 *.amazon.ca
 *.amazon.cl
@@ -89,8 +93,6 @@
 *.apigatewayc.marriott.com
 *.apigwc.marriott.com
 *.app.asana.com
-*.app.personio-dev.com
-*.app.personio.com
 *.appmiral.com
 *.arc.io
 *.arlo.com (subdomains impacting production customer-facing services)
@@ -248,6 +250,8 @@
 *.doj.io
 *.dojo.me
 *.download.originenergy.com.au
+*.dpgmedia.be
+*.dpgmedia.nl
 *.drogas.lt
 *.drogas.lv
 *.dropbox.com
@@ -400,6 +404,7 @@
 *.hilton.io
 *.hiltonbusinessonline.com
 *.hiltonlocalbiz.com
+*.hln.be
 *.hmxservices.com
 *.hmxwebservices.com
 *.holidaylettings.com
@@ -654,10 +659,6 @@
 *.paypal.com
 *.paypalcorp.com
 *.pci.shopifyinc.com
-*.personio-internal.de
-*.personio.de
-*.personio.tools
-*.personiowhistleblowing.com
 *.petbook-magazine.com/
 *.petbook.de
 *.piaservers.com
@@ -932,8 +933,9 @@
 *.visamiddleeast.com
 *.vliegwinkel.nl
 *.vod2.infomaniak.com
-*.volkskrant.nl
 *.vpn.hackerone.net
+*.vtm.be
+*.vtmgo.be
 *.wali.com
 *.water-link.be
 *.watsons.co.id
