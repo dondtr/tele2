@@ -1,7 +1,5 @@
 http://data-api.coindesk.com/
 https://tools-api.cryptocompare.com/
-http://data-api.coindesk.com/
-https://tools-api.cryptocompare.com/
 https://marketplace.atlassian.com/apps/1218391/dependency-map-for-jira-link-viewer?hosting=cloud
 https://marketplace.atlassian.com/apps/1236750?tab=overview&hosting=cloud
 https://marketplace.atlassian.com/apps/1218225?tab=overview&hosting=cloud
@@ -1538,6 +1536,8 @@ https://blog.myfitnesspal.com
 https://news.myfitnesspal.com
 https://app.navan.com
 https://marketplace.atlassian.com/apps/1222843/aio-tests-for-jira?hosting=cloud&tab=overview
+https://marketplace.atlassian.com/apps/1219230/advanced-portal-reports-for-service-desk?hosting=cloud&tab=overview
+https://marketplace.atlassian.com/apps/1234378/modify-my-request?hosting=cloud&tab=overview
 https://secure.neogov.com
 https://login.neogov.com
 https://performance.neogov.com

@@ -3,9 +3,6 @@ https://events.1password.com/api/
 <your-own-1password-account> → Latest Browser Extension
 <your-own-1password-account> → Latest stable 1Password CLI
 app.aikido.dev
-myaccount.ad.nl
-www.ad.nl
-www.ad.nl/abonnementen
 Firmware
 Hardware
 FPGA Solution Development Tools and Utilities
@@ -64,7 +61,6 @@ aff.capital.com
 go.capital.com
 register.capital.com
 careers.capital.com
-Any related DPG media domain
 myaccount.demorgen.be
 www.demorgen.be
 www.demorgen.be/abonnementen
@@ -329,6 +325,18 @@ vikingco.be
 vikingdeals.be
 vikinglab.be
 forms.mobilevikings.be
+Host GPU visibility or state from containers granted GPU access
+ new CDI-based architecture
+All Other NVIDIA Container Toolkit Assets
+libNVVM API
+Nsight Systems
+NVIDIA Nsight Developer Tools
+NVRTC library
+CUDA Libraries
+NVCC
+nvJitLink APIs
+CUDA Runtime APIs
+CUDA Driver APIs
 https://platform.nexo.com/api/1/create_recurring_payment
 https://platform.nexo.com/api/1/exchange_order
 https://platform.nexo.com/api/1/exchange_request_quote
