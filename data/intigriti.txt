@@ -111,6 +111,10 @@ https://portal.exoscale.com/
  https://api-*exoscale.com/v2
 https://www.exoscale.com/
 https://community.exoscale.com/
+service.fing.com
+app.fing.com
+Fing desktop
+www.fing.com*
 https://over.fluvius.be
 www.fluvius.be   
 www-a.fluvius.be  
@@ -228,6 +232,16 @@ ecom-data.trekpleister.nl
 service.trekpleister.nl
 folder.trekpleister.nl
 www.prijsmepper.nl
+app.lansweeper.com
+fb.lansweeper.com
+edge.lansweeper.com
+api.lansweeper.com
+backoffice.lansweeper.com
+app.lansweeper.com/trial
+autoupdateapi.lansweeper.com
+docs.lansweeper.com
+login.lansweeper.com
+www.lansweeper.com
 https://app.uma.money
 https://link.uma.me
 https://api.lightspark.com
@@ -325,18 +339,6 @@ vikingco.be
 vikingdeals.be
 vikinglab.be
 forms.mobilevikings.be
-Host GPU visibility or state from containers granted GPU access
- new CDI-based architecture
-All Other NVIDIA Container Toolkit Assets
-libNVVM API
-Nsight Systems
-NVIDIA Nsight Developer Tools
-NVRTC library
-CUDA Libraries
-NVCC
-nvJitLink APIs
-CUDA Runtime APIs
-CUDA Driver APIs
 https://platform.nexo.com/api/1/create_recurring_payment
 https://platform.nexo.com/api/1/exchange_order
 https://platform.nexo.com/api/1/exchange_request_quote
@@ -540,24 +542,6 @@ The Perfume Shop iOS
 campaign.theperfumeshop.com
 campaigns.theperfumeshop.com
 ecom-data.theperfumeshop.com
-cas.tomorrowland.com
-belgium.tomorrowland.com
-brasil.tomorrowland.com
-com.tomorrowland.oneworldradio
-globaljourney.tomorrowland.com
-my.tomorrowland.com
-one-world-radio-tomorrowland/id1485778856
-sp1y1tpaf1.execute-api.eu-west-1.amazonaws.com
-tlbe.prod.tomorrowland.com
-tlbr.prod.tomorrowland.com
-tlfr.prod.tomorrowland.com
-winter.tomorrowland.com
-winterpackages.tomorrowland.com
-www.tomorrowland.com
-store.tomorrowland.com
-brasil-store.tomorrowland.com
-components.stag.tomorrowland.com
-components.tomorrowland.com
 winkels.torfs.be
 www.schoenentorfs.be
 www.schoenentorfs.nl 
@@ -568,6 +552,22 @@ Any related Torfs domain
 myaccount.trouw.nl
 www.trouw.nl
 www.trouw.nl/abonnementen
+desktop.water-link.be
+pit.water-link.be
+indussiibis.water-link.be
+water-link-jaarverslag.be
+aquawardsspatial.water-link.be
+aquawardsoperate.water-link.be
+waterkracht-levering.be
+induss.eu
+rio-link.be
+water-kracht-levering.eu
+adelta.be
+waterkracht-levering.eu
+aww.eu
+waterlink.be
+water-kracht-levering.be
+waterstoringen.be
 www.watsons.com.hk
 www10.watsons.com.hk
 Watsons Hong Kong Android
