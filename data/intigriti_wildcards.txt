@@ -1,4 +1,3 @@
-*.ad.nl
 *.asadcdn.com
 *.hey.bild.de
 *.auth.bild.de
@@ -52,6 +51,14 @@
 sos-*.exo.io
 sks-*.exo.io
 *.internal.exoscale.ch
+*.data.api.platform.here.com
+*.metrics.platform.here.com
+*.platform.here.com
+*.router.hereapi.com
+*.subp-router.hereapi.com
+*.hereapi.com
+*.scbe.api.here.com
+*.here.com
 *.hln.be
 *.parool.nl
 *.humo.be
@@ -75,7 +82,6 @@ sks-*.exo.io
 *.kruidvat.be
 *.trekpleister.nl
 *.prijsmepper.nl
-*.lansweeper.com
 *.marionnaud.fr
 *.marionnaud.es
 *.marionnaud.paris
@@ -96,12 +102,6 @@ sks-*.exo.io
 *.acc.mobilevikings.be
 *.dev-pub.mobilevikings.be
 *.dev.mobilevikings.be
-*.app.personio-dev.com
-*.app.personio.com
-*.personio-internal.de
-*.personio.tools
-*.personio.de
-*.personiowhistleblowing.com
 *.portofantwerp.com
 *.portofantwerpbruges.com
 *.ripe.net
@@ -117,9 +117,6 @@ sks-*.exo.io
 *.tweakimg.net
 *.vtm.be
 *.vtmgo.be
-*.aww.be
-*.water-link.be
-*.mijnwater-link.be
 *.watsons.com.hk
 *.watsons.co.th
 *.watsons.com.tw
