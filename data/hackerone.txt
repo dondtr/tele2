@@ -312,14 +312,6 @@ com.whoop.android
 com.whoop.iphone
 join.whoop.com
 shop.whoop.com
-Customer Connected Domain
-Customer Portal
-HubSpot Android Mobile App
-HubSpot Sales Office 365 add-in
-HubSpot iOS Mobile App
-Other HubSpot-owned (sub)domains not listed as Out of Scope
-chatspot.ai
-hubspot.net
 ColorOS
 F29 5G
 F29 Pro 5G
