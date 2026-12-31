@@ -33,6 +33,7 @@
 *.dpgmedia.be
 *.dpgmedia.nl
 *.demorgen.be
+*.volkskrant.nl
 *.docsend.com
 *.dropbox.com
 *.dropboxer.net
@@ -106,16 +107,11 @@ sks-*.exo.io
 *.portofantwerp.com
 *.portofantwerpbruges.com
 *.ripe.net
- *.rivian.com
 *.swisspass.ch
 *.sbb.ch
 *.superdrug.com
 *.savers.co.uk
 *.theperfumeshop.com
-*.weareone.world
-*.stag.tomorrowland.com
-*.stag.weareone.world
-*.tomorrowland.com
 *.trouw.nl
 *.tweakblogs.net
 *.tweakers.net
