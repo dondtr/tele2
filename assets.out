@@ -7998,7 +7998,6 @@ splunk-phantom-nlb.marriott.com
 spnv-app-gateway.coupangpay.com
 ssn-lb-cf.africa.afso1.aws.indriverapp.com
 ssn-lb-scf.sa.apse1.aws.indriverapp.com
-sso.8x8.com
 sso.8x8pilot.com
 sso.mangerbouger.fr
 sso.marriott.com
@@ -8255,7 +8254,6 @@ valley.gleague.nba.com
 vap.8x8.com
 vasdemos.visa.com
 vault2.faraday.ai
-vcc-*.8x8.com
 vcc-ce.8x8.com
 vector.prd.iat.it.xvservice.net
 vercel.app
