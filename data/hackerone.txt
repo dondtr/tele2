@@ -1,4 +1,6 @@
 https://github.com/omacom/omarchy
+codes.common.dyou.prod
+codes.common.dyou.prod
 d-you Wallet Android Test
 d-you Wallet iOS Test
 eudi-hub.gov.de
@@ -11,6 +13,11 @@ https://wallet-backend-sandbox.apps.sandbox.nwb.youniqx.com/v1/mdvm
 https://wallet-backend-sandbox.apps.sandbox.nwb.youniqx.com/v1/pns
 https://wallet-backend-sandbox.apps.sandbox.nwb.youniqx.com/v1/rwsca
 https://wallet-backend-sandbox.apps.sandbox.nwb.youniqx.com/v1/wpb
+https://wallet-backend.apps.eudiw.gov.de/v1/mdvm
+https://wallet-backend.apps.eudiw.gov.de/v1/pns
+https://wallet-backend.apps.eudiw.gov.de/v1/rwsca
+https://wallet-backend.apps.eudiw.gov.de/v1/status-lists
+https://wallet-backend.apps.eudiw.gov.de/v1/wpb
 1477299281
 943905271
 authentication.wolt.com

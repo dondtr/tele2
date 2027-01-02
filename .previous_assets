@@ -4652,6 +4652,7 @@ codahosted.io
 code.playcanvas.com
 code.yoti.com
 codeofconduct.visa.com
+codes.common.dyou.prod
 codex.wordpress.org,codex.bbpress.org,codex.buddypress.org
 coinbase.com
 coinmarketcap.com
@@ -9814,6 +9815,11 @@ https://wallet-backend-sandbox.apps.sandbox.nwb.youniqx.com/v1/pns
 https://wallet-backend-sandbox.apps.sandbox.nwb.youniqx.com/v1/rwsca
 https://wallet-backend-sandbox.apps.sandbox.nwb.youniqx.com/v1/status-lists
 https://wallet-backend-sandbox.apps.sandbox.nwb.youniqx.com/v1/wpb
+https://wallet-backend.apps.eudiw.gov.de/v1/mdvm
+https://wallet-backend.apps.eudiw.gov.de/v1/pns
+https://wallet-backend.apps.eudiw.gov.de/v1/rwsca
+https://wallet-backend.apps.eudiw.gov.de/v1/status-lists
+https://wallet-backend.apps.eudiw.gov.de/v1/wpb
 https://wallet.blofin.com/en
 https://wallet.etoro.com
 https://walletproxy.tapayments.com
